@@ -185,6 +185,16 @@
       "siteUrl": "https://www.robinsloan.com/",
       "articles": [
         {
+          "id": "https://www.robinsloan.com/lab/psa-2/",
+          "author": null,
+          "description": "<p>Just leaving this here, too. <a href=\"https://www.robinsloan.com/lab/psa-2/\">Read here.</a></p>",
+          "link": "https://www.robinsloan.com/lab/psa-2/",
+          "publishedOn": "2026-11-28T22:00:00.000Z",
+          "wordCount": 4929,
+          "title": "Dragoncatcher: Public service announcement (November 2026)",
+          "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
+        },
+        {
           "id": "https://www.robinsloan.com/lab/intellectual-telescopes/",
           "author": null,
           "description": "<p>More analogies. <a href=\"https://www.robinsloan.com/lab/intellectual-telescopes/\">Read here.</a></p>",
@@ -334,16 +344,6 @@
           "publishedOn": "2026-11-06T06:23:23.000Z",
           "wordCount": 11201,
           "title": "Webcurios 06/11/26",
-          "imageUrl": null
-        },
-        {
-          "id": "https://webcurios.co.uk/?p=1800",
-          "author": "admin",
-          "description": "Reading Time:  37 minutes   I confess that while I personally have no beef with crypto per se – other than my occasional angry recollection of how much I would be worth had I bought Bitcoin when I first wrote about it 15 years ago and it was worth thruppence – I can’t help but find it very, very…\nContinue reading →",
-          "link": "https://webcurios.co.uk/webcurios-30-10-26/",
-          "publishedOn": "2026-10-30T06:23:23.000Z",
-          "wordCount": 11197,
-          "title": "Webcurios 30/10/26",
           "imageUrl": null
         }
       ]
@@ -1945,56 +1945,6 @@
           "wordCount": 762,
           "title": "Listen to a Long-Lost Daft Punk Mix From 1997",
           "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/10/rest-in-peace-patrick-stewart-1940-2026",
-          "author": null,
-          "description": "Sir Patrick Stewart, best know for his role as Captain Jean-Luc Picard on Star Trek: The Next Generation, has died at the age of 86. He passed at home in Los Angeles from Alzheimer’s disease and Lewy body dementia.\nHe was largely considered an unknown when the “Star Trek” offer came along. At the invitation of a friend, a university professor, Mr. Stewart had been in Los Angeles conducting master classes on Shakespeare when, one evening, he gave a lecture and performed some bits of the plays in a program that was open to the public. \nA TV producer who was involved in developing a new “Star Trek” series happened to attend and soon persuaded Mr. Stewart to audition — even though, as Mr. Stewart later wrote, he knew “next to nothing” about the franchise.\nSurprised to get the part — the “Star …",
-          "link": "https://kottke.org/26/10/rest-in-peace-patrick-stewart-1940-2026",
-          "publishedOn": "2026-10-29T23:28:00.000Z",
-          "wordCount": 1469,
-          "title": "Rest In Peace, Patrick Stewart (1940-2026)",
-          "imageUrl": "http://kottke.org/images/posts/01/editor-1793315352-38648fe0.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/10/0049901-wheat-with-seven-ears-per",
-          "author": null,
-          "description": "An Italian farmer planted some decades-old seeds he found in his attic. Wheat with seven ears per stalk came up and the farmer found a reference to this type of nutritious, drought-resistant wheat in the Bible’s book of Genesis.",
-          "link": "https://kottke.org/26/10/0049901-wheat-with-seven-ears-per",
-          "publishedOn": "2026-10-29T21:24:00.000Z",
-          "wordCount": 727,
-          "title": "An Italian farmer planted some decades-old seeds he found...",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/10/star-wars-the-radio-drama",
-          "author": null,
-          "description": "Somehow I’d never heard of this before: NPR produced and aired1 radio dramatizations of the films in the original Star Wars trilogy. The first program was particularly popular, garnering NPR hundreds of thousands of new listeners. The original versions are available in full on The Internet Archive:\nStar Wars: A New Hope (1981)\nStar Wars: The Empire Strikes Back (1983)\nStar Wars: The Return of the Jedi (1996)\nOr get all three parts ripped from the CD.\nAll three programs contain elements of John Williams’ original soundtrack. Mark Hamill and Anthony Daniels reprised their movie roles for the first two radio programs2 and some other bold-faced names made appearances throughout: Billy Dee Williams as Lando Calrissian, John Lithgow as Yoda (??), Ed Begley Jr. as Boba Fett (???), David Alan Grie…",
-          "link": "https://kottke.org/26/10/star-wars-the-radio-drama",
-          "publishedOn": "2026-10-29T20:02:00.000Z",
-          "wordCount": 1398,
-          "title": "Star Wars: The Radio Drama",
-          "imageUrl": "https://i.ytimg.com/vi/0-29uKdckL4/sddefault.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/10/0049839-dumpster-archeology",
-          "author": null,
-          "description": "Dumpster Archeology. “Lew Blink’s passion for dumpster diving, his tenacity in connecting the dots, and his magnetic charisma as he unearths the secrets of others were a captivating lens through which to explore themes of privacy, waste…”",
-          "link": "https://kottke.org/26/10/0049839-dumpster-archeology",
-          "publishedOn": "2026-10-29T19:11:00.000Z",
-          "wordCount": 705,
-          "title": "Dumpster Archeology. “Lew Blink’s passion for dumpster...",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/10/0049893-turns-out-its-complicated",
-          "author": null,
-          "description": "What’s the largest tweetable number? You’ve got 280 characters. So: “9999…” or “one centillion” or “googol!!!!!!…” or an image of a number? Turns out it’s complicated!",
-          "link": "https://kottke.org/26/10/0049893-turns-out-its-complicated",
-          "publishedOn": "2026-10-29T18:18:00.000Z",
-          "wordCount": 796,
-          "title": "What’s the largest tweetable number? You’ve got 280...",
-          "imageUrl": ""
         }
       ]
     },
@@ -2182,26 +2132,6 @@
           "wordCount": 10179,
           "title": "Interactive Fiction Comp 2026 winners announced",
           "imageUrl": "/static/images/ifcomp-site-logo.png"
-        },
-        {
-          "id": "https://waxy.org/?p=51338",
-          "author": "Andy Baio",
-          "description": "how stressful, hopefully there’s no permanent data loss\n#",
-          "link": "https://bsky.app/profile/status.archiveofourown.org/post/3myzstnmohf2o",
-          "publishedOn": "2026-10-29T19:09:03.000Z",
-          "wordCount": 673,
-          "title": "Archive of Our Own goes offline for 2-4 weeks for emergency maintenance",
-          "imageUrl": "https://cdn.bsky.app/img/avatar_thumbnail/plain/did:plc:u76yrylngrgpsvxaanreeup4/bafkreigrwrdembqqlb4uguskiizem2zpovatd2uxejmwotdlhyqvikgehe"
-        },
-        {
-          "id": "https://waxy.org/?p=51335",
-          "author": "Andy Baio",
-          "description": "the post went viral, spawning dozens of copycats made with AI image models\n@dylanreeve.com #",
-          "link": "https://www.webworm.co/sicktodeath/",
-          "publishedOn": "2026-10-29T18:54:43.000Z",
-          "wordCount": 1928,
-          "title": "Sick of AI ads, a roofer hand-drew his own and was accused of being AI",
-          "imageUrl": "https://storage.ghost.io/c/3a/ef/3aef830f-a32f-496b-9f76-9a58bfb99816/content/images/size/w1200/2026/10/Screenshot-2026-10-28-at-6.18.52---PM.png"
         }
       ]
     },
@@ -2210,6 +2140,16 @@
       "feedUrl": "https://pluralistic.net/feed/",
       "siteUrl": "https://pluralistic.net",
       "articles": [
+        {
+          "id": "https://pluralistic.net/?p=13574",
+          "author": "Cory Doctorow",
+          "description": "Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at this: Delights to delectate. Object permanence: \"Ghost Map\"; Political material banned from Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts of interest; Cops target reporters at Standing Rock; Normie diffusion and technophilia. Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Stop hitting yourself (permalink) Galbraith famously called conservatism \"the search for a superior moral justification for selfishness\"; he could just as easily have called it, \"the search for a p…",
+          "link": "https://pluralistic.net/2026/11/28/power-player/",
+          "publishedOn": "2026-11-28T13:15:44.000Z",
+          "wordCount": 5380,
+          "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+          "imageUrl": null
+        },
         {
           "id": "https://pluralistic.net/?p=13570",
           "author": "Cory Doctorow",
@@ -3038,6 +2978,16 @@
       "siteUrl": "http://simonwillison.net/",
       "articles": [
         {
+          "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "author": null,
+          "description": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>\r\n<h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4>\r\n<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>\r\n<blockquote>\r\n<p><code>Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design</code></p>\r\n</blockquote>\r\n<p>It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.</p>\r\n<blockquote>\r\n<p><code>Make the kakapo a bit more realistic, especially the face (image search for references)</code></p>\r\n</blockquote>\r\n<p>Then:</p>\r\n<blockquote>\r\n<p>[IMAGE] <code>The text here doesn't fit the pill, fix it</code></p>\r\n</blockquote>\r\n<p>And:</p>\r\n<blockquote>\r\n<p>[IMAGE 2], [IMAGE 3] <code>Also these</code></p>\r\n</blockquote>\r\n<p><a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F0ee45eec7763782019cd20f571e4a7be\">Here's the full transcript</a>, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.</p>\r\n<p>The end result is pretty solid:</p>\r\n<p><img src=\"https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp\" alt=\"Retro-style illustrated conservation poster in cream, dark teal, orange and yellow. Header text: &quot;★ AOTEAROA NEW ZEALAND • TAONGA CONSERVATION ★&quot;, large title &quot;KĀKĀPŌ&quot;, banner &quot;RECOVERY PROGRAMME • PROTECT THE NIGHT PARROT&quot;. Centre: a plump green kākāpō with a grey beak and whiskered face perched on a branch with red rimu berries, in front of concentric orange and yellow rings on a starry night-sky arch, with curved text &quot;★ STRIGOPS HABROPTILUS • WORLD'S ONLY FLIGHTLESS NOCTURNAL PARROT ★&quot;. Orange starburst badge: &quot;2026 RECORD 325 BIRDS ALIVE UP FROM 51&quot;. Three stats below: &quot;1995 → 2026 51 TO 325 75-YEAR POPULATION HIGH&quot;, &quot;2026 RIMU MAST 90 CHICKS SINGLE-SEASON RECORD&quot;, &quot;PREDATOR-FREE 3 ISLANDS WHENUA HOU • PUKENUI • TE KĀKAHU&quot;. Footer banner: &quot;ADOPT A KĀKĀPŌ • KEEP SANCTUARIES WILD&quot;, &quot;DOC TE PAPA ATAWHAI &amp; NGĀI TAHU • DOC.GOVT.NZ/KAKAPO&quot;.\" style=\"max-width: 100%;\" /></p>\r\n<p>AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are <a href=\"https://www.theguardian.com/world/2026/jan/13/nz-kakapo-mating-season\">essential for the breeding season</a>.</p>\r\n<p>Whether or not you like the poster, the key thing about it is that <em>everything is editable</em>. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or <a href=\"https://boxy-svg.com/app\">Boxy SVG</a> and edit it visually.</p>\r\n<h4 id=\"it-s-not-just-svg\">It's not just SVG</h4>\r\n<p>I have a <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle/\">well documented fondness</a> for SVG generation, but it's not the only game in town.</p>\r\n<p>A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.</p>\r\n<p>One of the reasons <a href=\"https://simonwillison.net/2026/Oct/28/vibe-game-development/\">vibe game development has exploded</a> recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.</p>\r\n<p>Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.</p>\r\n<h4 id=\"in-comparison-to-image-models\">In comparison to image models</h4>\r\n<p>Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.</p>\r\n<p>They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.</p>\r\n\r\n<p>They are also inherently <em>flat</em>. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.</p>\r\n\r\n<p><strong>Update</strong>: There has been innovation here that I was unaware of when I wrote this article. <a href=\"https://ideogram.ai/models/4.0/\">Ideogram 4.0</a> for example claims \"bounding-box layout control\" through structured JSON prompting.</p>\r\n\r\n<p>Images created through generated code solve all of those problems.</p>\r\n<p>If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.</p>\r\n<h4 id=\"i-thought-anthropic-was-at-a-disadvantage\">I thought Anthropic was at a disadvantage</h4>\r\n<p>After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.</p>\r\n<p>OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now <a href=\"https://deepmind.google/models/gemini-omni/\">Omni</a>, OpenAI <a href=\"https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation\">sunset Sora</a>.</p>\r\n<p>The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.</p>\r\n<p>These days Claude can quite happily churn out visually compelling presentations and website designs, and <a href=\"https://claude.com/product/design\">Claude Design</a> provides a full design system platform. All built around code-driven images!</p>\r\n<p>This feels like another variant of the <a href=\"https://en.wikipedia.org/wiki/Bitter_lesson\">bitter lesson</a>: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/design\">design</a>, <a href=\"https://simonwillison.net/tags/svg\">svg</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/text-to-image\">text-to-image</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "publishedOn": "2026-11-28T17:45:40.000Z",
+          "wordCount": 1689,
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "imageUrl": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp"
+        },
+        {
           "id": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
           "author": null,
           "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p>\n        <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.</p>\n<p>I've also added a website for the plugin, at <a href=\"https://charts.datasette.io/\">charts.datasette.io</a>. The new website includes a <a href=\"https://charts.datasette.io/docs/plugins/\">tutorial for plugin authors</a>, and <a href=\"https://charts.datasette.io/gallery/\">a gallery</a> showing all of the core charts and annotations, each one linking to an interactive demo on <a href=\"https://lite.datasette.io/\">Datasette Lite</a>.</p>\n<p><img alt=\"Screenshot of a documentation page section showing a two-by-two grid of cards, each with a chart screenshot, a heading, a description, a link and a collapsed disclosure. Heading: &quot;Annotations&quot;. Intro text: &quot;Notes drawn on a chart: lines, shaded ranges, callouts and text. They are part of the chart's spec, so they are kept in the link to the chart. Documentation for annotations.&quot; where &quot;Documentation for annotations&quot; is a link. Card 1: an area line chart titled &quot;Rows per quarter of published_at&quot;, y-axis labelled &quot;↑ Rows&quot; with ticks 0, 20, 40, 60, 80, 100, 120, 140, 160 and x-axis ticks 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, with a vertical dashed line just before 2023 labelled &quot;Datasette 1.0a0&quot;; the line peaks near 150 in mid 2020 and near 138 in early 2023. Caption &quot;SCREENSHOT&quot;. Heading &quot;A line at an x value&quot;. Text &quot;A dashed line across the chart at a date, here the day of a release.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;. Card 2: a stacked bar chart titled &quot;Rows per year of upload_time by packagetype&quot;, legend &quot;bdist_wheel&quot; (blue) and &quot;sdist&quot; (orange), y-axis labelled &quot;↑ Rows&quot; with ticks 0, 100, 200, 300, 400, 500, 600 and x-axis ticks 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, with a solid red horizontal line at 500 labelled &quot;500 uploads a year&quot;; the bars for 2020, 2021 and 2023 rise above the line. Caption &quot;SCREENSHOT&quot;. Heading &quot;A line at a y value&quot;. Text &quot;A reference line at a value, drawn solid and in red.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;. Card 3: a blue histogram titled &quot;Distribution of latitude&quot;, y-axis labelled &quot;↑ Rows&quot; with ticks 0, 1,000, 2,000, 3,000, 4,000, 5,000, 6,000, 7,000, 8,000 and x-axis labelled &quot;latitude →&quot; with ticks −80, −60, −40, −20, 0, 20, 40, 60, with a grey shaded band from roughly −23 to 23 labelled &quot;The tropics&quot;; the tallest bar is just above 7,000 at around 40. Caption &quot;SCREENSHOT&quot;. Heading &quot;A shaded range&quot;. Text &quot;A band between two x values, on a histogram.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;. Card 4: a scatter plot of blue dots titled &quot;generation_gwh_2017 against capacity_mw&quot;, y-axis labelled &quot;↑ generation_gwh_2017&quot; with ticks 0, 5,000, 10,000, 15,000, 20,000, 25,000, 30,000, 35,000, 40,000 and x-axis labelled &quot;capacity_mw →&quot; with ticks 0, 1,000, 2,000, 3,000, 4,000, 5,000, showing an upward trend, with one black dot at the far right near 5,400 capacity and 31,000 generation joined by a short line to the label &quot;Gravelines, France&quot;. Caption &quot;SCREENSHOT&quot;. Heading &quot;A callout on a point&quot;. Text &quot;A dot on one data point with a line to its label. On a scatter plot the callout gives both x and y.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;.\" src=\"https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
@@ -3775,16 +3725,6 @@
           "publishedOn": "2026-10-30T21:59:22.000Z",
           "wordCount": 954,
           "title": "dbreunig/nesformer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Oct/29/api-credits/",
-          "author": null,
-          "description": "<p><strong><a href=\"https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions\">API credits benefit for eligible ChatGPT subscriptions</a></strong></p>\nEarlier this month Anthropic <a href=\"https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/#api-credits\">announced a generous new benefit</a> for their Max and Team subscriptions: $100, $200, and $500 per month subscribers would get the equivalent quantity of (expiring) credits to use with the Anthropic API.</p>\n<p>OpenAI have now launched pretty much exactly the same deal: if you have a $100, $200, or $500 subscription plan with them you now get that same quantity of credits to apply to one of your API organizations.</p>\n<p>I maintain subscriptions with both companies, so this is great news for me! I may even ship some public-facing demos now that the credits are already covered by my existing subscriptions.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/llm-pricing\">llm-pricing</a></p>",
-          "link": "https://simonwillison.net/2026/Oct/29/api-credits/",
-          "publishedOn": "2026-10-29T22:48:29.000Z",
-          "wordCount": 860,
-          "title": "API credits benefit for eligible ChatGPT subscriptions",
           "imageUrl": null
         }
       ]

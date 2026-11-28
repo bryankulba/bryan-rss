@@ -35,6 +35,145 @@
   </div>
 
   <main class="feed">
+    <article class="feed-item" data-article-id="https://www.robinsloan.com/lab/psa-2/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-11-28T22:00:00.000Z">2026-11-28</time>
+        <span class="feed-item__source">Robin Sloan</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.robinsloan.com/lab/psa-2/" target="_blank" rel="noopener noreferrer">Dragoncatcher: Public service announcement (November 2026)</a>
+          </h2>
+          <p class="feed-item__desc">Just leaving this here, too. Read here.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.robinsloan.com/lab/psa-2/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.robinsloan.com/lab/psa-2/">Mark read</button>
+            <span class="feed-item__reading-time">16 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-11-28T17:45:40.000Z">2026-11-28</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener noreferrer">Code-driven AI illustrations are more useful than images from dedicated image models</a>
+          </h2>
+          <p class="feed-item__desc">An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.
+
+Poster design with Gemini 4 Neon
+
+Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:
+
+
+Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design
+
+
+It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.
+
+
+Make the kakapo a bit more realistic, especially the face (image search for references)
+
+
+Then:
+
+
+[IMAGE] The text here doesn't fit the pill, fix it
+
+
+And:
+
+
+[IMAGE 2], [IMAGE 3] Also these
+
+
+Here's the full transcript, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.
+
+The end result is pretty solid:
+
+
+
+AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.
+
+Whether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.
+
+It's not just SVG
+
+I have a well documented fondness for SVG generation, but it's not the only game in town.
+
+A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.
+
+One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.
+
+Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.
+
+In comparison to image models
+
+Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.
+
+They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.
+
+
+They are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.
+
+
+Update: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims "bounding-box layout control" through structured JSON prompting.
+
+
+Images created through generated code solve all of those problems.
+
+If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.
+
+I thought Anthropic was at a disadvantage
+
+After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.
+
+OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni, OpenAI sunset Sora.
+
+The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.
+
+These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images!
+
+This feels like another variant of the bitter lesson: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.
+Tags: design, svg, ai, openai, generative-ai, llms, anthropic, claude, gemini, text-to-image, coding-agents</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Mark read</button>
+            <span class="feed-item__reading-time">6 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://static.simonwillison.net/static/2026/kakapo-design-card.webp" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://pluralistic.net/?p&#x3D;13574">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-11-28T13:15:44.000Z">2026-11-28</time>
+        <span class="feed-item__source">Pluralistic: Daily links from Cory Doctorow</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://pluralistic.net/2026/11/28/power-player/" target="_blank" rel="noopener noreferrer">Pluralistic: Stop hitting yourself (28 Nov 2026)</a>
+          </h2>
+          <p class="feed-item__desc">Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at this: Delights to delectate. Object permanence: "Ghost Map"; Political material banned from Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts of interest; Cops target reporters at Standing Rock; Normie diffusion and technophilia. Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Stop hitting yourself (permalink) Galbraith famously called conservatism "the search for a superior moral justification for selfishness"; he could just as easily have called it, "the search for a p…</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://pluralistic.net/?p&#x3D;13574" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://pluralistic.net/?p&#x3D;13574">Mark read</button>
+            <span class="feed-item__reading-time">18 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
     <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/27/datasette-charts/">
       <div class="feed-item__meta">
         <time class="feed-item__date" datetime="2026-11-27T23:57:17.000Z">2026-11-27</time>
@@ -10202,207 +10341,6 @@ Tags: Daft Punk · music · Ralph Lawson</p>
           <div class="feed-item__actions">
             <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/10/listen-to-a-long-lost-daft-punk-mix-from-1997" title="Favourite">☆</button>
             <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/10/listen-to-a-long-lost-daft-punk-mix-from-1997">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://webcurios.co.uk/?p&#x3D;1800">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-30T06:23:23.000Z">2026-10-29</time>
-        <span class="feed-item__source">webcurios</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://webcurios.co.uk/webcurios-30-10-26/" target="_blank" rel="noopener noreferrer">Webcurios 30/10/26</a>
-          </h2>
-          <p class="feed-item__desc">Reading Time:  37 minutes   I confess that while I personally have no beef with crypto per se – other than my occasional angry recollection of how much I would be worth had I bought Bitcoin when I first wrote about it 15 years ago and it was worth thruppence – I can’t help but find it very, very…
-Continue reading →</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://webcurios.co.uk/?p&#x3D;1800" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://webcurios.co.uk/?p&#x3D;1800">Mark read</button>
-            <span class="feed-item__reading-time">37 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/10/rest-in-peace-patrick-stewart-1940-2026">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T23:28:00.000Z">2026-10-29</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/10/rest-in-peace-patrick-stewart-1940-2026" target="_blank" rel="noopener noreferrer">Rest In Peace, Patrick Stewart (1940-2026)</a>
-          </h2>
-          <p class="feed-item__desc">Sir Patrick Stewart, best know for his role as Captain Jean-Luc Picard on Star Trek: The Next Generation, has died at the age of 86. He passed at home in Los Angeles from Alzheimer’s disease and Lewy body dementia.
-He was largely considered an unknown when the “Star Trek” offer came along. At the invitation of a friend, a university professor, Mr. Stewart had been in Los Angeles conducting master classes on Shakespeare when, one evening, he gave a lecture and performed some bits of the plays in a program that was open to the public. 
-A TV producer who was involved in developing a new “Star Trek” series happened to attend and soon persuaded Mr. Stewart to audition — even though, as Mr. Stewart later wrote, he knew “next to nothing” about the franchise.
-Surprised to get the part — the “Star …</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/10/rest-in-peace-patrick-stewart-1940-2026" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/10/rest-in-peace-patrick-stewart-1940-2026">Mark read</button>
-            <span class="feed-item__reading-time">5 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="http://kottke.org/images/posts/01/editor-1793315352-38648fe0.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Oct/29/api-credits/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T22:48:29.000Z">2026-10-29</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Oct/29/api-credits/" target="_blank" rel="noopener noreferrer">API credits benefit for eligible ChatGPT subscriptions</a>
-          </h2>
-          <p class="feed-item__desc">API credits benefit for eligible ChatGPT subscriptions
-announced a generous new benefit for their Max and Team subscriptions: $100, $200, and $500 per month subscribers would get the equivalent quantity of (expiring) credits to use with the Anthropic API.
-OpenAI have now launched pretty much exactly the same deal: if you have a $100, $200, or $500 subscription plan with them you now get that same quantity of credits to apply to one of your API organizations.
-I maintain subscriptions with both companies, so this is great news for me! I may even ship some public-facing demos now that the credits are already covered by my existing subscriptions.
-
-
-    
-Tags: ai, openai, generative-ai, llms, anthropic, llm-pricing</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Oct/29/api-credits/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Oct/29/api-credits/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/10/0049901-wheat-with-seven-ears-per">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T21:24:00.000Z">2026-10-29</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/10/0049901-wheat-with-seven-ears-per" target="_blank" rel="noopener noreferrer">An Italian farmer planted some decades-old seeds he found...</a>
-          </h2>
-          <p class="feed-item__desc">An Italian farmer planted some decades-old seeds he found in his attic. Wheat with seven ears per stalk came up and the farmer found a reference to this type of nutritious, drought-resistant wheat in the Bible’s book of Genesis.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/10/0049901-wheat-with-seven-ears-per" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/10/0049901-wheat-with-seven-ears-per">Mark read</button>
-            <span class="feed-item__reading-time">2 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/10/star-wars-the-radio-drama">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T20:02:00.000Z">2026-10-29</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/10/star-wars-the-radio-drama" target="_blank" rel="noopener noreferrer">Star Wars: The Radio Drama</a>
-          </h2>
-          <p class="feed-item__desc">Somehow I’d never heard of this before: NPR produced and aired1 radio dramatizations of the films in the original Star Wars trilogy. The first program was particularly popular, garnering NPR hundreds of thousands of new listeners. The original versions are available in full on The Internet Archive:
-Star Wars: A New Hope (1981)
-Star Wars: The Empire Strikes Back (1983)
-Star Wars: The Return of the Jedi (1996)
-Or get all three parts ripped from the CD.
-All three programs contain elements of John Williams’ original soundtrack. Mark Hamill and Anthony Daniels reprised their movie roles for the first two radio programs2 and some other bold-faced names made appearances throughout: Billy Dee Williams as Lando Calrissian, John Lithgow as Yoda (??), Ed Begley Jr. as Boba Fett (???), David Alan Grie…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/10/star-wars-the-radio-drama" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/10/star-wars-the-radio-drama">Mark read</button>
-            <span class="feed-item__reading-time">5 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://i.ytimg.com/vi/0-29uKdckL4/sddefault.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/10/0049839-dumpster-archeology">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T19:11:00.000Z">2026-10-29</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/10/0049839-dumpster-archeology" target="_blank" rel="noopener noreferrer">Dumpster Archeology. “Lew Blink’s passion for dumpster...</a>
-          </h2>
-          <p class="feed-item__desc">Dumpster Archeology. “Lew Blink’s passion for dumpster diving, his tenacity in connecting the dots, and his magnetic charisma as he unearths the secrets of others were a captivating lens through which to explore themes of privacy, waste…”</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/10/0049839-dumpster-archeology" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/10/0049839-dumpster-archeology">Mark read</button>
-            <span class="feed-item__reading-time">2 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://waxy.org/?p&#x3D;51338">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T19:09:03.000Z">2026-10-29</time>
-        <span class="feed-item__source">Waxy.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://bsky.app/profile/status.archiveofourown.org/post/3myzstnmohf2o" target="_blank" rel="noopener noreferrer">Archive of Our Own goes offline for 2-4 weeks for emergency maintenance</a>
-          </h2>
-          <p class="feed-item__desc">how stressful, hopefully there’s no permanent data loss
-#</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51338" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51338">Mark read</button>
-            <span class="feed-item__reading-time">2 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://cdn.bsky.app/img/avatar_thumbnail/plain/did:plc:u76yrylngrgpsvxaanreeup4/bafkreigrwrdembqqlb4uguskiizem2zpovatd2uxejmwotdlhyqvikgehe" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://waxy.org/?p&#x3D;51335">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T18:54:43.000Z">2026-10-29</time>
-        <span class="feed-item__source">Waxy.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.webworm.co/sicktodeath/" target="_blank" rel="noopener noreferrer">Sick of AI ads, a roofer hand-drew his own and was accused of being AI</a>
-          </h2>
-          <p class="feed-item__desc">the post went viral, spawning dozens of copycats made with AI image models
-@dylanreeve.com #</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51335" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51335">Mark read</button>
-            <span class="feed-item__reading-time">6 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://storage.ghost.io/c/3a/ef/3aef830f-a32f-496b-9f76-9a58bfb99816/content/images/size/w1200/2026/10/Screenshot-2026-10-28-at-6.18.52---PM.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/10/0049893-turns-out-its-complicated">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-10-29T18:18:00.000Z">2026-10-29</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/10/0049893-turns-out-its-complicated" target="_blank" rel="noopener noreferrer">What’s the largest tweetable number? You’ve got 280...</a>
-          </h2>
-          <p class="feed-item__desc">What’s the largest tweetable number? You’ve got 280 characters. So: “9999…” or “one centillion” or “googol!!!!!!…” or an image of a number? Turns out it’s complicated!</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/10/0049893-turns-out-its-complicated" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/10/0049893-turns-out-its-complicated">Mark read</button>
             <span class="feed-item__reading-time">3 min read</span>
           </div>
         </div>
