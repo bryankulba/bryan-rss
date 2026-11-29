@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-11-29T01:01:33.382Z</updated>
+    <updated>2026-11-29T12:55:53.715Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[On future blindness ⊗ We are sabotaging ourselves]]></title>
+        <id>6b0b52af19df730001a40274</id>
+        <link href="https://sentiers.media/on-future-blindness-we-are-sabotaging-ourselves-no-427/"/>
+        <updated>2026-11-29T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[No.427 — AI, alignment, and antifragility ⊗ A bill from Mother Nature ⊗ The Centaur Cycle ⊗ Climate Imagination: multispecies conviviality ⊗ Frost that grows like silky white hair]]></summary>
+        <author>
+            <name>Patrick Tanguay</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dragoncatcher: Public service announcement (November 2026)]]></title>
         <id>https://www.robinsloan.com/lab/psa-2/</id>
@@ -5953,191 +5963,6 @@ Web Curios #]]></summary>
         <summary type="html"><![CDATA[Today's links Formalities: When it comes to AI, the Copyright Office is restoring copyright to its proper status, as something you have to work to get. Hey look at this: Delights to delectate. Object permanence: GWB x martial law; Li'l Sparky; Dueling Starbuckses; Microsoft buys Skype (does fuckery); Bieber v SOPA; SOPA is the worst; Snowden x rule of law; "Laserwriter II"; Russia v DST; Class war funnies; Minnesota's miracle; Icelandic women v sexism; Image analogies; Aussie DMCA ratfucked; "Authorised Domain"; Sales tax is regressive; Prince Charles's secret veto; Wells Fargo blackballed workers for refusing to crime; Poe read by Vincent Price and Basil Rathbone; Put it back!; The internet was made for privacy. Upcoming appearances: Kilkenny, Courtenay, Vancouver, Folkestone, Oxford, She…]]></summary>
         <author>
             <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[dbreunig/nesformer]]></title>
-        <id>https://simonwillison.net/2026/Oct/30/nesformer/</id>
-        <link href="https://simonwillison.net/2026/Oct/30/nesformer/"/>
-        <updated>2026-10-30T21:59:22.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://github.com/dbreunig/nesformer">dbreunig/nesformer</a></strong></p>
-Inspired by <a href="https://divagr.com/blog/qwenputer">qwenputer</a> by Divyansh Agrawal, Drew Breunig baked a working emulator for a Nintendo Entertainment System 6502 CPU into the weights of Qwen3.5-4B. You can now play NES ROMs such as Super Mario Bros (very slowly) running inside Qwen!</p>
-<p>In <a href="https://news.ycombinator.com/item?id=50306442#50307402">a comment on Hacker News</a> Drew reveals the Opus 5.5 prompts he used to build this system:</p>
-<blockquote>
-<p><code>Read this article and any relevant source code: https://divagr.com/blog/qwenputer. Then explore if you could emulate the chip and ram in a Nintendo Entertainment System (as people do today with FPGAs in MISTRs) using this technique. If so, what size model would you have to build and if you could use smaller faster ones, could you get it to be at the standard clockspeed.</code></p>
-</blockquote>
-<p>Followed by:</p>
-<blockquote>
-<p><code>I think we should build it! Just for fun. It's okay if it's not fast. We want to be able to have the weights, and a cli to run them that we can point at a ROM.</code></p>
-</blockquote>
-<p>Apparently Opus found and then used <a href="https://github.com/christopherpow/nes-test-roms/blob/master/other/nestest.txt">this collection of conformance tests</a> for the NES CPU released 15 years ago by Christopher Pow.
-
-    <p><small></small>Via <a href="https://news.ycombinator.com/item?id=50306442">Hacker News</a></small></p>
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/games">games</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/drew-breunig">drew-breunig</a>, <a href="https://simonwillison.net/tags/qwen">qwen</a>, <a href="https://simonwillison.net/tags/conformance-suites">conformance-suites</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Great Art Explained: Henri Matisse’s The Red Studio....]]></title>
-        <id>https://kottke.org/26/10/0049876-henri-matisses-the-red-st</id>
-        <link href="https://kottke.org/26/10/0049876-henri-matisses-the-red-st"/>
-        <updated>2026-10-30T20:19:00.000Z</updated>
-        <summary type="html"><![CDATA[Great Art Explained: Henri Matisse’s The Red Studio. “Even Matisse wasn’t entirely sure what he had created and nobody wanted to buy it.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is There More to Cold Fusion Than Failure and Fraud?]]></title>
-        <id>https://www.quantamagazine.org/?p=168519</id>
-        <link href="https://www.quantamagazine.org/is-there-more-to-cold-fusion-than-failure-and-fraud-20261030/"/>
-        <updated>2026-10-30T19:22:57.000Z</updated>
-        <summary type="html"><![CDATA[Dig a little deeper and you’ll find a thriving research program with exotic atoms that won’t solve the energy crisis but stretches the boundaries of physics.              
-The post Is There More to Cold Fusion Than Failure and Fraud? first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>George Musser</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The top 10 paintings of Judith beheading Holofernes. “I...]]></title>
-        <id>https://kottke.org/26/10/0049883-the-top-10-paintings-of-j</id>
-        <link href="https://kottke.org/26/10/0049883-the-top-10-paintings-of-j"/>
-        <updated>2026-10-30T19:11:00.000Z</updated>
-        <summary type="html"><![CDATA[The top 10 paintings of Judith beheading Holofernes. “I feel like Artemisia has actually thought through the logistics of overpowering a grown man and hacking his head off.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Three-Body Orbits]]></title>
-        <id>https://kottke.org/26/10/three-body-orbits</id>
-        <link href="https://kottke.org/26/10/three-body-orbits"/>
-        <updated>2026-10-30T17:58:00.000Z</updated>
-        <summary type="html"><![CDATA[There are no generalized solutions to the three-body problem. Say you have three planets orbiting each other: it’s impossible to calculate how they will move using Newton’s laws of motion and gravity.
-Unlike the two-body problem, the three-body problem has no general closed-form analytic solution. The differential equations that govern the motions of three gravitating bodies are not integrable and cannot be solved to give explicit formulas for the positions of the bodies as a function of time. For most initial conditions, the dynamical system for three orbiting bodies is chaotic, and the only way to predict their motions is to estimate them using numerical methods.
-
-	
-But thousands of stable three-body orbits have been found — their paths repeat after a given interval. The Three Body Orbits website is an atlas of some of those orbits: you can watch each three-body system play itself out in a wide variety of different shapes and complexities. There’s this simple figure 8, this slightly less simple one, and this one that looks like a spirograph.
-
-
-
-
-
-The site even enables you to search for new stable solutions to the problem in your browser. This is what one of my unsuccessful tests looked like — two of the planets locked in a gravity death spiral while the other one peaces out in the other direction: 
-
-
- 
-
-        
-         
-Tags: infoviz · physics · science]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[James Bridle on making chairs with LLMs. “What we have...]]></title>
-        <id>https://kottke.org/26/10/0049881-james-bridle-on-making-ch</id>
-        <link href="https://kottke.org/26/10/0049881-james-bridle-on-making-ch"/>
-        <updated>2026-10-30T16:45:00.000Z</updated>
-        <summary type="html"><![CDATA[James Bridle on making chairs with LLMs. “What we have here is, quite literally, a chair designed by someone who has read a lot about chairs but never actually sat in one.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tubular Terrors: ‘A Cold Night’s Death’]]></title>
-        <id>http://wearethemutants.com/?p=42504</id>
-        <link href="https://wearethemutants.com/2026/10/30/tubular-terrors-a-cold-nights-death/"/>
-        <updated>2026-10-30T15:47:05.000Z</updated>
-        <summary type="html"><![CDATA[By J.E. Anckorn
-
-Other reviewers have said that A Cold Night’s Death is an excellent movie so long as you ignore the last five minutes, but I’m here to tell you the opposite is true...]]></summary>
-        <author>
-            <name>J. E. Anckorn</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In a late-stage trial, personalized mRNA vaccines for...]]></title>
-        <id>https://kottke.org/26/10/0049904-reduced-the-risk-of-death</id>
-        <link href="https://kottke.org/26/10/0049904-reduced-the-risk-of-death"/>
-        <updated>2026-10-30T15:25:00.000Z</updated>
-        <summary type="html"><![CDATA[In a late-stage trial, personalized mRNA vaccines for melanoma “reduced the risk of death or recurrence by 42 percent compared to standard treatment”.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New Map of ‘Empty’ Space Challenges a Tranquil Picture of the Galaxy]]></title>
-        <id>https://www.quantamagazine.org/?p=168464</id>
-        <link href="https://www.quantamagazine.org/a-new-map-of-empty-space-challenges-a-tranquil-picture-of-the-galaxy-20261030/"/>
-        <updated>2026-10-30T14:52:05.000Z</updated>
-        <summary type="html"><![CDATA[For decades, astronomers treated the interstellar medium as a static backdrop to the goings-on of the universe. Now, a wave of 3D mapping is bringing the interstellar medium’s dynamic nature into focus.            
-The post A New Map of ‘Empty’ Space Challenges a Tranquil Picture of the Galaxy first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Perri Thaler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Filtered for spelunking the archives]]></title>
-        <id>https://interconnected.org/home/2026/10/30/filtered</id>
-        <link href="https://interconnected.org/home/2026/10/30/filtered"/>
-        <updated>2026-10-30T14:44:00.000Z</updated>
-        <summary type="html"><![CDATA[Back in February 2023 I launched Braggoscope, my unofficial spelunker for official best show ever, BBC Radio 4’s In Our Time (write-up here).
-You can listen to all 1,000+ episodes online for free (and see all books in the online reading lists). i.e. there’s a lot so don’t miss the visual explorer to find the good stuff.
-(“Spelunker” from George Oates’ use of the term: "an interface to let you wander around a big dataset, and … to show relationships between things.")
-1.
-Notturnometer, late night classical music and opera:
-every piece played since July 2008 on BBC Radio 3’s_Through the Night_, built from the BBC’s own programme data. Discover the most popular works, composers, and individual performances across 6,644 episodes.
-Built by Nick Sweeney.
-As a classical music newb (but I know what I like when I hear it) I would love this site as an overlay on Apple Music to help me navigate. Help me see the well-trafficked roads.
-2.
-The Gilbertoscope by Sameer Padania.
-Need reading inspiration? Here are over 2,000 books chosen on BBC’s A Good Read presented by Harriett Gilbert.
-Note to self: here are all the times books by Graham Greene have been recommended and I really need to pick up Brighton Rock.
-3.
-3books.net: books recommended on The Ezra Klein Show (New York Times).
-1,680 books. More reading inspiration.
-ALSO listening inspiration. e.g. here’s the record for Cosmicomics by Italo Calvino, which is a fave, and now I want to listen to the episode it is mentioned in.
-Built by Michael Sippey.
-4.
-BBC Radio 1’s Essential Mix: new DJ mixes every week since 1993, hosted by Pete Tong.
-This is a genuine community labour of love, originally a massive spreadsheet: Essential Mix Index.
-Mixes have a track listing, where available, and a link to a YouTube search.
-I am delighted to discover this mix by Blu Peter from 1997. Music peaked with mid 90s trance.
-More posts tagged:
-	
-	filtered-for
-	(127).
-	
-	
-Auto-detected kinda similar posts:
-Happy birthday to the BBC In Our Time podcast, 20 years old today
-  (11 Nov 2024)]]></summary>
-        <author>
-            <name>Interconnected</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Na, Na, Na, Na, Na, Na, Na, Na, Site Search!]]></title>
-        <id>https://kottke.org/26/10/na-na-na-na-na-na-na-na-site-search</id>
-        <link href="https://kottke.org/26/10/na-na-na-na-na-na-na-na-site-search"/>
-        <updated>2026-10-30T13:42:00.000Z</updated>
-        <summary type="html"><![CDATA[After years in the making (or more accurately, years in the wanting), I finally figured out how I wanted to do search for KDO posts. I’ve been tinkering with this specific implementation since the beginning of the summer and it finally all came together. If you’re a member, please help me to kick the tires on this for a few days. (That link, as well as the search links below, will 404 for non-members for now.)
-Hopefully it’s pretty close and then I can open it up to everyone. I’ve been using it for the past week or two and it’s been really helpful so far, especially in surfacing older posts about topics I’m currently writing about or generally interested in. The tag pages are good for that too, but search can help hone in on specifics — like posts I’ve made about fascism or posts that link to McSweeney’s. Search also pulls in results from Quick Links, which aren’t included on tag pages. The rankings still need some work here and there (it’s not magic), but your searches will help calibrate things.
-For now, the search only looks at posts from 2014 to the present. You can search by keyword, describe what you remember (“the guy who walks in Japan”), or paste a link to find posts that link to it. Search is fuzzy-ish but it’s not an AI bot or anything like that so if you ramble on with a 25-word query, it’s probably not going to work that well. You can sort by best match or newest, search all posts or just Quick Links or main posts, and filter by time (past month, past 3 months, etc.)
-I’ll share more about how search works in a subsequent post. For now, kick the tires and let me know what you think in the comments or via email. As always, bug reports, comments, and suggestions are welcome.
-
- 
-
-        
-         
-Tags: kottke.org · search]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>
