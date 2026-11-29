@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-11-28T19:31:13.243Z</updated>
+    <updated>2026-11-29T01:01:33.382Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
@@ -79,6 +79,28 @@
         <summary type="html"><![CDATA[Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at this: Delights to delectate. Object permanence: "Ghost Map"; Political material banned from Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts of interest; Cops target reporters at Standing Rock; Normie diffusion and technophilia. Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Stop hitting yourself (permalink) Galbraith famously called conservatism "the search for a superior moral justification for selfishness"; he could just as easily have called it, "the search for a p…]]></summary>
         <author>
             <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-charts-pie 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</id>
+        <link href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"/>
+        <updated>2026-11-28T06:28:23.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0">datasette-charts-pie 0.1a0</a></p>
+        <p>I don't like pie charts or donut charts, so I left them out of <a href="https://charts.datasette.io">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+  <img src="https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png" alt="Pie chart" style="width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/donut.png" alt="Donut chart" style="width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/sunburst.png" alt="Sunburst chart" style="width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/rose.png" alt="Rose chart" style="width: 100%; height: auto;">
+</div>
+
+<p>Here are live demos (in Datasette Lite) of <a href="https://lite.datasette.io/?install=datasette-charts-pie#/content/pypi_packages#chart=%7B%22v%22%3A1%2C%22type%22%3A%22pie%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22license%22%2C%22limit%22%3A10%2C%22other%22%3Atrue%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22labels%22%3A%22percent%22%2C%22sweep%22%3A%22full%22%7D%7D">Pie</a>, <a href="https://lite.datasette.io/?install=datasette-charts-pie#/content/stats#chart=%7B%22v%22%3A1%2C%22type%22%3A%22donut%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22package%22%2C%22limit%22%3A6%2C%22other%22%3Atrue%7D%2C%22y%22%3A%7B%22column%22%3A%22downloads%22%2C%22aggregate%22%3A%22sum%22%7D%7D%2C%22options%22%3A%7B%22labels%22%3A%22percent%22%2C%22sweep%22%3A%22full%22%2C%22center%22%3A%22total%22%7D%7D">Donut</a>, <a href="https://lite.datasette.io/?install=datasette-charts-pie#/content/releases#chart=%7B%22v%22%3A1%2C%22type%22%3A%22sunburst%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22author%22%2C%22limit%22%3A6%7D%2C%22series%22%3A%7B%22column%22%3A%22repo%22%2C%22limit%22%3A5%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%7D">Sunburst</a>, <a href="https://lite.datasette.io/?install=datasette-charts-pie#/content/releases#chart=%7B%22v%22%3A1%2C%22type%22%3A%22rose%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22published_at%22%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22cycle%22%3A%22hour%22%7D%7D">Rose</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette-charts">datasette-charts</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/visualization">visualization</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -6114,25 +6136,6 @@ I’ll share more about how search works in a subsequent post. For now, kick the
         
          
 Tags: kottke.org · search]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Listen to a Long-Lost Daft Punk Mix From 1997]]></title>
-        <id>https://kottke.org/26/10/listen-to-a-long-lost-daft-punk-mix-from-1997</id>
-        <link href="https://kottke.org/26/10/listen-to-a-long-lost-daft-punk-mix-from-1997"/>
-        <updated>2026-10-30T12:30:00.000Z</updated>
-        <summary type="html"><![CDATA[A DJ named Ralph Lawson, who hosted a radio show called Trans Europe Express, found an incredible time capsule in his collection: an hour-long mixtape sent to him by Daft Punk in 1997, shortly after the release of their debut album, Homework. The tape was badly damaged, but he worked with a specialist to restore it and has put the whole mix up on Soundcloud.
-
-As I write this, the mix has been up for a little over a day and has just over 7000 plays. It’s unclear whether Lawson ever even played it on the show, so we could be among the first people, outside of Daft Punk themselves, to hear this mix in almost 30 years.
-See also Daft Punk Live DJ Sets From the 90s.
-
- 
-
-        
-         
-Tags: Daft Punk · music · Ralph Lawson]]></summary>
         <author>
             <name>kottke.org</name>
         </author>
