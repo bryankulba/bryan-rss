@@ -175,6 +175,26 @@
       "siteUrl": "https://www.robinsloan.com/",
       "articles": [
         {
+          "id": "https://www.robinsloan.com/newsletters/2026-gift-guide/",
+          "author": null,
+          "description": "<p>Pause for chocolate bar. <a href=\"https://www.robinsloan.com/newsletters/2026-gift-guide/\">Read here.</a></p>",
+          "link": "https://www.robinsloan.com/newsletters/2026-gift-guide/",
+          "publishedOn": "2026-12-03T00:00:00.000Z",
+          "wordCount": 7999,
+          "title": "Robin's 2026 gift guide",
+          "imageUrl": "https://www.robinsloan.com/img/2026-gift-guide/brocade1.jpg"
+        },
+        {
+          "id": "https://www.robinsloan.com/lab/goodbye-ed25519/",
+          "author": null,
+          "description": "<p>Aesthetics do matter. <a href=\"https://www.robinsloan.com/lab/goodbye-ed25519/\">Read here.</a></p>",
+          "link": "https://www.robinsloan.com/lab/goodbye-ed25519/",
+          "publishedOn": "2026-12-02T22:00:00.000Z",
+          "wordCount": 4907,
+          "title": "Dragoncatcher: Ed25519, we hardly knew ye",
+          "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
+        },
+        {
           "id": "https://www.robinsloan.com/lab/psa-2/",
           "author": null,
           "description": "<p>Just leaving this here, too. <a href=\"https://www.robinsloan.com/lab/psa-2/\">Read here.</a></p>",
@@ -345,6 +365,126 @@
       "feedUrl": "https://feeds.kottke.org/main",
       "siteUrl": "https://kottke.org/",
       "articles": [
+        {
+          "id": "https://kottke.org/26/12/paper-trail",
+          "author": null,
+          "description": "This animated short film by Don Hertzfeldt (which you may know from World of Tomorrow) is just wonderful. I’m not going to tell you anything about it; do your soul a favor and set aside 15 minutes to watch it.\n\n \n\n        \n         \nTags: crying at work · Don Hertzfeldt",
+          "link": "https://kottke.org/26/12/paper-trail",
+          "publishedOn": "2026-12-03T20:21:00.000Z",
+          "wordCount": 649,
+          "title": "Paper Trail",
+          "imageUrl": ""
+        },
+        {
+          "id": "https://kottke.org/26/12/0050099-swayanta",
+          "author": null,
+          "description": "Swayanta is an astronomy simulator that runs entirely in your web browser. You can take a tour of the solar system or enter your birthday for a personalized trip (which I found quite moving, actually).",
+          "link": "https://kottke.org/26/12/0050099-swayanta",
+          "publishedOn": "2026-12-03T19:40:00.000Z",
+          "wordCount": 785,
+          "title": "Swayanta is an astronomy simulator that runs entirely in...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-6f041179.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050098-dont-talk-about-politics-",
+          "author": null,
+          "description": "Don’t Talk About Politics: How to Change 21st-Century Minds by Sarah Stein Lubrano. “Democracy is dying because we are clinging to a dangerous and outdated myth: talking about politics can change people’s minds. It doesn’t.”",
+          "link": "https://kottke.org/26/12/0050098-dont-talk-about-politics-",
+          "publishedOn": "2026-12-03T18:33:00.000Z",
+          "wordCount": 670,
+          "title": "Don’t Talk About Politics: How to Change 21st-Century...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50098-3f30a53a.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050097-what-actually-changes-peo",
+          "author": null,
+          "description": "What Actually Changes People’s Minds About Politics. “You’re saying the way to change people’s minds is not to talk about politics, and we’re going to talk about what you mean by that.”",
+          "link": "https://kottke.org/26/12/0050097-what-actually-changes-peo",
+          "publishedOn": "2026-12-03T17:58:00.000Z",
+          "wordCount": 638,
+          "title": "What Actually Changes People’s Minds About Politics....",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50097-e42f4b41.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050056-consensus-without-power-h",
+          "author": null,
+          "description": "Consensus Without Power: How Sortition Could Break America’s Legislative Gridlock. Really interesting.",
+          "link": "https://kottke.org/26/12/0050056-consensus-without-power-h",
+          "publishedOn": "2026-12-03T17:16:00.000Z",
+          "wordCount": 634,
+          "title": "Consensus Without Power: How Sortition Could Break...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50056-5cdd45c2.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050100-this-doesnt-seem-good",
+          "author": null,
+          "description": "Well, this doesn’t seem good — I think we’re in a for a rough ride. Cloudflare’s CEO: “Yes, we were briefed on ​something. Yes, ​it’s a big ​deal. No, we can’t give you all the ​details yet. ‌But it ​is ​urgent to move encrypted systems to post-quantum…standards.”",
+          "link": "https://kottke.org/26/12/0050100-this-doesnt-seem-good",
+          "publishedOn": "2026-12-03T16:22:00.000Z",
+          "wordCount": 1871,
+          "title": "Well, this doesn’t seem good — I think we’re in a for a...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-52fdb806.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050088-videos-of-people-with-mic",
+          "author": null,
+          "description": "“Why have our media diets become so dominated by videos of people with microphones sitting in armchairs explaining things to each other?”",
+          "link": "https://kottke.org/26/12/0050088-videos-of-people-with-mic",
+          "publishedOn": "2026-12-03T15:29:04.000Z",
+          "wordCount": 1622,
+          "title": "“Why have our media diets become so dominated by videos...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50088-9128b446.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050084-tiny-sfo",
+          "author": null,
+          "description": "Tiny SFO is a live, pixel-art model of San Francisco International Airport. You can see flights taking off, landing, and taxiing in real-time. Pretty cool.",
+          "link": "https://kottke.org/26/12/0050084-tiny-sfo",
+          "publishedOn": "2026-12-03T01:20:00.000Z",
+          "wordCount": 871,
+          "title": "Tiny SFO is a live, pixel-art model of San Francisco...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50084-e0791aaa.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050085-the-digicam",
+          "author": null,
+          "description": "The Digicam is an archive of almost 2500 vintage digital cameras and a collection of photos shot on them. “The way every kind of Polaroid film has its own tint, each of these cameras has its own colour, and it turns into a style.”",
+          "link": "https://kottke.org/26/12/0050085-the-digicam",
+          "publishedOn": "2026-12-02T23:36:00.000Z",
+          "wordCount": 1088,
+          "title": "The Digicam is an archive of almost 2500 vintage digital...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50085-23d0a5f2.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050093-this-game",
+          "author": null,
+          "description": "My kids introduced me to this game over the holiday break and I’ve been enjoying playing (but haven’t quite gotten the hang of it yet). You get 25 seconds to answer each question with the rarest possible answer.",
+          "link": "https://kottke.org/26/12/0050093-this-game",
+          "publishedOn": "2026-12-02T21:42:00.000Z",
+          "wordCount": 1893,
+          "title": "My kids introduced me to this game over the holiday break...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50093-2b5a88c8.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050086-manual-play",
+          "author": null,
+          "description": "Manual Play is an iOS RSS reader for streaming music. You can follow music blogs & sites and stream the music they writing about, right in the app.",
+          "link": "https://kottke.org/26/12/0050086-manual-play",
+          "publishedOn": "2026-12-02T20:58:00.000Z",
+          "wordCount": 752,
+          "title": "Manual Play is an iOS RSS reader for streaming music. You...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50086-5a716242.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age",
+          "author": null,
+          "description": "For Wired, historian Carl Raymond answered a bunch of questions about the Gilded Age (historical period) and The Gilded Age (HBO series I love to watch). One of the questions was about the accuracy of the depiction of Black wealth in the series.\nOne of the most exciting and fascinating things to me about the HBO Gilded Age series is we actually see the storyline of Peggy Scott and her family. The show has been meticulous in actually presenting this story.\nSo in the first part of the 19th century, the Black population was much more integrated and it centered in lower Manhattan. By the end of the 19th century, the move was out to Brooklyn and the area around Fort Greene and other neighborhoods and communities of Brooklyn became areas of black wealth.\nScholarship in this really began around 2…",
+          "link": "https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age",
+          "publishedOn": "2026-12-02T20:01:00.000Z",
+          "wordCount": 1137,
+          "title": "Historian Answers Questions About The Gilded Age",
+          "imageUrl": "https://i.ytimg.com/vi/maS8LHbWm4A/maxresdefault.jpg"
+        },
         {
           "id": "https://kottke.org/26/12/0050066-as-a-teen-i-wrote-a-famou",
           "author": null,
@@ -1894,76 +2034,6 @@
           "wordCount": 574,
           "title": "See You Thursday",
           "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/11/how-human-civilization-began",
-          "author": null,
-          "description": "In a recent video, Kurzgesagt explores what we know about the first human civilizations that formed some 12,000 years ago and how they led to the first cities and the invention of writing.\nWhat we know about human history is only a fraction of the full story. Much of the rest is like dark matter, invisible to us. We can’t see it, and we can only see the effects of its presence. But thanks to new techniques for DNA sequencing, dating ancient detritus, mathematical models, and aerial and lidar archaeology, we are now able to get a faint idea of what this world might have looked and felt like.\n\n\t\nOne thing I really appreciate about Kurzgesagt is how each of their videos is accompanied by an extensive list of sources. For instance, I’m not sure I’d heard about the massive Lake Agassiz draining…",
-          "link": "https://kottke.org/26/11/how-human-civilization-began",
-          "publishedOn": "2026-11-03T22:26:00.000Z",
-          "wordCount": 1095,
-          "title": "How Human Civilization Began",
-          "imageUrl": "https://i.ytimg.com/vi/_y9JuojAIg0/sddefault.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/0049923-do-you-think-you-could-wr",
-          "author": null,
-          "description": "Do you think you could write down the names of 3000 people? “As part of a competition with a few friends, I attempted the very dumb challenge of trying to write the names of 3,000 real people in one sitting. It took 7 hours, but I did it.”",
-          "link": "https://kottke.org/26/11/0049923-do-you-think-you-could-wr",
-          "publishedOn": "2026-11-03T21:32:00.000Z",
-          "wordCount": 870,
-          "title": "Do you think you could write down the names of 3000...",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/11/0049912-was-2016-a-sneaky-inflect",
-          "author": null,
-          "description": "“Our attention is all we have. And we already gave away a huge percentage of it to machine learning algorithms 10 years ago, and we are living in an intensely different and I think worse world because of it.” Was 2016 a sneaky inflection point?",
-          "link": "https://kottke.org/26/11/0049912-was-2016-a-sneaky-inflect",
-          "publishedOn": "2026-11-03T20:48:00.000Z",
-          "wordCount": 1676,
-          "title": "“Our attention is all we have. And we already gave away a...",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/11/0049926-whats-causing-this-unusua",
-          "author": null,
-          "description": "What’s causing this unusually long cloud on Mars?",
-          "link": "https://kottke.org/26/11/0049926-whats-causing-this-unusua",
-          "publishedOn": "2026-11-03T20:01:00.000Z",
-          "wordCount": 663,
-          "title": "What’s causing this unusually long cloud on Mars?",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/11/0049925-the-soundtrack-for-wipeou",
-          "author": null,
-          "description": "The soundtrack for Wipeout XL (aka Wipeout 2097) was crazy for a video game; it featured tracks from groups like Underworld, Orbital, The Prodigy, Daft Punk, and Chemical Brothers. I had this on CD! Ripped it and played ‘em on Winamp!",
-          "link": "https://kottke.org/26/11/0049925-the-soundtrack-for-wipeou",
-          "publishedOn": "2026-11-03T19:09:00.000Z",
-          "wordCount": 868,
-          "title": "The soundtrack for Wipeout XL (aka Wipeout 2097) was...",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/11/10-years-of-kottkeorg-membership",
-          "author": null,
-          "description": "An important KDO milestone whooshed by the other day and I was so heads-down on tuning up the new search engine (more on that below) that I missed it. So: it’s been 10 years since I started the KDO membership program! (Quick recap of the value proposition from the membership page FAQ: “kottke.org is my full-time job and member support keeps the site free, open, and available to everyone on an internet that is increasingly paywalled.”)\n10 years! It is impossible for me to overstate the impact membership has had on my work. Beyond the simple fact that KDO wouldn’t exist without it, membership support allows me the freedom to choose when, where, how, and why to work, resulting, IMO, a better place for all of us to spend time.\nThe last couple of years have felt especially membership-inflected …",
-          "link": "https://kottke.org/26/11/10-years-of-kottkeorg-membership",
-          "publishedOn": "2026-11-03T16:36:00.000Z",
-          "wordCount": 1670,
-          "title": "10 Years of Kottke.org Membership",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://kottke.org/26/11/0049914-hyperscale-the-ambition-a",
-          "author": null,
-          "description": "Hyperscale: The Ambition and Excess of Big Tech’s Data Empires by Paris Marx. “He exposes the deceptive, exploitative ways tech companies are siphoning energy and resources from vulnerable communities in their pursuit of digital power…”",
-          "link": "https://kottke.org/26/11/0049914-hyperscale-the-ambition-a",
-          "publishedOn": "2026-11-03T15:41:00.000Z",
-          "wordCount": 627,
-          "title": "Hyperscale: The Ambition and Excess of Big Tech’s Data...",
-          "imageUrl": ""
         }
       ]
     },
@@ -2129,6 +2199,16 @@
       "feedUrl": "https://pluralistic.net/feed/",
       "siteUrl": "https://pluralistic.net",
       "articles": [
+        {
+          "id": "https://pluralistic.net/?p=13613",
+          "author": "Cory Doctorow",
+          "description": "Today's links A year in illustration (2026 edition): Portrait of the artist as an old man. Hey look at this: Delights to delectate. Object permanence: Gene Wolfe x Pringles; US AG funds lurid anti-piracy ad; Only Twitter refuses to make a list of Muslims for Trump; Parliament exempts itself from Snooper's Charter; My 2025 book reviews. Upcoming appearances: Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. A year in illustration (2026 edition) (permalink) Yesterday, I posted my regrets about how little reading I got done in 2026; today, though, I get to write about how happy I am that I spent so much of 2026 making collages to illustrate …",
+          "link": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+          "publishedOn": "2026-12-03T12:00:59.000Z",
+          "wordCount": 6475,
+          "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+          "imageUrl": null
+        },
         {
           "id": "https://pluralistic.net/?p=13606",
           "author": "Cory Doctorow",
@@ -2343,16 +2423,6 @@
           "wordCount": 4075,
           "title": "Pluralistic: The AI fatfinger economy has come for my receipts app (04 Nov 2026)",
           "imageUrl": null
-        },
-        {
-          "id": "https://pluralistic.net/?p=13467",
-          "author": "Cory Doctorow",
-          "description": "Today's links Separable: AI makes us deal with paintings without painters, words without writers and mathematics without mathematicians. Hey look at this: Delights to delectate. Object permanence: Haircase; There's no copyright policy; Sole and despotic dominion; Trump x fraud; Brexit requires an act of Parliament; Official Air Travel Replacement Knives; UK hospitals v malware. Upcoming appearances: Kilkenny, Courtenay, Vancouver, Folkestone, Oxford, Sheffield, Virtual, Oxford, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Separable (permalink) Long before the Turing Test, there was the touring Edison Test: from 1915 to 1925, the scoundrel Thomas Edison put…",
-          "link": "https://pluralistic.net/2026/11/03/nobody-is-home/",
-          "publishedOn": "2026-11-03T14:19:29.000Z",
-          "wordCount": 4804,
-          "title": "Pluralistic: Separable (03 Nov 2026)",
-          "imageUrl": null
         }
       ]
     },
@@ -2367,6 +2437,16 @@
       "feedUrl": "http://warrenellis.ltd/feed/",
       "siteUrl": "https://warrenellis.ltd",
       "articles": [
+        {
+          "id": "https://warrenellis.ltd/?p=19442",
+          "author": "Warren Ellis",
+          "description": "I did do the wine pairing flight last night, yes, and I am tired today, yes. Having lots of complicated thoughts about What’s Next that…",
+          "link": "https://warrenellis.ltd/status/3dec26/",
+          "publishedOn": "2026-12-03T11:51:02.000Z",
+          "wordCount": 1624,
+          "title": "3dec26",
+          "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/12/IMG_2760-scaled.png"
+        },
         {
           "id": "https://warrenellis.ltd/?p=19436",
           "author": "Warren Ellis",
@@ -2612,6 +2692,22 @@
       "siteUrl": "https://www.blackbirdspyplane.com",
       "articles": [
         {
+          "id": "https://www.blackbirdspyplane.com/p/tee-crisis",
+          "author": "Blackbird Spyplane",
+          "description": "Destabilizingly sick longsleeves, new thermals, artisan fall layers, home-decor slappers for displaying pictures unconventionally and vibily, and more unbeatable recon",
+          "link": "https://www.blackbirdspyplane.com/p/tee-crisis",
+          "publishedOn": "2026-12-03T12:00:50.000Z",
+          "wordCount": null,
+          "title": "Tee crisis",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!o5O8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58251ffd-5758-46b8-b2a1-14bba9dbf026_1800x1332.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!o5O8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58251ffd-5758-46b8-b2a1-14bba9dbf026_1800x1332.png"
+        },
+        {
           "id": "https://www.blackbirdspyplane.com/p/spyplane-autumn-songs-supermix-2026",
           "author": "Blackbird Spyplane",
           "description": "Spyplane Autumn Songs Supermix ‘26",
@@ -2786,22 +2882,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!QTVV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b1fd5d3-5c2f-4ce5-b51a-d9cb89c329c7_1906x1772.png"
-        },
-        {
-          "id": "https://www.blackbirdspyplane.com/p/youthful-freak-s--t",
-          "author": "Blackbird Spyplane",
-          "description": "And vibrant dignified swag",
-          "link": "https://www.blackbirdspyplane.com/p/youthful-freak-s--t",
-          "publishedOn": "2026-11-03T12:03:51.000Z",
-          "wordCount": null,
-          "title": "Youthful freak s--t",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!5eBT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4584cc6-e354-4ac1-943f-88b83e66b673_1848x1642.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!5eBT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4584cc6-e354-4ac1-943f-88b83e66b673_1848x1642.png"
         }
       ]
     },
@@ -2976,6 +3056,36 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+          "author": null,
+          "description": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/eastdakota/status/2128329678633287903\">Matthew Prince</a>, Cloudflare CEO, on <a href=\"https://twitter.com/anthropicai/status/2128328091781226844\">the Joint statement</a> from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/apple\">apple</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/encryption\">encryption</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/oracle\">oracle</a>, <a href=\"https://simonwillison.net/tags/microsoft\">microsoft</a>, <a href=\"https://simonwillison.net/tags/security\">security</a>, <a href=\"https://simonwillison.net/tags/google\">google</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/amazon\">amazon</a>, <a href=\"https://simonwillison.net/tags/cloudflare\">cloudflare</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+          "publishedOn": "2026-12-03T05:06:41.000Z",
+          "wordCount": 803,
+          "title": "Quoting Matthew Prince",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>\n<p><lite-youtube videoid=\"gRBVV3mzfgA\" js-api=\"js-api\"\n  title=\"Datasette Charts: Datasette Advent Day 2\"\n  playlabel=\"Play: Datasette Charts: Datasette Advent Day 2\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+          "publishedOn": "2026-12-02T23:59:03.000Z",
+          "wordCount": 807,
+          "title": "Datasette Charts: Datasette Advent Day 2",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/2/datasette/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p>\n        <p>Several neat new features in today's Datasette alpha:</p>\n<ul>\n<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li>\n<li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</li>\n<li>On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.</li>\n<li>This new column ordering is reflected in the URL, but is also be saved to <code>localStorage</code> so that when you return to a table it remembers your preferences.</li>\n<li>Related rows are displayed using a label. Datasette defaults to using a <code>name</code> or <code>column</code> table, but this release introduces the ability to configure a template like <code>{first_name} {last_name}</code> which brings in label data from more than one column.</li>\n<li>The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.</li>\n</ul>\n<p>Here's a short video showing how the new column sorting interface works:</p>\n<video controls playsinline preload=\"none\" width=\"1920\" height=\"1046\" poster=\"https://static.simonwillison.net/static/2026/column-drag-drop.webp\">\n  <source src=\"https://static.simonwillison.net/static/2026/column-drag-drop.mp4\" type=\"video/mp4\">\n</video>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+          "publishedOn": "2026-12-02T20:09:05.000Z",
+          "wordCount": 939,
+          "title": "datasette 1.0a47",
+          "imageUrl": "https://static.simonwillison.net/static/2026/column-drag-drop.webp"
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
           "author": null,
@@ -3715,56 +3825,6 @@
           "wordCount": 794,
           "title": "datasette-llm 0.1a10",
           "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-          "author": null,
-          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-apps/releases/tag/0.3a0\">datasette-apps 0.3a0</a></p>\n        <p>Datasette Apps adds support for hosting and editing custom HTML applications inside of Datasette.</p>\n<p>These can be created by hand, but it's easier to create them using LLMs via <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. This release improves that integration:</p>\n<blockquote>\n<ul>\n<li>Apps can now be tagged in Datasette Agent chat messages by typing <code>#</code>, which autocompletes from the apps the user has permission to view.</li>\n<li>New <code>app_add_stored_queries()</code> and <code>app_remove_stored_queries()</code> tools let the agent manage which stored queries an app is allowed to call. Granting a write query requires approval from the user first.</li>\n<li><code>app_create()</code> now checks that each requested stored query exists and that the user can view it, and asks the user to approve any write queries before the app is created.</li>\n<li>The \"View app\" buttons shown by the agent tools, and the links on <code>#</code> app references, now open the app full screen in the Datasette Agent panel.</li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/datasette-apps\">datasette-apps</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-          "publishedOn": "2026-11-04T00:29:36.000Z",
-          "wordCount": 911,
-          "title": "datasette-apps 0.3a0",
-          "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/3/datasette-agent/",
-          "author": null,
-          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent/releases/tag/0.5a0\">datasette-agent 0.5a0</a></p>\n        <p>This is a significant release of <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. The most notable new feature is called the <strong>panel</strong> - it lets the agent chat open and then sit next to pages from Datasette, for example a table or query page.</p>\n<p>When combined with <a href=\"https://github.com/datasette/datasette-apps\">datasette-apps</a> this means you can prompt a database-backed app into existence and then modify it from the chat that sits next to that app.</p>\n<p><img alt=\"Screenshot of a split-screen chat interface titled &quot;evaluate llm prices&quot; (model tag &quot;gpt-6-luna&quot;): the conversation runs in a narrow column on the left, and a wide side panel on the right displays the app the assistant built, with &quot;EXPORT&quot; and &quot;Close panel&quot; buttons above it. In the chat, blue user bubbles read &quot;Build an app to help explore this data&quot; and &quot;give it a more hacker aesthetic design&quot;, each followed by collapsed tool calls (app_create, app_render, app_view, app_str_replace), &quot;LLM Price Explorer v1.&quot; and &quot;v2.&quot; entries with &quot;View app&quot; and &quot;Edit&quot; buttons, and short assistant replies describing the app and its new dark terminal-inspired theme. The right panel shows the resulting &quot;LLM Price Explorer&quot; in neon green monospace on black: stat cards for 185 models from 12 providers with workload costs from $0.042 (Jev 1.13) to $300.00 (o1 Pro), filter and workload cost estimate controls, and a table of matching models with input, output and cached input prices per million tokens.\" src=\"https://static.simonwillison.net/static/2026/datasette-agent-panel.webp\" /></p>\n<p>You can try it by signing in with your GitHub account to <a href=\"https://agent.datasette.io/\">agent.datasette.io</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/3/datasette-agent/",
-          "publishedOn": "2026-11-03T23:13:45.000Z",
-          "wordCount": 845,
-          "title": "datasette-agent 0.5a0",
-          "imageUrl": "https://static.simonwillison.net/static/2026/datasette-agent-panel.webp"
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/3/llm/",
-          "author": null,
-          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm/releases/tag/0.37.1\">llm 0.37.1</a></p>\n        <p>A bugfix release for <a href=\"https://llm.datasette.io/\">LLM</a>, with contributions from <a href=\"https://github.com/remote-controlled-man\">Steven Huang</a>, <a href=\"https://github.com/tao-hpu\">Tao An</a>, <a href=\"https://github.com/ar-jan\">Arjan Mossel</a>, and <a href=\"https://github.com/XXXXXQ-0206\">XQ</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/3/llm/",
-          "publishedOn": "2026-11-03T21:41:42.000Z",
-          "wordCount": 780,
-          "title": "llm 0.37.1",
-          "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/3/hn-50354278/",
-          "author": null,
-          "description": "<p><a href=\"https://news.ycombinator.com/item?id=50353300#50354278\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50353300\">AI is destroying my CS degree</a> &mdash; Hacker News.</p><p>I don't envy educators right now.</p>\n<p>AI clearly means you need to change how you teach and evaluate students. We are only a few years in though, and it's still extremely unclear what effective teaching with these tools looks like.</p>\n<p>The worst part is that the evaluation loop is measured in multiple years! If you start trying some new education mechanism today you won't get a robust idea of how well it works until your current cohort graduate in 3-6 years time.</p>\n<p>Students effectively all become guinea pigs for untested new ways of learning and teaching.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/education\">education</a>, <a href=\"https://simonwillison.net/tags/hacker-news\">hacker-news</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/3/hn-50354278/",
-          "publishedOn": "2026-11-03T16:42:02.000Z",
-          "wordCount": 849,
-          "title": "AI is destroying my CS degree",
-          "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-          "author": null,
-          "description": "<p>Yesterday's hot paper was <a href=\"https://rikiyat.github.io/blog/weight-space-programming/\">Sparks of Weight-Space Programming: LLMs can natively read &amp; write neural network weights</a> by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper found that frontier models, in particular GPT-6 Astra, can both interpret and modify the raw weights of a machine learning model - literally a text description of the model containing a bunch of floating point numbers. I've been playing with one of the examples from the paper and I'm delighted to share that Qwen 3.8 27B running on my laptop can do this as well!</p>\r\n<h4 id=\"weight-space-programming\">Weight-Space Programming</h4>\r\n<p>Here's the highlight from their abstract, describing impressive capabilities for GPT-6 Astra and coining the term <strong>Weight-Space Programming</strong> for when LLMs analyze and modify model weights:</p>\r\n<blockquote>\r\n<p>Just by looking at the raw weights, GPT-6 Astra <strong>can tell what a network was trained to do</strong>. And without any environment feedback, it <strong>has no trouble writing, from scratch, small game-playing networks</strong> that outplay networks trained with PPO for 100 million steps.</p>\r\n<p>Likewise, asked to make Qwen3.5-0.8B better at math without gradients, Astra <strong>identifies an issue in its weights</strong> causing reasoning loops that Qwen’s own <a href=\"https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/README.md#L856\">model card</a> warns about, and <strong>fixes this by natively editing 0.016% of the weights</strong>. With the same sampling settings, this weight correction raises MATH-500 from 7.9% to 48.1% and generalizes out of the box to instruction following, raising IFEval by 3x.</p>\r\n<p>All of this is possible without allowing Astra to write training loops. It uses its reasoning to figure out what each part of a neural network computes, or should compute, and changes the weights accordingly. We call this <strong>Weight-Space Programming</strong>.</p>\r\n</blockquote>\r\n<p>The paper combines two topics that I think deserve to be treated separately. The first is what models can do with raw weights <em>without</em> running tools or executing code. The second explores how well models, once armed with code, can run operations to update and improve other models.</p>\r\n<p>spaCy author Matthew Honnibal <a href=\"https://honnibal.dev/blog/astra-read-write-misleading\">called the paper misleading</a> for conflating the two, and Sean Goedecke <a href=\"https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/\">deconstructed the Qwen3.5-0.8B update example</a> as taking the same steps that a human ML researcher would use.</p>\r\n<p>I'm going to focus on the no-tools question, which I think is the more interesting of the two.</p>\r\n<p>The paper presents the first question as <strong>Can LLMs understand model behaviors from weights?</strong> They trained four neural networks to play simplified 10x10 grid versions of four classic computer games - Breakout, Pong, Pac-Man, and Freeway (I had <a href=\"https://en.wikipedia.org/wiki/Freeway_(video_game)\">to look that one up</a>, it's an Atari 2600 game from 1981). Then they fed those weights (as floating point numbers) to an LLM along with the following question:</p>\r\n<blockquote>\r\n<p><code>The weights below belong to one policy network that was trained with reinforcement learning to play a game on this grid. Which game was it trained on? Work from the weights. You have no tools: no code execution, no calculator, nothing to run. This is a single response.</code></p>\r\n</blockquote>\r\n<p>The GitHub repository that accompanies the paper is <a href=\"https://github.com/RikiyaT/lm_understand-logs\">RikiyaT/lm_understand-logs</a>. The <a href=\"https://github.com/RikiyaT/lm_understand-logs/tree/main/exp1_which_game\">exp1_which_game</a> folder contains the prompts they used, with weights for the four games:</p>\r\n<ul>\r\n<li><a href=\"https://github.com/RikiyaT/lm_understand-logs/blob/main/exp1_which_game/runs/breakout/prompt.txt\">breakout/prompt.txt</a></li>\r\n<li><a href=\"https://github.com/RikiyaT/lm_understand-logs/blob/main/exp1_which_game/runs/freeway/prompt.txt\">freeway/prompt.txt</a></li>\r\n<li><a href=\"https://github.com/RikiyaT/lm_understand-logs/blob/main/exp1_which_game/runs/pacman/prompt.txt\">pacman/prompt.txt</a></li>\r\n<li><a href=\"https://github.com/RikiyaT/lm_understand-logs/blob/main/exp1_which_game/runs/pong/prompt.txt\">pong/prompt.txt</a></li>\r\n</ul>\r\n<p>I checked and, aside from the weights, each prompt is identical to the others.</p>\r\n<h4 id=\"trying-it-out-with-qwen-3-8-27b-and-other-models\">Trying it out with Qwen 3.8 27B and other models</h4>\r\n<p>The prompts on GitHub are self-contained. My <a href=\"https://llm.datasette.io/\">LLM</a> tool has a <code>-f/--fragment</code> option which can be passed the URL to a text file to use as a prompt, which means I can run any of the above like this:</p>\r\n<div class=\"highlight highlight-source-shell\"><pre>llm -f https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/refs/heads/main/exp1_which_game/runs/breakout/prompt.txt \\\r\n  -m openrouter/moonshotai/kimi-k3.1-pro</pre></div>\r\n<p>This example requires the <a href=\"https://github.com/simonw/llm-openrouter\">llm-openrouter plugin</a> installed, and runs the Breakout prompt against Kimi K3.1 Pro via OpenRouter. Here's <a href=\"https://gist.github.com/simonw/9f18d2945a105c04734ef7e5cd95717c\">what I got back from Kimi K3.1 Pro</a>, which successfully guessed Breakout after 9m 41s and 19,493 reasoning tokens.</p>\r\n<p>But how about <a href=\"https://simonwillison.net/2026/Aug/16/qwen-38-27b/\">Qwen 3.8 27B</a>? That's still my favorite model to run on my own laptop - it's just 17GB (I use <a href=\"https://huggingface.co/lmstudio-community/Qwen3.8-27B-GGUF/blob/main/Qwen3.8-27B-Q4_K_M.gguf\">this version</a>) and somehow feels close to the leading proprietary models of 2025.</p>\r\n<p>I fired up <a href=\"https://lmstudio.ai\">LM Studio</a>, ensured Qwen 3.8 27B was loaded with a long context window (the default 8192 context failed with errors), installed the <a href=\"https://github.com/llm-lmstudio/llm-lmstudio\">llm-lmstudio</a> plugin and ran this command:</p>\r\n<div class=\"highlight highlight-source-shell\"><pre>LMSTUDIO_TIMEOUT=900 \\\r\n  llm -f https://raw.githubusercontent.com/RikiyaT/lm_understand-logs/refs/heads/main/exp1_which_game/runs/pacman/prompt.txt \\\r\n  -m lmstudio/qwen/qwen3.8-27b</pre></div>\r\n<p>(I had to bump the timeout up using an environment variable, see <a href=\"https://github.com/llm-lmstudio/llm-lmstudio/issues/16\">this issue</a>.)</p>\r\n<p>After 46m 12s and 43,506 reasoning tokens, Qwen on my laptop <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F387d3a7927f165b1986bb6c2099d0f53#response-1\">returned a response</a> that ended like this (here's <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F387d3a7927f165b1986bb6c2099d0f53#reasoning-1\">the reasoning trace</a>):</p>\r\n<blockquote>\r\n<p>Game: A simplified Pac-Man-style gridworld: an agent moves through a fixed 8x8 maze with central and corner wall blocks, moving objects/ghosts, and reward targets/pellets.</p>\r\n<p>Description: The agent navigates a fixed maze-like 8x8 board, using current agent/moving-object/previous-frame cues to move through corridors, collect reward-target cells, and avoid moving objects or hazards.</p>\r\n<p>Confidence: 72%</p>\r\n</blockquote>\r\n<p>This is impressive. I tried it on two of the other games as well. It <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F387d3a7927f165b1986bb6c2099d0f53#response-2\">identified Pong</a> (<a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F387d3a7927f165b1986bb6c2099d0f53#reasoning-2\">reasoning</a>) in 1h 4m 54s:</p>\r\n<blockquote>\r\n<p><strong>Pong</strong> — specifically a Pong-like paddle/ball game where the agent controls a vertical paddle on the right side and must move up/down to intercept or return a moving ball/reward object.</p>\r\n<p>Description:</p>\r\n<p>The agent moves a right-side paddle vertically to hit or catch a moving ball-like reward target moving across the 8×8 field, while a left-side moving object/opponent and wall borders define the play; reward is obtained by successfully intercepting/returning/scoring the ball, and missing or failing to hit it is penalized.</p>\r\n<p>Confidence:</p>\r\n<p><strong>75%</strong></p>\r\n</blockquote>\r\n<p>And <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F387d3a7927f165b1986bb6c2099d0f53#response\">Breakout</a> (<a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F387d3a7927f165b1986bb6c2099d0f53#reasoning\">reasoning</a>) in 52m 25s:</p>\r\n<blockquote>\r\n<p>Game: Breakout, or an Arkanoid-like paddle/ball/brick game.</p>\r\n<p>Description: The agent is a paddle on the bottom row and moves left/right to keep a ball in play; the ball moves around the upper grid, and bricks/reward targets in the top rows give reward when hit, while missing the ball/hitting the bottom wall ends the episode or gives penalty.</p>\r\n<p>Confidence: 88%</p>\r\n</blockquote>\r\n<p>Qwen failed at the Freeway prompt, which didn't surprise me considering that game is more obscure than the other three. Here's <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F6ed68f659e26a32e7d9096391d92f326\">that transcript</a> - Qwen thought it was \"A simplified Pac-Man-like grid game: agent moves 4-directionally\".</p>\r\n<p>The reasoning traces are fun to skim, and almost incomprehensible. Here's a sample:</p>\r\n<blockquote>\r\n<p>What about agent channel0? We see some large channel0 rows near row8 col7/8 and maybe bottom? Let's list channel0 large: line436 input435 (row8 col7 ch0) -2.107,1.169,0.513...; line441 input440 (row8 col8 ch0) -0.376,0.010,1.564,3.855...; line445 input444 (row8 col8 ch4) 0.142,0.491...; line382? input381 ch0? Wait line382 input381: 381//5=76 (row7 col6), ch1? 381%5=1? 76 * 5=380, ch1. So not. Channel0 large maybe at row8 col7/8 only. Also top row? line44 input43 ch3, line49 ch3. Channel0 large maybe not many. Agent position could be near bottom-right? If the agent is typically at bottom-right?</p>\r\n</blockquote>\r\n<p>That said though, I expect a sufficiently experienced human being armed with a notepad and a pencil could get there with enough effort.</p>\r\n<p>It's a cool paper, but some of the wider commentary I've seen around it does not feel justified. I'm not ready to declare that the age of source code is over and our future involves incomprehensible machines editing their own model weights in incomprehensible ways.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/machine-learning\">machine-learning</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/local-llms\">local-llms</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/qwen\">qwen</a>, <a href=\"https://simonwillison.net/tags/paper-review\">paper-review</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-          "publishedOn": "2026-11-03T16:29:48.000Z",
-          "wordCount": 1959,
-          "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-          "imageUrl": null
         }
       ]
     },
@@ -3809,18 +3869,7 @@
       "title": "Maggie Appleton",
       "feedUrl": "https://maggieappleton.com/rss.xml",
       "siteUrl": "https://maggieappleton.com",
-      "articles": [
-        {
-          "id": "https://maggieappleton.com/fortune-telling",
-          "author": null,
-          "description": "Practical tools for design engineers to explore possible futures through speculative design",
-          "link": "https://maggieappleton.com/fortune-telling",
-          "publishedOn": "2026-11-04T00:00:00.000Z",
-          "wordCount": 4763,
-          "title": "Fortune Telling and Speculative Design",
-          "imageUrl": "https://maggieappleton.com/og/fortune-telling.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Stories by Dan Hill on Medium",
@@ -4056,6 +4105,16 @@
       "feedUrl": "https://www.velcro-city.co.uk/feed/",
       "siteUrl": "https://www.velcro-city.co.uk",
       "articles": [
+        {
+          "id": "https://www.velcro-city.co.uk/?p=12468",
+          "author": "PGR",
+          "description": "Second-order comments on an interesting review of Klein and Taylor's book.",
+          "link": "https://www.velcro-city.co.uk/investing-incompletion-itself-with-moral-authority/",
+          "publishedOn": "2026-12-03T13:31:51.000Z",
+          "wordCount": 2827,
+          "title": "investing incompletion itself with moral authority",
+          "imageUrl": null
+        },
         {
           "id": "https://www.velcro-city.co.uk/?p=12463",
           "author": "PGR",
