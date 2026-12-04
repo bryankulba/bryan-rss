@@ -2,10 +2,129 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-03T20:30:03.118Z</updated>
+    <updated>2026-12-04T12:53:57.731Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[A new map of tea]]></title>
+        <id>https://interconnected.org/home/2026/12/04/tea</id>
+        <link href="https://interconnected.org/home/2026/12/04/tea"/>
+        <updated>2026-12-04T09:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Two things I love:
+Tea
+Ternary diagrams.
+Ternary diagrams are those triangular plots you see for showing soil mixes, or citrus cultivars, or chocolate. I collected some faves here (2024).
+One of the joys of ChatGPT is being able to indulge frivolous investigations.
+In which spirit, I spent far too long making and iterating this original tea ternary (tearnary?) plot.
+
+Behold, the landscape of tea!
+To help you read it: the corners represent 100% tea, or 100% milk, or 100% “other” (like tapioca or alcohol). As you get further from that corner, that means less of whatever it is.
+Different drinks are located according to their composition by volume.
+Serving size is shown as the size of the circle; cold drinks have a blue outline.
+Not all teas are shown. But many!
+So your everyday British builde…]]></summary>
+        <author>
+            <name>Interconnected</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Webcurios 04/12/26]]></title>
+        <id>https://webcurios.co.uk/?p=1832</id>
+        <link href="https://webcurios.co.uk/webcurios-04-12-26/"/>
+        <updated>2026-12-04T06:23:23.000Z</updated>
+        <summary type="html"><![CDATA[Reading Time:  39 minutes   HELLO I AM BACK AGAIN HELLO! It’s been quite a weird fortnight – I have had to very much binge GTAVI as I have to file my copy on it on Monday and so as a result I have been somewhat less-engaged with the wider world than I ordinarily am, which means I have…
+Continue reading →]]></summary>
+        <author>
+            <name>admin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If you did Spotify Wrapped this year, here’s a Google...]]></title>
+        <id>https://kottke.org/26/12/0050108-heres-a-google-sheet-that</id>
+        <link href="https://kottke.org/26/12/0050108-heres-a-google-sheet-that"/>
+        <updated>2026-12-04T01:40:00.000Z</updated>
+        <summary type="html"><![CDATA[If you did Spotify Wrapped this year, here’s a Google Sheet that’ll help you find your audio twin. (Mine lives in Canada, north of Toronto?) See also Find My Audio Twin.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI and the Necessary Pain of Creation]]></title>
+        <id>https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation</id>
+        <link href="https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation"/>
+        <updated>2026-12-04T00:46:00.000Z</updated>
+        <summary type="html"><![CDATA[Like many prominent creators with signature styles, the folks at Kurzgesagt are dealing with people armed with increasingly powerful AI tools uploading look-alike videos1 to YouTube, presumably for profit. Here’s their response (riffing on Ira Glass).
+It is incredibly disheartening to see the worst people threatening our existence with literal garbage, but this is much bigger than Kurzgesagt. Generative AI is threatening to destroy something that we all can’t easily get back again: The Pain of Creation.
+One of the hardest parts of becoming good as a creative is this cruel phase of disconnection. You have enough taste and understanding of what “good” looks or feels like — but you are not able to create it yourself yet. You draw, animate, paint or write and you know it’s only OK. Maybe not even that.
+This is a painful sting and an insult to your ego. But it is also critically important. Because in this space between knowing what good is supposed to be and your inability to produce it, your creative growth is happening. It is here where you get better. You can’t become great at anything if you don’t experience and power through these unpleasant emotions.
+
+	
+What’s the phrase? Often imitated, never duplicated. ↩
+
+
+ 
+
+        
+         
+Tags: art · artificial intelligence · creativity · kurzgesagt · video]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Creating tables and data entry in Datasette (Datasette Advent Day 3)]]></title>
+        <id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</id>
+        <link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"/>
+        <updated>2026-12-03T23:59:21.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=i3dfR7xm3iI">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>
+Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the "label column" for a table (<a href="https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column">added in Datasette 1.0a47</a>), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>
+<p><lite-youtube videoid="i3dfR7xm3iI" js-api="js-api"
+  title="Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+  playlabel="Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+> </lite-youtube></p>
+
+<p>In this video I used this <code>uvx</code> command to launch Datasette without needing to first install it:</p>
+<pre><code>uvx --pre datasette sightings.db --create --root
+</code></pre>
+<p>The <code>--pre</code> gets me the latest Datasette alpha, <code>--create</code> causes it to create that <code>sightings.db</code> database if it does not yet exist, and the <code>--root</code> option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The largest wildlife crossing in the world has opened; it...]]></title>
+        <id>https://kottke.org/26/12/0050104-the-largest-wildlife-cros</id>
+        <link href="https://kottke.org/26/12/0050104-the-largest-wildlife-cros"/>
+        <updated>2026-12-03T23:57:03.000Z</updated>
+        <summary type="html"><![CDATA[The largest wildlife crossing in the world has opened; it crosses the 8 lanes of traffic of the 101 near LA. “The pathway was designed to be used by mountain lions, coyotes, badgers, deer, lizards, butterflies and other animals.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“After the midterms, many are saying the threat to...]]></title>
+        <id>https://kottke.org/26/12/0050101-they-are-dangerously-mist</id>
+        <link href="https://kottke.org/26/12/0050101-they-are-dangerously-mist"/>
+        <updated>2026-12-03T22:32:00.000Z</updated>
+        <summary type="html"><![CDATA[“After the midterms, many are saying the threat to democracy is over or never really existed. They are dangerously mistaken.” Yes, 10000% this. Anyone who actually thinks this should not really be listened to ever again, about anything!]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mona Chalabi has been named Public Artist in Residence...]]></title>
+        <id>https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam</id>
+        <link href="https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam"/>
+        <updated>2026-12-03T21:37:00.000Z</updated>
+        <summary type="html"><![CDATA[Mona Chalabi has been named Public Artist in Residence for the NYC Mayor’s Office. “Zohran Mamdani is turning visual art and data journalism into official functions of the NYC Mayor’s Office.” This is such a smart move — Mamdani is doing all sorts of interesting things.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Paper Trail]]></title>
         <id>https://kottke.org/26/12/paper-trail</id>
@@ -30,6 +149,28 @@ Tags: crying at work · Don Hertzfeldt]]></summary>
         <summary type="html"><![CDATA[Swayanta is an astronomy simulator that runs entirely in your web browser. You can take a tour of the solar system or enter your birthday for a personalized trip (which I found quite moving, actually).]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-graphql 3.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/3/datasette-graphql/</id>
+        <link href="https://simonwillison.net/2026/Dec/3/datasette-graphql/"/>
+        <updated>2026-12-03T19:04:57.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette-graphql/releases/tag/3.1a0">datasette-graphql 3.1a0</a></p>
+        <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>
+<ul>
+<li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href="https://github.com/simonw/datasette-graphql/issues/97">#97</a></li>
+<li>Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. <a href="https://github.com/simonw/datasette-graphql/pull/106">#106</a></li>
+<li>GraphiQL now sends queries to the correct endpoint when Datasette is running with a <code>base_url</code>, including in <a href="https://lite.datasette.io/">Datasette Lite</a>. <a href="https://github.com/simonw/datasette-graphql/pull/106">#106</a></li>
+<li>Now requires Datasette 1.0a47 or later.</li>
+</ul>
+<p>Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has <a href="">links to those</a> in a bunch of places now, for example <a href="https://lite.datasette.io/?install=datasette-graphql&amp;url=https://gist.githubusercontent.com/simonw/77d1a7cdb8df33e32b5f7fcd9c31405d/raw/github.db#/graphql/github?query=%0A%7B%0A%20%20issues%20%7B%0A%20%20%20%20nodes%20%7B%0A%20%20%20%20%20%20number%0A%20%20%20%20%20%20title%0A%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20id%0A%20%20%20%20%20%20%20%20login%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A">this one</a>.</p>
+<p>I had to bump to <a href="https://github.com/graphql/graphiql/blob/main/packages/graphiql/CHANGELOG.md#412">GraphiQL 4.1.2</a> but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/graphql">graphql</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -5976,177 +6117,6 @@ Tags: astronomy · Brendan Larsen · photography · satellites · Vincent Lafore
         <updated>2026-11-05T06:17:49.000Z</updated>
         <author>
             <name>BruceS</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Office Ambience 514]]></title>
-        <id>https://www.thewire.co.uk/audio/tracks/office-ambience-514</id>
-        <link href="https://www.thewire.co.uk/audio/tracks/office-ambience-514"/>
-        <updated>2026-11-05T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The full chart:
-
-Casserley/Marzan/Van Schouwburg/Wachsmann
-    
- Being
-    
-Bead)
-
-Alvin Curran Conducts Iato Orchestra
-    
- Roman Ruins
-    
-We Insist!)
-
-FuzzyToyShip
-    
- Maiden Voyage
-    
-ato.archives)
-
-Germ Lattice
-    
- Gipping Through The Ages
-    
-Horn Of Plenty)
-
-Gordan
-    
-Gastarbeiter
-    
-Glitterbeat)
-
-Agnes Haus
-    
- Eidolon
-    
-Line)
-
-Salamat Ali Khan
-    
-Metamusik Festival Berlin 74 Vol II
-    
-Black Truffle)
-
-Moose Wrench
-    
-Mr Sidequest
-    
-Bandcamp)
-
-Robert Mitchell & Corey Mwamba
-    
-In The Blood
-    
-Discus)
-
-Mona Mur Trio
-    
-Les Chansons Brutales
-    
-play loud!)
-
-ONJQ
-    
-Otomo Yoshihide’s New Jazz Quintet China Tour 2025
-    
-Little Stone)
-
-Mikel Rouse
-    
-Don't Quote Terror
-    
-Bandcamp)
-
-Sopraterra
-    
-Ashes Of A Numb Day
-    
-Präsens Editionen)
-
-Sweat
-    
-In Dreams
-    
-Tee Pee)
-
-Lý Trang
-    
-Microhabitat
-    
-ato.archives)]]></summary>
-        <author>
-            <name>The Wire: Home</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Socialising Digital Infrastructure]]></title>
-        <id>https://disjunctionsmag.com/articles/socialising-digital-infra</id>
-        <link href="https://disjunctionsmag.com/articles/socialising-digital-infra"/>
-        <updated>2026-11-05T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Programs for post-capitalist platforms]]></summary>
-        <author>
-            <name>Disjunctions Magazine</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Research Tests Whether AI Models Know Their Own Thoughts]]></title>
-        <id>https://www.quantamagazine.org/?p=168572</id>
-        <link href="https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"/>
-        <updated>2026-11-04T15:32:52.000Z</updated>
-        <summary type="html"><![CDATA[By injecting “thoughts” directly into large language models, researchers are trying to map out AI’s capacity for introspection.            
-The post New Research Tests Whether AI Models Know Their Own Thoughts first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Ben Brubaker</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-llm 0.1a10]]></title>
-        <id>https://simonwillison.net/2026/Nov/4/datasette-llm/</id>
-        <link href="https://simonwillison.net/2026/Nov/4/datasette-llm/"/>
-        <updated>2026-11-04T15:26:02.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-llm/releases/tag/0.1a10">datasette-llm 0.1a10</a></p>
-        <p>Fixes a <a href="https://github.com/datasette/datasette-llm/pull/11">bug</a> that affected my <a href="https://agent.datasette.io/">agent.datasette.io</a> demo site, where the set of available LLM models was not correctly restricted to just those in the configuration.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/llm">llm</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[See You Thursday]]></title>
-        <id>https://kottke.org/26/11/see-you-thursday</id>
-        <link href="https://kottke.org/26/11/see-you-thursday"/>
-        <updated>2026-11-04T14:30:00.000Z</updated>
-        <summary type="html"><![CDATA[I’m taking the day off from the site today — feeling crispy from a little too much work lately. Besides, everyone’s gonna be too busy huffing US midterm election results to pay any attention to anything else. In the meantime, you can spend some time with my poorly timed Election Day post celebrating 10 years of the KDO membership program that gets into all the stuff I’ve been busy working on around here.
-
- 
-
-        
-         
-Tags: kottke.org]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pluralistic: The AI fatfinger economy has come for my receipts app (04 Nov 2026)]]></title>
-        <id>https://pluralistic.net/?p=13471</id>
-        <link href="https://pluralistic.net/2026/11/04/genius-scan-is-neither/"/>
-        <updated>2026-11-04T11:45:02.000Z</updated>
-        <summary type="html"><![CDATA[Today's links The AI fatfinger economy has come for my receipts app: Every heretofore useful button now summons a useless AI genie. Hey look at this: Delights to delectate. Object permanence: Army Times v Rumsfeld; RIAA v soccer mom; Skateboard truck table; Internet scare-story prof won't show her workings; IoT botnet v Liberia; BLM v TPP. Upcoming appearances: Kilkenny, Courtenay, Vancouver, Folkestone, Oxford, Sheffield, Virtual, Oxford, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. The AI fatfinger economy has come for my receipts app (permalink) "AI is being shoved down our throats" can mean any of several things. It can mean that our bosses are demandi…]]></summary>
-        <author>
-            <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[4nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19252</id>
-        <link href="https://warrenellis.ltd/status/4nov26/"/>
-        <updated>2026-11-04T11:37:37.000Z</updated>
-        <summary type="html"><![CDATA[Saturday night, I started to get sick. Not ideal, as on Sunday we had to drive down south to visit the kid and her partner.…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
         </author>
     </entry>
     <entry>
