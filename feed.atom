@@ -2,10 +2,69 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-05T05:56:39.349Z</updated>
+    <updated>2026-12-05T19:51:36.258Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Quoting Joint statement from OpenAI and Anthropic]]></title>
+        <id>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</id>
+        <link href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"/>
+        <updated>2026-12-05T18:13:53.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote cite="https://openai.com/index/joint-statement-recent-advances-cryptography/"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p>
+<p>We strongly support the <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">government’s call⁠</a> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic’s recent papers on lattice cryptography⁠</a>.</p></blockquote>
+<p class="cite">&mdash; <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement from OpenAI and Anthropic</a>, on recent advances in cryptography</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/ai-security-research">ai-security-research</a>, <a href="https://simonwillison.net/tags/openai">openai</a>, <a href="https://simonwillison.net/tags/cryptography">cryptography</a>, <a href="https://simonwillison.net/tags/ai">ai</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[the next vibe shift]]></title>
+        <id>https://www.8ball.report/p/the-next-vibe-shift-chuddite-slopulism</id>
+        <link href="https://www.8ball.report/p/the-next-vibe-shift-chuddite-slopulism"/>
+        <updated>2026-12-05T14:36:25.000Z</updated>
+        <summary type="html"><![CDATA[my recent article for unherd on the next vibe shift]]></summary>
+        <author>
+            <name>Sean Monahan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)]]></title>
+        <id>https://pluralistic.net/?p=13632</id>
+        <link href="https://pluralistic.net/2026/12/05/thank-you-come-again/"/>
+        <updated>2026-12-05T14:24:20.000Z</updated>
+        <summary type="html"><![CDATA[Today's links Californians have the legal right to bypass customer service chatbots: AI is what you use if you don't care whether the job is done well. Hey look at this: Delights to delectate. Object permanence: Lesbian sheep; Krishnas x Beatle-ashes; Gingerbread TIE Fighter; "Sun of Suns"; Trump didn't win, Democrats lost. Upcoming appearances: Oxford, San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Californians have the legal right to bypass customer service chatbots (permalink) Any time a company fires a human and replaces them with AI, you can safely assume the company doesn't care whether that task is done well. The…]]></summary>
+        <author>
+            <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Roterfaden: 5dec26]]></title>
+        <id>https://warrenellis.ltd/?p=19456</id>
+        <link href="https://warrenellis.ltd/status/the-roterfaden-5dec26/"/>
+        <updated>2026-12-05T11:03:13.000Z</updated>
+        <summary type="html"><![CDATA[I have coveted the Roterfaden notebooks for a few years. They are very expensive, very well made, a discreet logo debossed into the leather on…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Lawrence Lessig]]></title>
+        <id>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</id>
+        <link href="https://simonwillison.net/2026/Dec/5/lawrence-lessig/"/>
+        <updated>2026-12-05T06:14:18.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote cite="https://twitter.com/lessig/status/2117700723345338412"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p>
+<p>So why don’t ordinary people get the same privilege? [...]</p>
+<p>Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p></blockquote>
+<p class="cite">&mdash; <a href="https://twitter.com/lessig/status/2117700723345338412">Lawrence Lessig</a>, Against AI-shaming</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/lawrence-lessig">lawrence-lessig</a>, <a href="https://simonwillison.net/tags/ai-ethics">ai-ethics</a>, <a href="https://simonwillison.net/tags/ai">ai</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Talk Python: Hello Python 3.15, now we can use 3.11]]></title>
         <id>https://simonwillison.net/2026/Dec/4/talk-python/</id>
@@ -205,6 +264,16 @@ So your everyday British builde…]]></summary>
 Continue reading →]]></summary>
         <author>
             <name>admin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[the lame duck and the cooked goose]]></title>
+        <id>https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose</id>
+        <link href="https://www.8ball.report/p/the-lame-duck-and-the-cooked-goose"/>
+        <updated>2026-12-04T03:31:20.000Z</updated>
+        <summary type="html"><![CDATA[the incentives have finally aligned to remove trump from office]]></summary>
+        <author>
+            <name>Sean Monahan</name>
         </author>
     </entry>
     <entry>
@@ -6027,147 +6096,6 @@ Launching that member preview was a little deflating tbh — “no plan survives
         <link href="https://www.velcro-city.co.uk/protect-us-from-what-we-want/"/>
         <updated>2026-11-06T10:24:00.000Z</updated>
         <summary type="html"><![CDATA[Where there's a will, there's a way; where there's no will, there's... whatever this is.]]></summary>
-        <author>
-            <name>PGR</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Webcurios 06/11/26]]></title>
-        <id>https://webcurios.co.uk/?p=1809</id>
-        <link href="https://webcurios.co.uk/webcurios-06-11-26/"/>
-        <updated>2026-11-06T06:23:23.000Z</updated>
-        <summary type="html"><![CDATA[Reading Time:  37 minutes   Something something throw the booky wook at him something something. WHAT A WEEK TO BE ALIVE! A Republican defeat in the mid-terms (now would you all fcuk off and be quiet for a while, America? We have, frankly, had quite enough of you over the past couple of years, maybe just take a quiet…
-Continue reading →]]></summary>
-        <author>
-            <name>admin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dragoncatcher: Is there a there there?]]></title>
-        <id>https://www.robinsloan.com/lab/no-there-there/</id>
-        <link href="https://www.robinsloan.com/lab/no-there-there/"/>
-        <updated>2026-11-06T06:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>The view of nowhere. <a href="https://www.robinsloan.com/lab/no-there-there/">Read here.</a></p>]]></summary>
-        <author>
-            <name>Robin Sloan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic has new rules for its Opus 5.5 model to “steer...]]></title>
-        <id>https://kottke.org/26/11/0049948-steer-it-away-from-recrea</id>
-        <link href="https://kottke.org/26/11/0049948-steer-it-away-from-recrea"/>
-        <updated>2026-11-06T05:23:00.000Z</updated>
-        <summary type="html"><![CDATA[Anthropic has new rules for its Opus 5.5 model to “steer it away from recreating someone else’s specific [video] game”. (From a few days ago but I just saw it…)]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[And in other news, the NY Times is trying to buy...]]></title>
-        <id>https://kottke.org/26/11/0049943-the-ny-times-is-trying-to</id>
-        <link href="https://kottke.org/26/11/0049943-the-ny-times-is-trying-to"/>
-        <updated>2026-11-06T03:22:00.000Z</updated>
-        <summary type="html"><![CDATA[And in other news, the NY Times is trying to buy Letterboxd for a reported price of $330 million.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Salon, one of the last OG general interest web...]]></title>
-        <id>https://kottke.org/26/11/0049942-link</id>
-        <link href="https://kottke.org/26/11/0049942-link"/>
-        <updated>2026-11-06T03:01:00.000Z</updated>
-        <summary type="html"><![CDATA[Salon, one of the last OG general interest web publications, is shutting down. “When Salon launched in November 1995, the web was a very different place.” And: “We have reached the difficult decision that our publishing model is no longer sustainable.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maria Tomazou made a film in Excel]]></title>
-        <id>https://waxy.org/?p=51353</id>
-        <link href="https://vimeo.com/1241981102"/>
-        <updated>2026-11-05T22:30:36.000Z</updated>
-        <summary type="html"><![CDATA[“there is no reason for this film to exist, yet i made it”
-Colossal #]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Video captured by Amy Yolland of three humpback whales...]]></title>
-        <id>https://kottke.org/26/11/0049924-video-captured-by-amy-yol</id>
-        <link href="https://kottke.org/26/11/0049924-video-captured-by-amy-yol"/>
-        <updated>2026-11-05T21:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Video captured by Amy Yolland of three humpback whales breaching one after another. Incredible. Also available on YouTube.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Salon.com shutters suddenly after 31 years]]></title>
-        <id>https://waxy.org/?p=51351</id>
-        <link href="https://www.salon.com/2026/11/05/goodbye-from-salon/"/>
-        <updated>2026-11-05T20:55:47.000Z</updated>
-        <summary type="html"><![CDATA[I hope the archives stay online, but considering the care taken for this announcement, I doubt it
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Subvocal’s glasses turn your silent speech into text at...]]></title>
-        <id>https://kottke.org/26/11/0049933-subvocals-glasses</id>
-        <link href="https://kottke.org/26/11/0049933-subvocals-glasses"/>
-        <updated>2026-11-05T20:06:00.000Z</updated>
-        <summary type="html"><![CDATA[Subvocal’s glasses turn your silent speech into text at 200 wpm — it measures mouth movements with radar? Like many things these days, this is very technically interesting but also creepy and dystopian.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Foursquare was recently acquired and co-founder Dennis...]]></title>
-        <id>https://kottke.org/26/11/0049931-co-founder-dennis-crowley</id>
-        <link href="https://kottke.org/26/11/0049931-co-founder-dennis-crowley"/>
-        <updated>2026-11-05T19:19:00.000Z</updated>
-        <summary type="html"><![CDATA[Foursquare was recently acquired and co-founder Dennis Crowley wrote about it. “Dozens of current and former Foursquare employees have reached out to me to express their frustration with the leadership that led the company to this outcome.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Republicans learn X is the echo chamber]]></title>
-        <id>https://waxy.org/?p=51349</id>
-        <link href="https://www.404media.co/republicans-learn-x-is-an-echo-chamber/"/>
-        <updated>2026-11-05T18:27:34.000Z</updated>
-        <summary type="html"><![CDATA[“the right-wing has spent the last ten years acting as if their memes had moved the country politically”
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Grocery Shopping With a Bow &amp; Arrow]]></title>
-        <id>https://kottke.org/26/11/grocery-shopping-with-a-bow-arrow</id>
-        <link href="https://kottke.org/26/11/grocery-shopping-with-a-bow-arrow"/>
-        <updated>2026-11-05T18:05:00.000Z</updated>
-        <summary type="html"><![CDATA[For a 1992 conceptual art piece called The Hunt, Christian Jankowski survived for a week on goods he shot at the local supermarket with a bow and arrow.
-To rebel against modern society, to return to nature: in pursuit of these primeval instincts, for one week, Jankowski lived off goods he hunted in the supermarket. Instead of stalking animals, he eyed and avoided the supermarket security cameras. Armed heroically with a bow and arrow, Jankowski shot down frozen chickens, butter, toilet paper, and various other essentials. His game, if edible, was not just dead, it was processed on a mass scale. Thus the reaction of the woman working the checkout counter: she remained wholly unimpressed by the trophies of his bargain hunt, which she scanned with the arrows still sticking out of them. He has to pay like everyone else.
-
- 
-
-        
-         
-Tags: art · Christian Jankowski · video]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[a cheap, mendacious world, where what passes for progress almost always turns out to be a confidence game]]></title>
-        <id>https://www.velcro-city.co.uk/?p=12435</id>
-        <link href="https://www.velcro-city.co.uk/a-cheap-mendacious-world-where-what-passes-for-progress-almost-always-turns-out-to-be-a-confidence-game/"/>
-        <updated>2026-11-05T10:00:08.000Z</updated>
-        <summary type="html"><![CDATA[A kazoo requiem for the lab-meat industry.]]></summary>
         <author>
             <name>PGR</name>
         </author>
