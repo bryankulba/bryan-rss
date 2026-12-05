@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-04T22:58:42.519Z</updated>
+    <updated>2026-12-05T05:56:39.349Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Talk Python: Hello Python 3.15, now we can use 3.11]]></title>
+        <id>https://simonwillison.net/2026/Dec/4/talk-python/</id>
+        <link href="https://simonwillison.net/2026/Dec/4/talk-python/"/>
+        <updated>2026-12-04T23:54:46.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>
+I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href="https://lite.datasette.io/">Datasette Lite</a> and <a href="https://agent.datasette.io/">Datasette Agent</a>, my <a href="https://simonwillison.net/2026/Oct/12/python-3-15/">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>
+<p>I got a plug in for the <a href="https://donate.python.org/">PSF annual fundraiser</a> and the <a href="https://us.pycon.org/2027/speaking/guidelines/">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/psf">psf</a>, <a href="https://simonwillison.net/tags/podcast-appearances">podcast-appearances</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)]]></title>
+        <id>https://simonwillison.net/2026/Dec/4/datasette-lite/</id>
+        <link href="https://simonwillison.net/2026/Dec/4/datasette-lite/"/>
+        <updated>2026-12-04T23:34:10.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=NbAp4H3FQms">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>
+Datasette Lite at at <a href="https://lite.datasette.io/">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href="https://pyodide.org/">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p>
+<p>Also features data from the <a href="https://2019.thesquirrelcensus.com/">2019 Squirrel Census</a>! Here are those squirrels <a href="https://lite.datasette.io/?ref=main&amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;_facet=highlight_fur_color&amp;_facet=eating#map=12.5/40.78343/-73.96661">on a map in Datasette Lite</a>.</p>
+<p>See the <a href="https://github.com/simonw/datasette-lite/blob/main/README.md">Datasette Lite documentation</a> for full coverage of the different options supported by the tool.</p>
+<p><lite-youtube videoid="NbAp4H3FQms" js-api="js-api"
+  title="Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+  playlabel="Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Try Turning It Off and On Again. “A fun and fact-filled...]]></title>
         <id>https://kottke.org/26/12/0050107-try-turning-it-off-and-on</id>
@@ -6125,102 +6160,6 @@ To rebel against modern society, to return to nature: in pursuit of these primev
 Tags: art · Christian Jankowski · video]]></summary>
         <author>
             <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quoting Paul Ford]]></title>
-        <id>https://simonwillison.net/2026/Nov/5/paul-ford/</id>
-        <link href="https://simonwillison.net/2026/Nov/5/paul-ford/"/>
-        <updated>2026-11-05T17:34:03.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote cite="https://ftrain.com/aboard-the-web-is-more-than-enough"><p>The web browser is very, very, very powerful software for applications, <em>and the cost of accessing that power is going down seemingly every day</em>.</p></blockquote>
-<p class="cite">&mdash; <a href="https://ftrain.com/aboard-the-web-is-more-than-enough">Paul Ford</a>, The Web Is More Than Enough</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/browsers">browsers</a>, <a href="https://simonwillison.net/tags/paul-ford">paul-ford</a>, <a href="https://simonwillison.net/tags/web-development">web-development</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Paul Ford: “The web browser is very, very, very powerful...]]></title>
-        <id>https://kottke.org/26/11/0049928-paul-ford</id>
-        <link href="https://kottke.org/26/11/0049928-paul-ford"/>
-        <updated>2026-11-05T17:10:00.000Z</updated>
-        <summary type="html"><![CDATA[Paul Ford: “The web browser is very, very, very powerful software for building applications, and the cost of accessing that power is going down seemingly every day.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Women who die postpartum often do so because they lose...]]></title>
-        <id>https://kottke.org/26/11/0049934-an-80-cent-plastic-bag-is</id>
-        <link href="https://kottke.org/26/11/0049934-an-80-cent-plastic-bag-is"/>
-        <updated>2026-11-05T16:22:00.000Z</updated>
-        <summary type="html"><![CDATA[Women who die postpartum often do so because they lose too much blood. An 80-cent plastic bag is helping solve the problem. “The drape is not an A.I. thing — it’s the absolute opposite: It’s a simple, simple, intervention that can solve our problems.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A growing list of brands to avoid because they are...]]></title>
-        <id>https://kottke.org/26/11/0049940-a-growing-list-of-brands-</id>
-        <link href="https://kottke.org/26/11/0049940-a-growing-list-of-brands-"/>
-        <updated>2026-11-05T15:39:00.000Z</updated>
-        <summary type="html"><![CDATA[A growing list of brands to avoid because they are “actively engaged in the enshittification playbook” (many post-acquisition by private equity), including Dr. Martens, Pyrex, Hoka, rag & bone, Ray-Ban, Black+Decker, Hunter Boot, Craftsmen, and more.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stunning Image of Our Satellite-Choked Night Skies]]></title>
-        <id>https://kottke.org/26/11/stunning-image-of-our-satellite-choked-night-skies</id>
-        <link href="https://kottke.org/26/11/stunning-image-of-our-satellite-choked-night-skies"/>
-        <updated>2026-11-05T14:32:00.000Z</updated>
-        <summary type="html"><![CDATA[To create this composite image, photographer Brendan Larsen captured almost 600 photographs over a two-hour period and then manually stitched them together.
-This is the most time-consuming photo edit I’ve EVER done!
-I left my camera photographing the night sky over Mt Taranaki for nearly TWO HOURS, capturing 578 photographs.
-The result? An estimated 14,450 satellite trail appearances, representing approximately 1,400 individual satellites! 😱
-I manually masked in EVERY SINGLE TRAIL from the original photographs — approximately 45 HOURS of editing to create this one image!
-
-	
-The Guardian has more on how he created the image (which, despite many online commenters’ beliefs, is not AI):
-Larsen, 51, says he set his camera up to take an unlimited number of eight-second-long shots, with a two-second gap in between each photo. “I left her running for two hours and captured 578 photos … That was the easy part.”
-The hard part came next. Larsen spent about 45 hours layering the individual photos – each of which contained about 25 satellites – over one another, using Adobe Photoshop. Much of the time was spent painstakingly erasing stars, to reveal the satellites.
-“I could start to see the pattern emerging and realised: ‘Wow, this looks really awesome.’ I knew if I carried on it would look even better and more impressive in terms of satellite numbers.”
-
-	
-Fellow photographer Vincent Laforet called Larsen’s image “an important photograph”:
-I was initially startled. Then confused. Then fascinated all in quick succession.
-And then I felt a deep sense of betrayal once I realized that what I was tracking with my eyes were a series of small satellites. And btw: that they likely had ruined my long exposure that I was capturing at the time.
-I remember asking in the moment:
-Who gave anyone permission do this?
-
- 
-
-        
-         
-Tags: astronomy · Brendan Larsen · photography · satellites · Vincent Laforet]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Thought I’d Left Authoritarianism Behind. “To anyone...]]></title>
-        <id>https://kottke.org/26/11/0049935-i-thought-id-left-authori</id>
-        <link href="https://kottke.org/26/11/0049935-i-thought-id-left-authori"/>
-        <updated>2026-11-05T13:46:00.000Z</updated>
-        <summary type="html"><![CDATA[I Thought I’d Left Authoritarianism Behind. “To anyone who has lived under dictatorship, the pattern is instantly recognizable. Dictators start by instilling fear. They exploit uncertainty to manufacture loyalty.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Yes ma the Mephistos are archival slappers]]></title>
-        <id>https://www.blackbirdspyplane.com/p/yes-ma-the-mephistos-are-archival-slappers</id>
-        <link href="https://www.blackbirdspyplane.com/p/yes-ma-the-mephistos-are-archival-slappers"/>
-        <updated>2026-11-05T12:03:37.000Z</updated>
-        <summary type="html"><![CDATA[Rare SpyGiveaway, dope USA-made vintage bags for the low, getting out of your own head when you get dressed & more]]></summary>
-        <author>
-            <name>Blackbird Spyplane</name>
         </author>
     </entry>
     <entry>
