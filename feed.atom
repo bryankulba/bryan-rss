@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-06T01:28:01.237Z</updated>
+    <updated>2026-12-06T12:51:57.377Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Empty Tank: 6dec26]]></title>
+        <id>https://warrenellis.ltd/?p=19468</id>
+        <link href="https://warrenellis.ltd/status/empty-tank-6dec26/"/>
+        <updated>2026-12-06T12:23:47.000Z</updated>
+        <summary type="html"><![CDATA[You can’t pour from an empty tank. That’s a paraphrase of a note from someone else that I read last night – I don’t have…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Connection without presence ⊗ Writing leads to thinking]]></title>
+        <id>6b147b00c3a33400019e58f9</id>
+        <link href="https://sentiers.media/connection-without-presence-writing-leads-to-thinking-no-428/"/>
+        <updated>2026-12-06T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[No.428 — He shaped sci-fi as we know it ⊗ Canadian open data for AI agents ⊗ The hidden apothecary ⊗ Data maps you could almost touch]]></summary>
+        <author>
+            <name>Patrick Tanguay</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)]]></title>
         <id>https://simonwillison.net/2026/Dec/5/datasette-agent/</id>
@@ -5982,144 +6002,6 @@ In 1996, my band OMD released Walking on the Milky Way, which I thought was one 
         <summary type="html"><![CDATA[Data centers are increasingly visible, but are we really seeing them?]]></summary>
         <author>
             <name>Drew Austin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[They found a chunk of Mars in the Sahara Desert. A recent...]]></title>
-        <id>https://kottke.org/26/11/0049945-they-found-a-chunk-of-mar</id>
-        <link href="https://kottke.org/26/11/0049945-they-found-a-chunk-of-mar"/>
-        <updated>2026-11-06T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[They found a chunk of Mars in the Sahara Desert. A recent reveals that a rock found a few years ago in Mali is more than 4.1 billion years old and “has a mix of igneous minerals that tells a story about how [Mars’] crust formed”.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Match Archive]]></title>
-        <id>https://kottke.org/26/11/the-match-archive</id>
-        <link href="https://kottke.org/26/11/the-match-archive"/>
-        <updated>2026-11-06T21:09:00.000Z</updated>
-        <summary type="html"><![CDATA[The Match Archive is creating “the first research-grade, digital archive cataloging American matchbooks as primary sources for graphic design, commercial culture, and social history”. They haven’t launched a website yet (they’re working on it), but they’ve been sharing some of their collection on their Instagram account.
-
-
-
-
-
-
-
-I love the art on the matches themselves…you don’t see that much anymore.
-See also Vintage Eastern European Matchbox Labels (1950-1980s) and Matchbook Diaries of New York City.
-
- 
-
-        
-         
-Tags: advertising · design]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An analysis of 59 studies (including a 24-year Danish...]]></title>
-        <id>https://kottke.org/26/11/0049947-the-tiny-amounts-of-alumi</id>
-        <link href="https://kottke.org/26/11/0049947-the-tiny-amounts-of-alumi"/>
-        <updated>2026-11-06T20:31:00.000Z</updated>
-        <summary type="html"><![CDATA[An analysis of 59 studies (including a 24-year Danish study of 1.2 million children) found that the tiny amounts of aluminum in vaccines are not linked to “increased risk of asthma, autism, or autoimmune conditions such as type 1 diabetes”. Of course!]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“Are sperm counts declining? Are microplastics and...]]></title>
-        <id>https://kottke.org/26/11/0049916-howtown-investigates-the-</id>
-        <link href="https://kottke.org/26/11/0049916-howtown-investigates-the-"/>
-        <updated>2026-11-06T19:46:00.000Z</updated>
-        <summary type="html"><![CDATA[“Are sperm counts declining? Are microplastics and pesticides affecting male fertility? Does a low sperm count mean you’ll struggle to have children? Howtown investigates the science behind male infertility…”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We Have Star Wars at Home]]></title>
-        <id>https://kottke.org/26/11/we-have-star-wars-at-home</id>
-        <link href="https://kottke.org/26/11/we-have-star-wars-at-home"/>
-        <updated>2026-11-06T18:40:00.000Z</updated>
-        <summary type="html"><![CDATA[This is cool: Evan Puschak looks at the rush of cheapo knockoff space operas that came out in the wake of Star Wars, a once-in-a-generation film that refashioned the entire movie business. Even the names are kooky: Starcrash, War of the Planets, Battle of the Stars, The Humanoid, Message From Space, Battle Beyond the Stars, The Man Who Saved the World, Star Odyssey, and The Beast in Space — although tbh, Star Wars is a goofy name as well. Some of the movies even had lightsabers and anxious robots.
-Puschak highlights Star Wars’ unique combination of realistic depictions of space with special effects (a la 2001) and an adventure story with colorful characters. He quotes Julie Turnock’s book, Plastic Reality: Special Effects, Technology, and the Emergence of 1970s Blockbuster Aesthetics, in m…]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From filmmaker Kevin B. Lee, a story about seeing Platoon...]]></title>
-        <id>https://kottke.org/26/11/0049930-a-story-about-seeing-plat</id>
-        <link href="https://kottke.org/26/11/0049930-a-story-about-seeing-plat"/>
-        <updated>2026-11-06T17:30:00.000Z</updated>
-        <summary type="html"><![CDATA[From filmmaker Kevin B. Lee, a story about seeing Platoon as a child in 1986. What age-inappropriate movies did you see as a kid?]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quoting Nilay Patel]]></title>
-        <id>https://simonwillison.net/2026/Nov/6/nilay-patel/</id>
-        <link href="https://simonwillison.net/2026/Nov/6/nilay-patel/"/>
-        <updated>2026-11-06T17:13:12.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote cite="https://www.youtube.com/watch?v=-U4thshDTL8&amp;t=422s"><p>The products aren't good enough to sell people on the costs.</p>
-<p>You cannot tell people that you have to listen to the whine of a data center in their backyard for AI overviews and some of the most hilarious deep fake slop in history.</p>
-<p>It's not worth it. It just isn't worth it to anyone. And agents aren't real and they might not be being used the way that anyone wants them to yet. All these companies are spending more than they're making on these products. Refrigerators holding blood storage in Europe are being hacked.</p>
-<p>The costs are too high. The benefits are not real. And if you connect that to corruption, you're like, in order to impose these costs on me, these CEOs are in the White House shaking Trump's hand, renaming it to the Gulf of America, paying for this ballroom that we don't want. It's obvious crypto-corruption, and it's still slop. </p>
-<p>The AI industry will not get out of it until they make <em>better products</em>. Until everyone can see without needing to be convinced, without needing an ad campaign, without any of this stuff that just using these products makes your life better.</p></blockquote>
-<p class="cite">&mdash; <a href="https://www.youtube.com/watch?v=-U4thshDTL8&amp;t=422s">Nilay Patel</a>, The Vergecast: Big Tech lost big in the 2026 election</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/nilay-patel">nilay-patel</a>, <a href="https://simonwillison.net/tags/slop">slop</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/ai-ethics">ai-ethics</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A call for more “mindful underparenting” from...]]></title>
-        <id>https://kottke.org/26/11/0049918-a-call-for-more-mindful-u</id>
-        <link href="https://kottke.org/26/11/0049918-a-call-for-more-mindful-u"/>
-        <updated>2026-11-06T16:20:00.000Z</updated>
-        <summary type="html"><![CDATA[A call for more “mindful underparenting” from psychologist Darby Saxbe. “If you want to raise empathetic, imaginative children who can figure out how to entertain themselves, don’t keep their brains too occupied.” 💯]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Strange Quantum Theorem Has Killed Einstein’s Reality]]></title>
-        <id>https://www.quantamagazine.org/?p=168674</id>
-        <link href="https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/"/>
-        <updated>2026-11-06T15:48:54.000Z</updated>
-        <summary type="html"><![CDATA[Albert Einstein fought to save our everyday notion of reality from the strangeness of quantum mechanics. But those who set out to aid him keep poking holes in his argument.            
-The post A Strange Quantum Theorem Has Killed Einstein’s Reality first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Charlie Wood</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[KDO Search Now Available to Everyone]]></title>
-        <id>https://kottke.org/26/11/kdo-search-now-available-to-everyone</id>
-        <link href="https://kottke.org/26/11/kdo-search-now-available-to-everyone"/>
-        <updated>2026-11-06T14:51:00.000Z</updated>
-        <summary type="html"><![CDATA[Ok, after a week of testing, I’ve opened up KDO search to everyone. You can read more about it in my post from last week:
-For now, the search only looks at posts from 2014 to the present. You can search by keyword, describe what you remember (“the guy who walks in Japan”), or paste a link to find posts that link to it. Search is fuzzy-ish but it’s not an AI bot or anything like that so if you ramble on with a 25-word query, it’s probably not going to work that well. You can sort by best match or newest, search all posts or just Quick Links or main posts, and filter by time (past month, past 3 months, etc.)
-
-	
-Launching that member preview was a little deflating tbh — “no plan survives first contact with the user”. It was clear that search was not as good as I wanted it to be — even I start…]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bain Capital Acquires Tibetan Buddhism For $35 Million....]]></title>
-        <id>https://kottke.org/26/11/0049946-bain-capital-acquires-tib</id>
-        <link href="https://kottke.org/26/11/0049946-bain-capital-acquires-tib"/>
-        <updated>2026-11-06T14:01:00.000Z</updated>
-        <summary type="html"><![CDATA[Bain Capital Acquires Tibetan Buddhism For $35 Million. “For centuries, this organization has been guided by outdated principles that are antithetical to investor and shareholder concerns, prioritizing incentives like wisdom, mental discipline…”]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>
