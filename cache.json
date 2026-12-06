@@ -2618,16 +2618,6 @@
           "wordCount": 1274,
           "title": "7nov26",
           "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/11/IMG_2575co-scaled.jpg"
-        },
-        {
-          "id": "https://warrenellis.ltd/?p=19272",
-          "author": "Warren Ellis",
-          "description": "New phones arrived, so doubtless I will lose a ton of today to setting them up. But our iPhone 14 Pro’s batteries are shot and…",
-          "link": "https://warrenellis.ltd/status/6nov26/",
-          "publishedOn": "2026-11-06T11:37:15.000Z",
-          "wordCount": 1312,
-          "title": "6nov26",
-          "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/11/IMG_2537.jpg"
         }
       ]
     },
@@ -3022,6 +3012,26 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p>\nA video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>\n<p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>\n<p>I recorded the video using the <a href=\"https://agent.datasette.io/\">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>\n<p><lite-youtube videoid=\"K3cf-0cBg9A\" js-api=\"js-api\"\n  title=\"Datasette Agent - an AI assistant for analyzing data in SQLite\"\n  playlabel=\"Play: Datasette Agent - an AI assistant for analyzing data in SQLite\"\n> </lite-youtube></p>\n\n<p>I've also updated the <a href=\"https://datasette.io/\">datasette.io</a> homepage to show the advent calendar:</p>\n<p><img alt=\"The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description.\" src=\"https://static.simonwillison.net/static/2026/datasette-advent.webp\" />\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "publishedOn": "2026-12-05T23:57:34.000Z",
+          "wordCount": 864,
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "imageUrl": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>\n<pre><code>datasette llm keys set openai\n# Paste key here\n</code></pre>\n<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or <code>uv tool install datasette</code> followed by the plugin then LLM would not be on your <code>$PATH</code>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "publishedOn": "2026-12-05T23:12:52.000Z",
+          "wordCount": 834,
+          "title": "datasette-llm 0.2a0",
+          "imageUrl": null
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
           "author": null,

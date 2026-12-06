@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-05T19:51:36.258Z</updated>
+    <updated>2026-12-06T01:28:01.237Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)]]></title>
+        <id>https://simonwillison.net/2026/Dec/5/datasette-agent/</id>
+        <link href="https://simonwillison.net/2026/Dec/5/datasette-agent/"/>
+        <updated>2026-12-05T23:57:34.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=K3cf-0cBg9A">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p>
+A video introduction to <a href="https://agent.datasette.io/">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>
+<p>This demo also shows Datasette Agent's integration with <a href="https://charts.datasette.io/">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>
+<p>I recorded the video using the <a href="https://agent.datasette.io/">agent.datasette.io</a> preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>
+<p><lite-youtube videoid="K3cf-0cBg9A" js-api="js-api"
+  title="Datasette Agent - an AI assistant for analyzing data in SQLite"
+  playlabel="Play: Datasette Agent - an AI assistant for analyzing data in SQLite"
+> </lite-youtube></p>
+
+<p>I've also updated the <a href="https://datasette.io/">datasette.io</a> homepage to show the advent calendar:</p>
+<p><img alt="The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description." src="https://static.simonwillison.net/static/2026/datasette-advent.webp" />
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/datasette-charts">datasette-charts</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-llm 0.2a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/5/datasette-llm/</id>
+        <link href="https://simonwillison.net/2026/Dec/5/datasette-llm/"/>
+        <updated>2026-12-05T23:12:52.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-llm/releases/tag/0.2a0">datasette-llm 0.2a0</a></p>
+        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href="https://llm.datasette.io/">LLM</a>.</p>
+<p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>
+<pre><code>datasette llm keys set openai
+# Paste key here
+</code></pre>
+<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or <code>uv tool install datasette</code> followed by the plugin then LLM would not be on your <code>$PATH</code>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Quoting Joint statement from OpenAI and Anthropic]]></title>
         <id>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</id>
@@ -6078,16 +6120,6 @@ Launching that member preview was a little deflating tbh — “no plan survives
         <summary type="html"><![CDATA[Bain Capital Acquires Tibetan Buddhism For $35 Million. “For centuries, this organization has been guided by outdated principles that are antithetical to investor and shareholder concerns, prioritizing incentives like wisdom, mental discipline…”]]></summary>
         <author>
             <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[6nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19272</id>
-        <link href="https://warrenellis.ltd/status/6nov26/"/>
-        <updated>2026-11-06T11:37:15.000Z</updated>
-        <summary type="html"><![CDATA[New phones arrived, so doubtless I will lose a ton of today to setting them up. But our iPhone 14 Pro’s batteries are shot and…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
         </author>
     </entry>
     <entry>
