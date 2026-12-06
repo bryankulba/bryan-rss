@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-06T12:51:57.377Z</updated>
+    <updated>2026-12-06T22:37:25.336Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)]]></title>
+        <id>https://simonwillison.net/2026/Dec/6/datasette-apps/</id>
+        <link href="https://simonwillison.net/2026/Dec/6/datasette-apps/"/>
+        <updated>2026-12-06T21:40:29.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=nOL3aDkAjZg">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p>
+Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p>
+<p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p>
+<p>Read more about the plugin in the <a href="https://github.com/datasette/datasette-apps">datasette-apps README</a>.</p>
+<p><lite-youtube videoid="nOL3aDkAjZg" js-api="js-api"
+  title="Datasette Apps - build custom HTML+JS apps against your data in Datasette"
+  playlabel="Play: Datasette Apps - build custom HTML+JS apps against your data in Datasette"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-apps">datasette-apps</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Empty Tank: 6dec26]]></title>
         <id>https://warrenellis.ltd/?p=19468</id>
@@ -5992,16 +6012,6 @@ In 1996, my band OMD released Walking on the Milky Way, which I thought was one 
 *Maybe]]></summary>
         <author>
             <name>BruceS</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[You Could Be Anywhere, But You're Here]]></title>
-        <id>https://kneelingbus.substack.com/p/you-could-be-anywhere-but-youre-here</id>
-        <link href="https://kneelingbus.substack.com/p/you-could-be-anywhere-but-youre-here"/>
-        <updated>2026-11-07T00:14:04.000Z</updated>
-        <summary type="html"><![CDATA[Data centers are increasingly visible, but are we really seeing them?]]></summary>
-        <author>
-            <name>Drew Austin</name>
         </author>
     </entry>
     <entry>

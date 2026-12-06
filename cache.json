@@ -170,22 +170,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!y7eH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ded782a-bcf6-4680-8ae2-303debd1bcf8_720x404.jpeg"
-        },
-        {
-          "id": "https://kneelingbus.substack.com/p/you-could-be-anywhere-but-youre-here",
-          "author": "Drew Austin",
-          "description": "Data centers are increasingly visible, but are we really seeing them?",
-          "link": "https://kneelingbus.substack.com/p/you-could-be-anywhere-but-youre-here",
-          "publishedOn": "2026-11-07T00:14:04.000Z",
-          "wordCount": null,
-          "title": "You Could Be Anywhere, But You're Here",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!f27a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedc74771-f26c-4506-8b68-c41e44a910e9_576x324.jpeg",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!f27a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedc74771-f26c-4506-8b68-c41e44a910e9_576x324.jpeg"
         }
       ]
     },
@@ -2942,6 +2926,16 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p>\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p>\n<p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p>\n<p>Read more about the plugin in the <a href=\"https://github.com/datasette/datasette-apps\">datasette-apps README</a>.</p>\n<p><lite-youtube videoid=\"nOL3aDkAjZg\" js-api=\"js-api\"\n  title=\"Datasette Apps - build custom HTML+JS apps against your data in Datasette\"\n  playlabel=\"Play: Datasette Apps - build custom HTML+JS apps against your data in Datasette\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-apps\">datasette-apps</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "publishedOn": "2026-12-06T21:40:29.000Z",
+          "wordCount": 814,
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "imageUrl": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
           "author": null,
