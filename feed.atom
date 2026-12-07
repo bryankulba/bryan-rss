@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-06T22:37:25.336Z</updated>
+    <updated>2026-12-07T06:06:47.739Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[LLM UI Smells & How to Avoid Them]]></title>
+        <id>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</id>
+        <link href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/"/>
+        <updated>2026-12-07T05:33:18.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">LLM UI Smells &amp; How to Avoid Them</a></strong></p>
+Everyone is familiar with the tells of LLM-generated text - "worth naming", "No X, no Y", "that's why X mattered", <a href="https://tools.simonwillison.net/llm-cliche-highlighter">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p>
+<p>Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in <a href="https://tools.simonwillison.net/">my own experiments</a>:</p>
+<ul>
+<li><strong>Monospace "Eyebrows" &amp; Tactical Furniture</strong> - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.</li>
+<li><strong>Context Leakage in Copy &amp; Headers</strong> where the model can't resist adding "All files processed locally in your browser" to any tool that uses <code>&lt;input tye="file"&gt;</code> without uploading to a server.</li>
+<li><strong>"Fingernail" Cards &amp; Card Inception</strong> - Claude loves those cards with a colored curved border on the top!</li>
+<li><strong>Performative Marketing Copy</strong>, which Taylor describes as "Every screen reads like an insecure startup landing page".</li>
+</ul>
+<p>The Gist <a href="https://news.ycombinator.com/item?id=50783703#50785494">is designed</a> to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.
+
+    <p><small></small>Via <a href="https://news.ycombinator.com/item?id=50783703">Hacker News</a></small></p>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude">claude</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)]]></title>
         <id>https://simonwillison.net/2026/Dec/6/datasette-apps/</id>
@@ -24,6 +48,16 @@ Datasette Apps are HTML+JavaScript applications that live inside Datasette, runn
     <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-apps">datasette-apps</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dragoncatcher: The model in the bunker]]></title>
+        <id>https://www.robinsloan.com/lab/model-bunker/</id>
+        <link href="https://www.robinsloan.com/lab/model-bunker/"/>
+        <updated>2026-12-06T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>What a world. <a href="https://www.robinsloan.com/lab/model-bunker/">Read here.</a></p>]]></summary>
+        <author>
+            <name>Robin Sloan</name>
         </author>
     </entry>
     <entry>
@@ -5935,93 +5969,6 @@ I was looking at the Firefox network panel today when I noticed that requests to
         <p>Tags: <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/terry-pratchett">terry-pratchett</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Greg Technology made a tool to learn to talk backwards]]></title>
-        <id>https://waxy.org/?p=51356</id>
-        <link href="https://backwords.greg.technology/"/>
-        <updated>2026-11-07T17:56:40.000Z</updated>
-        <summary type="html"><![CDATA[get a pronunciation guide for any phrase, then record yourself speaking in reverse
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pluralistic: JS Tan and Clarissa Redwine's "Against Tech Oligarchy" (07 Nov 2026)]]></title>
-        <id>https://pluralistic.net/?p=13483</id>
-        <link href="https://pluralistic.net/2026/11/07/aeiou-but-sometimes-why/"/>
-        <updated>2026-11-07T13:03:46.000Z</updated>
-        <summary type="html"><![CDATA[Today's links JS Tan and Clarissa Redwine's "Against Tech Oligarchy": Inventing a new labor playbook for a unique and powerful industry. Hey look at this: Delights to delectate. Object permanence: EMI x Gnutella; ETCON photos; Piracy loss claims are "self-serving hyperbole"; Shareholder supremacy let Google conquer and enshittify the world; Cat causes kernel panic; HK erupts; National Guard x 1 weed plant; Enshittification of labor. Upcoming appearances: Kilkenny, Courtenay, Vancouver, Folkestone, Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. JS Tan and Clarissa Redwine's "Against Tech Oligarchy" (permalink…]]></summary>
-        <author>
-            <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Scraps, snip snaps, psyops, suns]]></title>
-        <id>https://interconnected.org/home/2026/11/07/scraps</id>
-        <link href="https://interconnected.org/home/2026/11/07/scraps"/>
-        <updated>2026-11-07T12:13:00.000Z</updated>
-        <summary type="html"><![CDATA[What if a barber took 1/10th the time but with the exact same quality?
-Gut feel is I would pay 50% more and visit twice as often.
-Robo-scissors at just below the speed of sound, you wouldn’t even sit down. Locations like photo booths, call it Snip Snap.
-Cmon AI boffins get it done.
-While I’m going on about AI:
-It confounds me that "hill climbing" and "gradient descent" are both names of optimizing algos.
-Is GOOD = UP a valid conceptual metaphor or not?? Make up your minds.
-Atomic Kitten was an Orchestral Manoeuvres in the Dark psyop?? wtf
-(The sub-generation that knows both of those bands is microscope. Hullo fellow xennials!)
-Andy McCluskey:
-In 1996, my band OMD released Walking on the Milky Way, which I thought was one of the best songs I’d ever written. But in the age of Britpop, we wer…]]></summary>
-        <author>
-            <name>Interconnected</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[7nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19277</id>
-        <link href="https://warrenellis.ltd/status/7nov26/"/>
-        <updated>2026-11-07T11:51:23.000Z</updated>
-        <summary type="html"><![CDATA[Guess what? In the year of our satan 2026 setting up new phones is still massive amounts of bullshit that steals a whole day of…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[They all lost.  Every one of them.]]></title>
-        <id>https://brucesterling.tumblr.com/post/832609387184046080</id>
-        <link href="https://brucesterling.tumblr.com/post/832609387184046080"/>
-        <updated>2026-11-07T07:56:28.000Z</updated>
-        <summary type="html"><![CDATA[They all lost.  Every one of them.]]></summary>
-        <author>
-            <name>BruceS</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[*Imagine you&rsquo;ve been his ardent celebrity-supporter all this time and you&rsquo;re NOT on this list]]></title>
-        <id>https://brucesterling.tumblr.com/post/832606441818963968</id>
-        <link href="https://brucesterling.tumblr.com/post/832606441818963968"/>
-        <updated>2026-11-07T07:09:39.000Z</updated>
-        <summary type="html"><![CDATA[*Imagine you’ve been his ardent celebrity-supporter all this time and you’re NOT on this list
-
-
-*That’s gotta hurt
-
-
-*Maybe]]></summary>
-        <author>
-            <name>BruceS</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[protect us from what we want]]></title>
-        <id>https://www.velcro-city.co.uk/?p=12438</id>
-        <link href="https://www.velcro-city.co.uk/protect-us-from-what-we-want/"/>
-        <updated>2026-11-06T10:24:00.000Z</updated>
-        <summary type="html"><![CDATA[Where there's a will, there's a way; where there's no will, there's... whatever this is.]]></summary>
-        <author>
-            <name>PGR</name>
         </author>
     </entry>
     <entry>
