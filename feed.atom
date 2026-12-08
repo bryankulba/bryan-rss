@@ -2,10 +2,180 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-07T06:06:47.739Z</updated>
+    <updated>2026-12-08T01:13:42.438Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)]]></title>
+        <id>https://simonwillison.net/2026/Dec/7/llm/</id>
+        <link href="https://simonwillison.net/2026/Dec/7/llm/"/>
+        <updated>2026-12-07T23:57:32.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=Sseapp4W3yk">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p>
+I've expanded the scope of my <a href="https://datasette.io/advent">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href="https://llm.datasette.io/">LLM</a>.</p>
+<p>I demonstrate the two biggest features to land in LLM this year, both <a href="https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning">from LLM 0.32 in August</a>.</p>
+<p>The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.</p>
+<p>The second is the <a href="https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it">llm openai endpoint</a> command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to <code>uvx</code> you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via <code>llama-server</code> describe <a href="https://static.simonwillison.net/static/2026/pelicans.jpg">a photograph</a> I took of some pelicans:</p>
+<pre><code>uvx llm openai endpoint http://localhost:8080/v1 \
+  --model Qwen4-35B-A3B \
+  'describe this photo' -a pelicans.jpg --responses
+</code></pre>
+<p>The video also includes a demo of a feature I adde <a href="https://github.com/datasette/datasette-llm">to datasette-llm</a> today: an interface for managing with models are available within LLM for which purposes.</p>
+<p><lite-youtube videoid="Sseapp4W3yk" js-api="js-api"
+  title="The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)"
+  playlabel="Play: The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/openai">openai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[First Mind-Boggling Images From NASA’s Nancy Grace Roman Space Telescope]]></title>
+        <id>https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope</id>
+        <link href="https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope"/>
+        <updated>2026-12-07T22:20:00.000Z</updated>
+        <summary type="html"><![CDATA[NASA launched the Nancy Grace Roman Space Telescope back in August and it just returned its first images. The Roman sees an area of the sky 100 times wider than the Hubble, but at the same level of detail. Here are some of those first images.
+This is part of the Carina Nebula Complex:
+
+
+The image covers more than 19,000 square light-years, most of which had never been observed in high resolution before. It contains nearly every stage of stellar evolution, from tantrumming toddler stars that release outbursts of powerful radiation to geriatric stars nearing the end of their main-sequence lifetimes.
+
+	
+Those are just parts of the whole image, which you can pan & zoom on NASA’s site (high recommended).
+The core of the Orion Nebula, a star factory:
+
+This is part of the Large Magellanic Cloud, …]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A web app for running live transcription through Cohere Transcribe 2]]></title>
+        <id>https://simonwillison.net/2026/Dec/7/transcribe-2/</id>
+        <link href="https://simonwillison.net/2026/Dec/7/transcribe-2/"/>
+        <updated>2026-12-07T21:46:56.000Z</updated>
+        <summary type="html"><![CDATA[<p>Cohere <a href="https://cohere.com/blog/transcribe-2">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p>
+<p>The new models score well on <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard">the Hugging Face OpenASR leaderboard</a>. The <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main">full model</a> is 4.32GB while <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/tree/main">the Nano model</a> is just 933MB. Cohere are running <a href="https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0">a live demo here</a>.</p>
+
+<p>I read about the new models on my phone this morning, and since I have <a href="https://code.claude.com/docs/en/remote-control">Claude Code Remote Control</a> configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.</p>
+
+<p>After some iteration - almost all of it through my phone, previewing the app via  <a href="https://tailscale.com">Tailscale</a> - I had something that worked really well.</p>
+
+<p>The code is at <a href="https://github.com/simonw/cohere-transcribe-ui">simonw/cohere-transcribe-ui</a>. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).</p>
+
+<p><img src="https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp" alt="Screenshot of a web app interface for audio transcription. Heading: &quot;Cohere Transcribe 2&quot;. Subheading: &quot;Cohere Transcribe 2 · running locally on mps&quot;. A dashed-border drop zone reads &quot;Drop an audio or video file here&quot; with three buttons: &quot;Choose file&quot;, &quot;Record from microphone&quot;, &quot;Live transcription&quot;. Below are controls: &quot;Model&quot; dropdown set to &quot;Nano (450M)&quot;, &quot;Language&quot; dropdown set to &quot;Auto-detect&quot;, &quot;Mode&quot; dropdown set to &quot;Verbatim (keep fillers)&quot;, a checked checkbox labeled &quot;Word timestamps&quot;, a blue &quot;Transcribe&quot; button, and a greyed-out &quot;Compare models&quot; button." /></p>
+
+<p>The best feature is the <strong>live transcription</strong> mode, which displays results directly as you talk.</p>
+
+<p>Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
+<p>Here's <a href="https://www.youtube.com/watch?v=Zru_YHvgCFM">a video demo</a> showing that in action. The UI occasionally has to replace a word - "ocean" becoming "oceonography" for example - when the extended audio clip reveals that the original guess was incorrect.</p>
+<p><lite-youtube videoid="Zru_YHvgCFM" js-api="js-api"
+  title="A web UI for the Cohere Transcribe 2 speech to text models"
+  playlabel="Play: A web UI for the Cohere Transcribe 2 speech to text models"
+> </lite-youtube></p>
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/cohere">cohere</a>, <a href="https://simonwillison.net/tags/vibe-coding">vibe-coding</a>, <a href="https://simonwillison.net/tags/claude-code">claude-code</a>, <a href="https://simonwillison.net/tags/speech-to-text">speech-to-text</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 2026 Kottke Holiday Gift Guide]]></title>
+        <id>https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide</id>
+        <link href="https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide"/>
+        <updated>2026-12-07T20:23:00.000Z</updated>
+        <summary type="html"><![CDATA[Since 2013, I’ve done a holiday gift guide that’s basically a curated roundup of stuff from the best gift guides I can find. I always do it a little bit differently from year to year, but I like the list format I’ve done for the past two years. So here we go with a mix of familiar favorites and some new stuff as well.
+1. Always the first thing on the list: charitable giving. If you can, give cash to your local food bank (and kick in extra around the holiday time). Volunteer. Start with GiveWell’s list of “high-impact, cost-effective charities”. Here are Vox’s 10 guidelines for giving effectively. I personally give to the National Network of Abortion Funds.
+
+2. The Kid Should See This Gift Guide is my #1 source for kids’ gifts. What caught my eye this year: a smartphone-controlled paper air…]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dune translated into Morse Code. “It should come in at...]]></title>
+        <id>https://kottke.org/26/12/0050112-dune-translated-into-mors</id>
+        <link href="https://kottke.org/26/12/0050112-dune-translated-into-mors"/>
+        <updated>2026-12-07T19:42:07.000Z</updated>
+        <summary type="html"><![CDATA[Dune translated into Morse Code. “It should come in at 150 hours long…”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trailer for Spider-Man: Beyond the Spider-Verse]]></title>
+        <id>https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse</id>
+        <link href="https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse"/>
+        <updated>2026-12-07T16:55:00.000Z</updated>
+        <summary type="html"><![CDATA[Alright, woo, finally, etc. etc. — the trailer for the third movie in the excellent Spider-Verse trilogy has dropped.
+Hunted by Miguel O’Hara’s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler — an alternate version of himself who never became Spider-Man.
+
+	
+The first two films were visually inventive & stunning and they filmed this one in IMAX — I’m very excited to see it on the big big screen. Out in theaters June 18, 2027.
+
+ 
+
+        
+         
+Tags: movies · Spider-Man · trailers · video]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From the British Library, a high-resolution scan of one...]]></title>
+        <id>https://kottke.org/26/12/0050068-a-high-resolution-scan-of</id>
+        <link href="https://kottke.org/26/12/0050068-a-high-resolution-scan-of"/>
+        <updated>2026-12-07T16:26:23.000Z</updated>
+        <summary type="html"><![CDATA[From the British Library, a high-resolution scan of one of the oldest and best-preserved manuscripts of The Iliad, circa 150 CE.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Can We Learn From the Absurdity of Boltzmann Brains?]]></title>
+        <id>https://www.quantamagazine.org/?p=169816</id>
+        <link href="https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"/>
+        <updated>2026-12-07T15:30:54.000Z</updated>
+        <summary type="html"><![CDATA[Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.            
+The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine]]></summary>
+        <author>
+            <name>Stephen Ornes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Monochrome Monday]]></title>
+        <id>https://warrenellis.ltd/?p=19473</id>
+        <link href="https://warrenellis.ltd/status/a-monochrome-monday/"/>
+        <updated>2026-12-07T13:05:34.000Z</updated>
+        <summary type="html"><![CDATA[Behold, a colour photograph of life in England today. Sometimes you just need an hour in a coffee shop and two double espressos for your…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[u got cosmology in yr biology bro]]></title>
+        <id>https://www.velcro-city.co.uk/?p=12472</id>
+        <link href="https://www.velcro-city.co.uk/u-got-cosmology-in-yr-biology-bro/"/>
+        <updated>2026-12-07T11:18:34.000Z</updated>
+        <summary type="html"><![CDATA[Strange things are afoot at the edges of scientific enquiry, but there are lines that even the professional weirdos won't cross.]]></summary>
+        <author>
+            <name>PGR</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pluralistic: Ben Hatke's "Home/World" (07 Dec 2026)]]></title>
+        <id>https://pluralistic.net/?p=13637</id>
+        <link href="https://pluralistic.net/2026/12/07/phineas-fogged/"/>
+        <updated>2026-12-07T10:01:18.000Z</updated>
+        <summary type="html"><![CDATA[Today's links Ben Hatke's "Home/World": A graphic memoir of a modern circumnavigation. Hey look at this: Delights to delectate. Object permanence: OED x sf; KPMG v linking; Yahoo v webrings; Media execs steal entire music catalogs; USAF melts your face; Alan Moore on Frank Miller v Occupy; Copyright v human rights; W3C as arms-dealer; One size all = universal; The Reverse Centaur's Guide to Criticizing AI; Documentaries v copyright; "You will"; "Planesrunner"; What is "political capitalism?" Upcoming appearances: Oxford, San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Ben Hatke's "Home/World" (permalink) One day, Ben Hat…]]></summary>
+        <author>
+            <name>Cory Doctorow</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[LLM UI Smells & How to Avoid Them]]></title>
         <id>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</id>
@@ -28,6 +198,36 @@ Everyone is familiar with the tells of LLM-generated text - "worth naming", "No 
     <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude">claude</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Premiere: Jonathan Uliel Saldanha's  KHÔRUS ANIMA]]></title>
+        <id>https://www.thewire.co.uk/video/watch</id>
+        <link href="https://www.thewire.co.uk/video/watch"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[KHÔRUS ANIMA is a new film of Portuguese composer and sound artist Jonathan Uliel Saldanha's 2012 work for choir and percussion ensemble, written for the acoustics of the 4,500 square metre former textile factory Fábrica ASA, in Guimarães, Portugal.
+    
+
+     
+
+The Wire 511).
+    
+Read April Clare Welsh's review in The Wire 503/504 of Jonathan Uliel Saldanha's KIK project here.]]></summary>
+        <author>
+            <name>The Wire: Home</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[La Monte Young (14 October 1935–4 December 2026)]]></title>
+        <id>https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026</id>
+        <link href="https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Wire published extracts from Mark Webber's extensive conversations with Young and his partner Marian Zazeela. The article also included a guide to Young's music on record by Edwin Pouncey. We have now made the feature free to read in our online library.
+
+
+    Dream Encounters: La Monte Young & Marian Zazeela, The Wire 178, December 1998]]></summary>
+        <author>
+            <name>The Wire: Home</name>
         </author>
     </entry>
     <entry>
@@ -5892,81 +6092,6 @@ The post Did Life Begin in an RNA World? first appeared on Quanta Magazine]]></s
     
     
         <p>Tags: <a href="https://simonwillison.net/tags/c">c</a>, <a href="https://simonwillison.net/tags/research">research</a>, <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/rust">rust</a>, <a href="https://simonwillison.net/tags/claude">claude</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[8nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19293</id>
-        <link href="https://warrenellis.ltd/status/8nov26/"/>
-        <updated>2026-11-08T12:19:44.000Z</updated>
-        <summary type="html"><![CDATA[Last night was lusciously misty and just the right kind of cold. Today’s newsletter is out. Today I am thinking about connecting this notebook to…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maintenance futures ⊗ A responsibly limited AI]]></title>
-        <id>6aefa7ab6e2ea600013973a9</id>
-        <link href="https://sentiers.media/maintenance-futures-a-responsibly-limited-ai-no-424/"/>
-        <updated>2026-11-08T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[No.424 — The greatest mystery of futures studies ⊗ Remake and occupy ⊗ Magenta solar panels ⊗ Three-body orbits]]></summary>
-        <author>
-            <name>Patrick Tanguay</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maintenance future ⊗ A responsibly limited AI]]></title>
-        <id>6aefa7ab6e2ea600013973a9</id>
-        <link href="https://sentiers.media/maintenance-future-a-responsibly-limited-ai-no-424/"/>
-        <updated>2026-11-08T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[No.424 — The greatest mystery of futures studies ⊗ Remake and occupy ⊗ Magenta solar panels ⊗ Three-body orbits]]></summary>
-        <author>
-            <name>Patrick Tanguay</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages]]></title>
-        <id>https://simonwillison.net/2026/Nov/7/link-rel-next/</id>
-        <link href="https://simonwillison.net/2026/Nov/7/link-rel-next/"/>
-        <updated>2026-11-07T23:57:46.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://github.com/simonw/datasette/issues/3046">datasette #3046: Don&#x27;t serve link: rel=next HTTP headers to Firefox for HTML pages</a></strong></p>
-I was looking at the Firefox network panel today when I noticed that requests to a Datasette table page were triggering an <a href="https://developer.mozilla.org/en-US/docs/Glossary/Prefetch">HTTP prefetch</a> to the next page of rows in that table.</p>
-<p>This was happening because Datasette pages serve an HTTP <code>link</code> header like this:</p>
-<p><code>link: &lt;https://latest.datasette.io/fixtures/compound_three_primary_keys?_next=a%2Cd%2Cv&gt;; rel="next"</code></p>
-<p>This is bad. A tiny fraction of the visitors to one of those pages will click the "next" link, which means their browser is fetching unnecessary data and the Datasette server is having to render an entire page that then gets thrown away.</p>
-<p>I dug in and learned that Firefox has <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=175418">an issue</a> that has been open for 24 years about this behavior...</p>
-<p>And one of the early comments on that issue links to <a href="https://simonwillison.net/2002/Oct/17/mozillaPrefetching/">my blog post from 2002</a> complaining about this feature. I hadn't just forgotten that I had written about it, I had forgotten the feature entirely!
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/firefox">firefox</a>, <a href="https://simonwillison.net/tags/html">html</a>, <a href="https://simonwillison.net/tags/mozilla">mozilla</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Untitled]]></title>
-        <id>https://brucesterling.tumblr.com/post/832655852170362880</id>
-        <link href="https://brucesterling.tumblr.com/post/832655852170362880"/>
-        <updated>2026-11-07T20:15:00.000Z</updated>
-        <author>
-            <name>BruceS</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Terry Pratchett's Study]]></title>
-        <id>https://simonwillison.net/2026/Nov/7/hn-50407316/</id>
-        <link href="https://simonwillison.net/2026/Nov/7/hn-50407316/"/>
-        <updated>2026-11-07T19:34:24.000Z</updated>
-        <summary type="html"><![CDATA[<p><a href="https://news.ycombinator.com/item?id=50405674#50407316">My comment</a> on <a href="https://news.ycombinator.com/item?id=50405674">Terry Pratchett&#x27;s Study</a> &mdash; Hacker News.</p><p>Terry Pratchett once wrote about the concept of "horizontal wealth". Vertical wealth is where you spend money on rich people stuff - yachts and suchlike. Horizontal wealth is where you spend more money on the things you liked before you got rich: <a href="https://chibuikeani.blogspot.com/2017/02/the-price-of-happiness-horizontal-vs.html">https://chibuikeani.blogspot.com/2017/02/the-price-of-happin...</a></p>
-<blockquote>
-<p>But horizontal wealth means not letting your increased income dictate your tastes. You like books and now you have money? Buy more books! Change those catenary bookshelves for good hardwood ones! In my case, build a library extension to your office. And, of course, you buy what will be useful for that most wonderful of pursuits, blind research, which is research without direction for the sheer joy of it.</p>
-</blockquote>
-<p>(Original source is his book A Slip of the Keyboard - this linked blog post quotes that bit.)</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/terry-pratchett">terry-pratchett</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
         </author>

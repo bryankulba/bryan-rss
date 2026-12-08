@@ -35,6 +35,308 @@
   </div>
 
   <main class="feed">
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/7/llm/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T23:57:32.000Z">2026-12-07</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener noreferrer">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a>
+          </h2>
+          <p class="feed-item__desc">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.
+I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.
+The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.
+The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans:
+uvx llm openai endpoint http://localhost:8080/v1 \
+  --model Qwen4-35B-A3B \
+  'describe this photo' -a pelicans.jpg --responses
+
+The video also includes a demo of a feature I adde to datasette-llm today: an interface for managing with models are available within LLM for which purposes.
+ 
+Tags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/7/llm/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/7/llm/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T22:20:00.000Z">2026-12-07</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope" target="_blank" rel="noopener noreferrer">First Mind-Boggling Images From NASA’s Nancy Grace Roman Space Telescope</a>
+          </h2>
+          <p class="feed-item__desc">NASA launched the Nancy Grace Roman Space Telescope back in August and it just returned its first images. The Roman sees an area of the sky 100 times wider than the Hubble, but at the same level of detail. Here are some of those first images.
+This is part of the Carina Nebula Complex:
+
+
+The image covers more than 19,000 square light-years, most of which had never been observed in high resolution before. It contains nearly every stage of stellar evolution, from tantrumming toddler stars that release outbursts of powerful radiation to geriatric stars nearing the end of their main-sequence lifetimes.
+
+	
+Those are just parts of the whole image, which you can pan & zoom on NASA’s site (high recommended).
+The core of the Orion Nebula, a star factory:
+
+This is part of the Large Magellanic Cloud, …</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="http://kottke.org/images/posts/01/editor-1796678327-80ea22c6.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/7/transcribe-2/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T21:46:56.000Z">2026-12-07</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener noreferrer">A web app for running live transcription through Cohere Transcribe 2</a>
+          </h2>
+          <p class="feed-item__desc">Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.
+
+The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.
+
+
+I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.
+
+
+After some iteration - almost all of it through my phone, previewing the app via  Tailscale - I had something that worked really well.
+
+
+The code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).
+
+
+
+
+
+The best feature is the live transcription mode, which displays results directly as you talk.
+
+
+Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.
+
+Here's a video demo showing that in action. The UI occasionally has to replace a word - "ocean" becoming "oceonography" for example - when the extended audio clip reveals that the original guess was incorrect.
+
+<lite-youtube videoid="Zru_YHvgCFM" js-api="js-api"
+  title="A web UI for the Cohere Transcribe 2 speech to text models"
+  playlabel="Play: A web UI for the Cohere Transcribe 2 speech to text models"
+> 
+
+    
+        
+Tags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/7/transcribe-2/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/7/transcribe-2/">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T20:23:00.000Z">2026-12-07</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide" target="_blank" rel="noopener noreferrer">The 2026 Kottke Holiday Gift Guide</a>
+          </h2>
+          <p class="feed-item__desc">Since 2013, I’ve done a holiday gift guide that’s basically a curated roundup of stuff from the best gift guides I can find. I always do it a little bit differently from year to year, but I like the list format I’ve done for the past two years. So here we go with a mix of familiar favorites and some new stuff as well.
+1. Always the first thing on the list: charitable giving. If you can, give cash to your local food bank (and kick in extra around the holiday time). Volunteer. Start with GiveWell’s list of “high-impact, cost-effective charities”. Here are Vox’s 10 guidelines for giving effectively. I personally give to the National Network of Abortion Funds.
+
+2. The Kid Should See This Gift Guide is my #1 source for kids’ gifts. What caught my eye this year: a smartphone-controlled paper air…</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide">Mark read</button>
+            <span class="feed-item__reading-time">8 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="http://kottke.org/images/posts/01/editor-1796672701-9b6b1e47.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050112-dune-translated-into-mors">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T19:42:07.000Z">2026-12-07</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050112-dune-translated-into-mors" target="_blank" rel="noopener noreferrer">Dune translated into Morse Code. “It should come in at...</a>
+          </h2>
+          <p class="feed-item__desc">Dune translated into Morse Code. “It should come in at 150 hours long…”</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050112-dune-translated-into-mors" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050112-dune-translated-into-mors">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50112-81aabc3d.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T16:55:00.000Z">2026-12-07</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse" target="_blank" rel="noopener noreferrer">Trailer for Spider-Man: Beyond the Spider-Verse</a>
+          </h2>
+          <p class="feed-item__desc">Alright, woo, finally, etc. etc. — the trailer for the third movie in the excellent Spider-Verse trilogy has dropped.
+Hunted by Miguel O’Hara’s Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler — an alternate version of himself who never became Spider-Man.
+
+	
+The first two films were visually inventive & stunning and they filmed this one in IMAX — I’m very excited to see it on the big big screen. Out in theaters June 18, 2027.
+
+ 
+
+        
+         
+Tags: movies · Spider-Man · trailers · video</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://i.ytimg.com/vi/uYv-MicAJn8/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050068-a-high-resolution-scan-of">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T16:26:23.000Z">2026-12-07</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050068-a-high-resolution-scan-of" target="_blank" rel="noopener noreferrer">From the British Library, a high-resolution scan of one...</a>
+          </h2>
+          <p class="feed-item__desc">From the British Library, a high-resolution scan of one of the oldest and best-preserved manuscripts of The Iliad, circa 150 CE.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050068-a-high-resolution-scan-of" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050068-a-high-resolution-scan-of">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-new-1795705875-d210f87d.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.quantamagazine.org/?p&#x3D;169816">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T15:30:54.000Z">2026-12-07</time>
+        <span class="feed-item__source">Quanta Magazine</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/" target="_blank" rel="noopener noreferrer">What Can We Learn From the Absurdity of Boltzmann Brains?</a>
+          </h2>
+          <p class="feed-item__desc">Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.            
+The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.quantamagazine.org/?p&#x3D;169816" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.quantamagazine.org/?p&#x3D;169816">Mark read</button>
+            <span class="feed-item__reading-time">13 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://warrenellis.ltd/?p&#x3D;19473">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T13:05:34.000Z">2026-12-07</time>
+        <span class="feed-item__source">WARREN ELLIS LTD</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://warrenellis.ltd/status/a-monochrome-monday/" target="_blank" rel="noopener noreferrer">A Monochrome Monday</a>
+          </h2>
+          <p class="feed-item__desc">Behold, a colour photograph of life in England today. Sometimes you just need an hour in a coffee shop and two double espressos for your…</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://warrenellis.ltd/?p&#x3D;19473" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://warrenellis.ltd/?p&#x3D;19473">Mark read</button>
+            <span class="feed-item__reading-time">5 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://warrenellis.ltd/wp-content/uploads/2026/12/92539.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.velcro-city.co.uk/?p&#x3D;12472">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T11:18:34.000Z">2026-12-07</time>
+        <span class="feed-item__source">Velcro City Tourist Board</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.velcro-city.co.uk/u-got-cosmology-in-yr-biology-bro/" target="_blank" rel="noopener noreferrer">u got cosmology in yr biology bro</a>
+          </h2>
+          <p class="feed-item__desc">Strange things are afoot at the edges of scientific enquiry, but there are lines that even the professional weirdos won't cross.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.velcro-city.co.uk/?p&#x3D;12472" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.velcro-city.co.uk/?p&#x3D;12472">Mark read</button>
+            <span class="feed-item__reading-time">8 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://pluralistic.net/?p&#x3D;13637">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T10:01:18.000Z">2026-12-07</time>
+        <span class="feed-item__source">Pluralistic: Daily links from Cory Doctorow</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://pluralistic.net/2026/12/07/phineas-fogged/" target="_blank" rel="noopener noreferrer">Pluralistic: Ben Hatke&#x27;s &quot;Home/World&quot; (07 Dec 2026)</a>
+          </h2>
+          <p class="feed-item__desc">Today's links Ben Hatke's "Home/World": A graphic memoir of a modern circumnavigation. Hey look at this: Delights to delectate. Object permanence: OED x sf; KPMG v linking; Yahoo v webrings; Media execs steal entire music catalogs; USAF melts your face; Alan Moore on Frank Miller v Occupy; Copyright v human rights; W3C as arms-dealer; One size all = universal; The Reverse Centaur's Guide to Criticizing AI; Documentaries v copyright; "You will"; "Planesrunner"; What is "political capitalism?" Upcoming appearances: Oxford, San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Ben Hatke's "Home/World" (permalink) One day, Ben Hat…</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://pluralistic.net/?p&#x3D;13637" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://pluralistic.net/?p&#x3D;13637">Mark read</button>
+            <span class="feed-item__reading-time">11 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
     <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">
       <div class="feed-item__meta">
         <time class="feed-item__date" datetime="2026-12-07T05:33:18.000Z">2026-12-06</time>
@@ -62,6 +364,60 @@ Tags: ai, generative-ai, llms, claude</p>
             <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">Mark read</button>
             <span class="feed-item__reading-time">3 min read</span>
           </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.thewire.co.uk/video/watch">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T00:00:00.000Z">2026-12-06</time>
+        <span class="feed-item__source">The Wire: Home</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.thewire.co.uk/video/watch" target="_blank" rel="noopener noreferrer">Premiere: Jonathan Uliel Saldanha&#x27;s  KHÔRUS ANIMA</a>
+          </h2>
+          <p class="feed-item__desc">KHÔRUS ANIMA is a new film of Portuguese composer and sound artist Jonathan Uliel Saldanha's 2012 work for choir and percussion ensemble, written for the acoustics of the 4,500 square metre former textile factory Fábrica ASA, in Guimarães, Portugal.
+    
+
+     
+
+The Wire 511).
+    
+Read April Clare Welsh's review in The Wire 503/504 of Jonathan Uliel Saldanha's KIK project here.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.thewire.co.uk/video/watch" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.thewire.co.uk/video/watch">Mark read</button>
+            <span class="feed-item__reading-time">5 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.thewire.co.uk/img/max/1200/1200/2026/12/07/jonathan_video.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-07T00:00:00.000Z">2026-12-06</time>
+        <span class="feed-item__source">The Wire: Home</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026" target="_blank" rel="noopener noreferrer">La Monte Young (14 October 1935–4 December 2026)</a>
+          </h2>
+          <p class="feed-item__desc">The Wire published extracts from Mark Webber's extensive conversations with Young and his partner Marian Zazeela. The article also included a guide to Young's music on record by Edwin Pouncey. We have now made the feature free to read in our online library.
+
+
+    Dream Encounters: La Monte Young & Marian Zazeela, The Wire 178, December 1998</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.thewire.co.uk/in-writing/the-portal/la-monte-young-14-october-1935-4-december-2026">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.thewire.co.uk/img/max/1200/1200/2026/12/07/la_monte_young__Jung_Hee_Choi_crop.jpg" alt="" loading="lazy">
         </div>
       </div>
     </article>
@@ -10005,146 +10361,6 @@ Tags: c, research, sqlite, rust, claude</p>
             <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/" title="Favourite">☆</button>
             <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/">Mark read</button>
             <span class="feed-item__reading-time">4 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://warrenellis.ltd/?p&#x3D;19293">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-08T12:19:44.000Z">2026-11-08</time>
-        <span class="feed-item__source">WARREN ELLIS LTD</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://warrenellis.ltd/status/8nov26/" target="_blank" rel="noopener noreferrer">8nov26</a>
-          </h2>
-          <p class="feed-item__desc">Last night was lusciously misty and just the right kind of cold. Today’s newsletter is out. Today I am thinking about connecting this notebook to…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://warrenellis.ltd/?p&#x3D;19293" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://warrenellis.ltd/?p&#x3D;19293">Mark read</button>
-            <span class="feed-item__reading-time">5 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://warrenellis.ltd/wp-content/uploads/2026/11/92236.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="6aefa7ab6e2ea600013973a9">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-08T11:00:00.000Z">2026-11-08</time>
-        <span class="feed-item__source">Sentiers</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://sentiers.media/maintenance-futures-a-responsibly-limited-ai-no-424/" target="_blank" rel="noopener noreferrer">Maintenance futures ⊗ A responsibly limited AI</a>
-          </h2>
-          <p class="feed-item__desc">No.424 — The greatest mystery of futures studies ⊗ Remake and occupy ⊗ Magenta solar panels ⊗ Three-body orbits</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="6aefa7ab6e2ea600013973a9" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="6aefa7ab6e2ea600013973a9">Mark read</button>
-            <span class="feed-item__reading-time">10 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://storage.ghost.io/c/9c/33/9c3313b3-19b7-419f-83c1-c17878d2302d/content/images/2026/11/pdia-d50dced2-98a6-4c37-8335-6189b4924842-w-c.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="6aefa7ab6e2ea600013973a9">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-08T11:00:00.000Z">2026-11-08</time>
-        <span class="feed-item__source">Sentiers</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://sentiers.media/maintenance-future-a-responsibly-limited-ai-no-424/" target="_blank" rel="noopener noreferrer">Maintenance future ⊗ A responsibly limited AI</a>
-          </h2>
-          <p class="feed-item__desc">No.424 — The greatest mystery of futures studies ⊗ Remake and occupy ⊗ Magenta solar panels ⊗ Three-body orbits</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="6aefa7ab6e2ea600013973a9" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="6aefa7ab6e2ea600013973a9">Mark read</button>
-            <span class="feed-item__reading-time">10 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://storage.ghost.io/c/9c/33/9c3313b3-19b7-419f-83c1-c17878d2302d/content/images/2026/11/pdia-d50dced2-98a6-4c37-8335-6189b4924842-w-c.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/7/link-rel-next/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-07T23:57:46.000Z">2026-11-07</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Nov/7/link-rel-next/" target="_blank" rel="noopener noreferrer">datasette #3046: Don&#x27;t serve link: rel&#x3D;next HTTP headers to Firefox for HTML pages</a>
-          </h2>
-          <p class="feed-item__desc">datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages
-HTTP prefetch to the next page of rows in that table.
-This was happening because Datasette pages serve an HTTP link header like this:
-link: <https://latest.datasette.io/fixtures/compound_three_primary_keys?_next=a%2Cd%2Cv>; rel="next"
-This is bad. A tiny fraction of the visitors to one of those pages will click the "next" link, which means their browser is fetching unnecessary data and the Datasette server is having to render an entire page that then gets thrown away.
-I dug in and learned that Firefox has an issue that has been open for 24 years about this behavior...
-And one of the early comments on that issue links to my blog post from 2002 complaining about this feature. I hadn't just forgotten that I had written about it, I had forgotten the feature entirely!
-
-
-    
-Tags: firefox, html, mozilla, datasette</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/7/link-rel-next/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/7/link-rel-next/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://brucesterling.tumblr.com/post/832655852170362880">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-07T20:15:00.000Z">2026-11-07</time>
-        <span class="feed-item__source">BruceS</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://brucesterling.tumblr.com/post/832655852170362880" target="_blank" rel="noopener noreferrer">Untitled</a>
-          </h2>
-          <p class="feed-item__desc">No content preview</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://brucesterling.tumblr.com/post/832655852170362880" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://brucesterling.tumblr.com/post/832655852170362880">Mark read</button>
-            <span class="feed-item__reading-time">4 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://64.media.tumblr.com/bd4f7c845005d9424a2904eafd4c1fd4/322bd03fd68ba8a7-42/s1280x1920/e35575710ec2d0c7f22e11aed8b99f17e65648ab.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/7/hn-50407316/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-07T19:34:24.000Z">2026-11-07</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Nov/7/hn-50407316/" target="_blank" rel="noopener noreferrer">Terry Pratchett&#x27;s Study</a>
-          </h2>
-          <p class="feed-item__desc">My comment on Terry Pratchett's Study — Hacker News.
-Terry Pratchett once wrote about the concept of "horizontal wealth". Vertical wealth is where you spend money on rich people stuff - yachts and suchlike. Horizontal wealth is where you spend more money on the things you liked before you got rich: https://chibuikeani.blogspot.com/2017/02/the-price-of-happin...
-But horizontal wealth means not letting your increased income dictate your tastes. You like books and now you have money? Buy more books! Change those catenary bookshelves for good hardwood ones! In my case, build a library extension to your office. And, of course, you buy what will be useful for that most wonderful of pursuits, blind research, which is research without direction for the sheer joy of it.
-(Original source is his book A Slip of the Keyboard - this linked blog post quotes that bit.)
-Tags: hacker-news, terry-pratchett</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/7/hn-50407316/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/7/hn-50407316/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
           </div>
         </div>
       </div>
