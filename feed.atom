@@ -2,10 +2,45 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-08T01:13:42.438Z</updated>
+    <updated>2026-12-08T15:09:18.429Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Warm Coats Report]]></title>
+        <id>https://www.blackbirdspyplane.com/p/warm-coats-report</id>
+        <link href="https://www.blackbirdspyplane.com/p/warm-coats-report"/>
+        <updated>2026-12-08T12:00:35.000Z</updated>
+        <summary type="html"><![CDATA[Winter weather weaponry]]></summary>
+        <author>
+            <name>Blackbird Spyplane</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[nearly half the area of Manhattan]]></title>
+        <id>https://www.velcro-city.co.uk/?p=12474</id>
+        <link href="https://www.velcro-city.co.uk/nearly-half-the-area-of-manhattan/"/>
+        <updated>2026-12-08T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[I am once again asking you to STOP GRANTING THE NOTION OF ORBITAL DATACENTERS EVEN THE SLIGHTEST CREDIBILITY AND TREAT PEOPLE "SELLING" THEM LIKE THE KUCKSTERS THEY ARE]]></summary>
+        <author>
+            <name>PGR</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Industrial Stoppage]]></title>
+        <id>https://www.thewire.co.uk/in-writing/essays/industrial-stoppage</id>
+        <link href="https://www.thewire.co.uk/in-writing/essays/industrial-stoppage"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Wire 515/516
+
+Prostitution exhibition, staged at the venue in 1976 by the multimedia art collective COUM Transmissions. Prostitution may not have single-handedly inaugurated the quaint British pastime of rattling sabres at the Arts Council for allegedly squandering taxpayer money on wanton degeneracy, but it was a notable instance. In the froth of one such tantrum, Tory MP Nicholas Fairbairn inadvertently gifted COUM their most cherished and abiding epithet: they were “wreckers of civilisation”. Prostitution was also the public launch of COUM’s new musical offshoot, Throbbing Gristle, which became the primary focus of core COUM members and so the ‘wreckers’ label became theirs.
+
+
+    UK arts funding remains ruthlessly conditional. To secure continued support, sclerotic cultural institu…]]></summary>
+        <author>
+            <name>The Wire: Home</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)]]></title>
         <id>https://simonwillison.net/2026/Dec/7/llm/</id>
@@ -174,6 +209,26 @@ The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeare
         <summary type="html"><![CDATA[Today's links Ben Hatke's "Home/World": A graphic memoir of a modern circumnavigation. Hey look at this: Delights to delectate. Object permanence: OED x sf; KPMG v linking; Yahoo v webrings; Media execs steal entire music catalogs; USAF melts your face; Alan Moore on Frank Miller v Occupy; Copyright v human rights; W3C as arms-dealer; One size all = universal; The Reverse Centaur's Guide to Criticizing AI; Documentaries v copyright; "You will"; "Planesrunner"; What is "political capitalism?" Upcoming appearances: Oxford, San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Ben Hatke's "Home/World" (permalink) One day, Ben Hat…]]></summary>
         <author>
             <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-llm 0.3a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</id>
+        <link href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/"/>
+        <updated>2026-12-07T07:03:41.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-llm/releases/tag/0.3a0">datasette-llm 0.3a0</a></p>
+        <blockquote>
+<ul>
+<li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. <a href="https://github.com/datasette/datasette-llm/pull/14">#14</a></li>
+</ul>
+</blockquote>
+<p>Today's <a href="https://simonwillison.net/2026/Dec/7/llm/">advent calendar video</a> includes a demo of this feature <a href="https://www.youtube.com/watch?v=Sseapp4W3yk&amp;t=266s">at 4m26s</a>. It looks like this:</p>
+<p><img src="https://static.simonwillison.net/static/2026/datasette-llm-ui.webp" alt="Screenshot of a Datasette settings page. Manage LLMs. Choose which models Datasette plugins can use. Available models. Plugins can use: radio options &quot;Every installed model that has an API key&quot; (unselected) and &quot;Only the models I choose&quot; (selected), followed by removable chips for gpt-6-luna, gpt-6.2-astra and gpt-6.2-sol, and a &quot;Choose models...&quot; button. Default model: dropdown set to gpt-6-luna. API keys: checked checkbox &quot;Hide models that don't have an API key&quot;. A highlighted note reads: With these settings plugins can use 3 models, and will use gpt-6-luna unless they pick a different one. Purposes. Some plugins tell Datasette what they need a model for, such as writing SQL or extracting data. Each of those purposes is listed here. They use the settings above unless you change them, and a purpose can always use its own default model. A collapsed row: agent - Agent chat assistant for exploring and querying data - defaults to gpt-6-luna · 3 models enabled. A blue Save button, a &quot;Clear settings made here&quot; button, and the text: Last changed 2026-12-08T00:31:00Z by root. Change history. Every save on this page, newest first. 2026-12-08 00:31:00 UTC · root. Default model set to gpt-6-luna. Switched to only these models: gpt-6-luna, gpt-6.2-astra, gpt-6.2-sol"></p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -5995,103 +6050,6 @@ The post Did Life Begin in an RNA World? first appeared on Quanta Magazine]]></s
 <p>(I still wish GitHub would add a button to their Markdown editor for this - partly to save me painstakingly typing it on my mobile keyboard, and partly to help spread the word to more GitHub users that this feature exists.)</p>
     
         <p>Tags: <a href="https://simonwillison.net/tags/github">github</a>, <a href="https://simonwillison.net/tags/html">html</a>, <a href="https://simonwillison.net/tags/markdown">markdown</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai-assisted-programming">ai-assisted-programming</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Divorce Tapes (gift link). “The only music she...]]></title>
-        <id>https://kottke.org/26/11/0049949-the-divorce-tapes</id>
-        <link href="https://kottke.org/26/11/0049949-the-divorce-tapes"/>
-        <updated>2026-11-09T01:51:00.000Z</updated>
-        <summary type="html"><![CDATA[The Divorce Tapes (gift link). “The only music she listens to is heavy metal from 1986. It’s the year she still lives in. She wanted me to tell this story.” This is a tough read. (CW: rape, family trauma)]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Against the Grain: Music criticism can become critical again – here's how]]></title>
-        <id>https://www.thewire.co.uk/in-writing/collateral-damage/against-the-grain-music-criticism-can-become-critical-again-here-s-how</id>
-        <link href="https://www.thewire.co.uk/in-writing/collateral-damage/against-the-grain-music-criticism-can-become-critical-again-here-s-how"/>
-        <updated>2026-11-09T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The Wire 514
-
-
-    Take, as a point of comparison, Greg Tate’s recently reissued Flyboy In The Buttermilk (reviewed in The Wire 513). Here are passionate defences of Miles Davis’s earth-shaking mid-1970s funk odysseys alongside surveys of Afrodiasporic art and reviews of writer Nathaniel Mackey and literary critic Henry Louis Gates Jr.
-
-
-    Central to this is the nature of popular music criticism itself. Schematically, we can divide the former into two types: journalistic and critical. The first functions as consumer guidance, offering its readers a means to navigate trends and scenes. Generating its authority through the demonstration of taste, judgment and enthusiasm, it can be traced back to the 1950s and the creation of publications that catered to the emerging teen music consumer.
-
-
-…]]></summary>
-        <author>
-            <name>The Wire: Home</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[parse_number() as a SQLite extension: C vs Rust]]></title>
-        <id>https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/</id>
-        <link href="https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/"/>
-        <updated>2026-11-08T22:26:00.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Research:</strong> <a href="https://github.com/simonw/research/tree/main/sqlite-parse-number-c-vs-rust#readme">parse_number() as a SQLite extension: C vs Rust</a></p>
-        <p>I was out walking the dog when I got curious about how easy/difficult it would be to write a SQLite C extension that adds a <code>parse_number()</code> function for turning strings like <code>-$1,234.56</code> or <code>'12.5%'</code> into numeric values that could be summed and sorted.</p>
-<p>I fired up regular Claude chat (Opus 5.5) <a href="https://claude.ai/share/7f18f157-6c96-4d49-a1d4-f02403e3b261">and prompted</a>:</p>
-<blockquote>
-<p><code>I'm thinking about a SQLite custom function 'parse_number(value)' that strips ',', '$', '£' and '%', handles a leading '-', and returns 'NULL' for anything it can’t parse</code></p>
-<p><code>Explore the difference between building this as a SQLite extension in C v.s. in Rust - I want to compare performance and code complexity and size of the resulting</code>.so<code>(or whatever) file</code></p>
-</blockquote>
-<p>This gave me a solid starting point - the Rust extension was 321 KB (using <a href="https://github.com/rusqlite/rusqlite">Rusqlite</a>) and 298 KB (using <a href="https://github.com/asg017/sqlite-loadable-rs">sqlite-loadable-rs</a>), while the C extension was 14 KB. But the Rust extension was faster!</p>
-<p>Turns out that's because the Rust equivalent of C's <code>strtod</code> is "twice as fast". So I prompted:</p>
-<blockquote>
-<p><code>Try writing your own C function for parsing text into a decimal number that catches up to or beats the Rust implementation</code></p>
-</blockquote>
-<p>And it did:</p>
-<blockquote>
-<p>Net cost per row over 2 million rows, lower is better:</p>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>first C</th>
-<th>new C</th>
-<th>rusqlite</th>
-<th>sqlite-loadable</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Mixed data</td>
-<td>67 ns</td>
-<td><strong>19 ns</strong></td>
-<td>46 ns</td>
-<td>41 ns</td>
-</tr>
-<tr>
-<td>Integers only</td>
-<td>25 ns</td>
-<td><strong>16 ns</strong></td>
-<td>36 ns</td>
-<td>32 ns</td>
-</tr>
-<tr>
-<td>Decimals only</td>
-<td>106 ns</td>
-<td><strong>18 ns</strong></td>
-<td>55 ns</td>
-<td>47 ns</td>
-</tr>
-</tbody>
-</table>
-</blockquote>
-
-<p>Finally, I had it rewrite the prototype as a research report to match the others in <a href="https://github.com/simonw/research">simonw/research</a> by prompting this:</p>
-<blockquote>
-<p><code>Clone simonw/research from GitHub and turn your above investigation into a research report as seen in that repository - you can give me a zip file to download that contains your new folder</code></p>
-</blockquote>
-<p>Here's <a href="https://github.com/simonw/research/tree/main/sqlite-parse-number-c-vs-rust#readme">the resulting report</a>.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/c">c</a>, <a href="https://simonwillison.net/tags/research">research</a>, <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/rust">rust</a>, <a href="https://simonwillison.net/tags/claude">claude</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
         </author>
