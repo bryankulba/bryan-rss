@@ -2,10 +2,192 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-08T15:09:18.429Z</updated>
+    <updated>2026-12-09T01:38:36.325Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Craig Simons Is James Acaster]]></title>
+        <id>https://kottke.org/26/12/craig-simons-is-james-acaster</id>
+        <link href="https://kottke.org/26/12/craig-simons-is-james-acaster"/>
+        <updated>2026-12-09T00:48:25.000Z</updated>
+        <summary type="html"><![CDATA[Ok, see if you can stick with me here. Comedian James Acaster has released his new comedy special on YouTube for free. It’s called Craig Simons Is James Acaster and features Acaster as “the UK’s number one James Acaster tribute act” Craig Simons impersonating Acaster. Got that? It’s Acaster as Simons as Acaster, a comic ouroboros. Simons’ first words on stage: “Started making it, had a breakdown, bon appetit!”
+This is commitment to the bit, people. Full send.
+
+ 
+
+        
+         
+Tags: comedy · James Acaster · remix · video]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Datasette JSON API (Datasette Advent Day 8)]]></title>
+        <id>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</id>
+        <link href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"/>
+        <updated>2026-12-08T23:58:28.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=bCYrY5N1Rzo">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p>
+A video introduction to the <a href="https://docs.datasette.io/en/latest/json_api.html">Datasette 1.0 alpha JSON API</a>, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.</p>
+<p><lite-youtube videoid="bCYrY5N1Rzo" js-api="js-api"
+  title="The Datasette JSON API (Datasette Advent Day 8)"
+  playlabel="Play: The Datasette JSON API (Datasette Advent Day 8)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/json">json</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Earshot: speech to text that stays on your device]]></title>
+        <id>https://simonwillison.net/2026/Dec/8/earshot/</id>
+        <link href="https://simonwillison.net/2026/Dec/8/earshot/"/>
+        <updated>2026-12-08T22:38:00.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://robert.wittams.com/posts/earshot/">Earshot: speech to text that stays on your device</a></strong></p>
+I <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p>
+<p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href="https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4">port the model to ONNX</a> and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's <a href="https://huggingface.co/spaces/rjwittams/earshot">the Hugging Face Spaces demo</a>, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!
+
+    <p><small></small>Via <a href="https://twitter.com/rjwittams/status/2130394749550924055">@rjwittams</a></small></p>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/cohere">cohere</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/speech-to-text">speech-to-text</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mistsweeper is a beautiful 3D version of Minesweeper.]]></title>
+        <id>https://kottke.org/26/12/0050116-mistsweeper</id>
+        <link href="https://kottke.org/26/12/0050116-mistsweeper"/>
+        <updated>2026-12-08T22:17:00.000Z</updated>
+        <summary type="html"><![CDATA[Mistsweeper is a beautiful 3D version of Minesweeper.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“Oil companies in Norway pay 78% tax on their profits....]]></title>
+        <id>https://kottke.org/26/12/0050117-oil-companies-in-norway-p</id>
+        <link href="https://kottke.org/26/12/0050117-oil-companies-in-norway-p"/>
+        <updated>2026-12-08T21:22:00.000Z</updated>
+        <summary type="html"><![CDATA[“Oil companies in Norway pay 78% tax on their profits. They are not leaving. In 2025 they paid NOK 343 billion (~$34 billion) in petroleum tax. Our national resources belong to everybody. The companies simply pay the Norwegian people for the right to extract it.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[They used to &ldquo;laugh and call him names&rdquo;
+Now they&rsquo;re all dead]]></title>
+        <id>https://brucesterling.tumblr.com/post/835467466685677568</id>
+        <link href="https://brucesterling.tumblr.com/post/835467466685677568"/>
+        <updated>2026-12-08T21:04:25.000Z</updated>
+        <summary type="html"><![CDATA[They used to “laugh and call him names”
+Now they’re all dead]]></summary>
+        <author>
+            <name>BruceS</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“Isn’t It Amazing How We All Need Joy?”]]></title>
+        <id>https://kottke.org/26/12/isnt-it-amazing-how-we-all-need-joy</id>
+        <link href="https://kottke.org/26/12/isnt-it-amazing-how-we-all-need-joy"/>
+        <updated>2026-12-08T20:28:00.000Z</updated>
+        <summary type="html"><![CDATA[I missed that Maira Kalman came out with a new book in October: Joy (Amazon).
+In this beautiful, inviting, and uplifting book, beloved artist and author Maira Kalman offers a deep appreciation of joy. A timely counterpart to Still Life with Remorse, this four-color collection of original paintings and prose celebrates daily observations of small, unexpected moments of light piercing through the darkness.
+
+	
+Both NPR and CNN talked with her about the book.
+BURNETT: Kalman says the dilemma of joy is that because it is so fleeting, we often don’t trust ourselves when we do chance across it. But she argues happiness is just as present and requisite in our lives as its darker counterparts.
+KALMAN: You cannot be joyous without sorrow. It just - it won’t work. You can try, but it won’t work.
+
+	
+I’ve told this story before, but one of my favorite celebrity sightings was seeing Kalman in the cafe at MoMA with her sketchbook, drawing.
+
+ 
+
+        
+         
+Tags: art · books · illustration · Joy · Maira Kalman]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Yeah, the thing is… So, hmm… In the book, uh… It’s just...]]></title>
+        <id>https://kottke.org/26/12/0050126-a-smart-ring</id>
+        <link href="https://kottke.org/26/12/0050126-a-smart-ring"/>
+        <updated>2026-12-08T19:53:09.000Z</updated>
+        <summary type="html"><![CDATA[Yeah, the thing is… So, hmm… In the book, uh… It’s just that it’s a matter of… You know who else made a smart ring? “But they were all of them deceived…”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tidal is planning on deleting ~29 million AI-generated...]]></title>
+        <id>https://kottke.org/26/12/0050123-deleting-29-million-ai-ge</id>
+        <link href="https://kottke.org/26/12/0050123-deleting-29-million-ai-ge"/>
+        <updated>2026-12-08T19:33:00.000Z</updated>
+        <summary type="html"><![CDATA[Tidal is planning on deleting ~29 million AI-generated songs from their service this week. “‘AI slop showing up in my feed’ was one of the top complaints from Tidal users this year.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Anthropic]]></title>
+        <id>https://simonwillison.net/2026/Dec/8/anthropic/</id>
+        <link href="https://simonwillison.net/2026/Dec/8/anthropic/"/>
+        <updated>2026-12-08T19:17:25.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote cite="https://claude.com/changelog/cyber-safeguards-cryptanalysis"><p>Starting today, our <a href="https://www.anthropic.com/legal/aup">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote>
+<p class="cite">&mdash; <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic</a>, Updates to our Usage Policy and cyber safeguards for cryptanalysis</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai-ethics">ai-ethics</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/ai-security-research">ai-security-research</a>, <a href="https://simonwillison.net/tags/cryptography">cryptography</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenMono is a new open source mono-spaced typeface that...]]></title>
+        <id>https://kottke.org/26/12/0050118-openmono</id>
+        <link href="https://kottke.org/26/12/0050118-openmono"/>
+        <updated>2026-12-08T18:20:00.000Z</updated>
+        <summary type="html"><![CDATA[OpenMono is a new open source mono-spaced typeface that you can use for free in an editor, terminal, desktop, mobile device, or as a web font. OpenMono Nerd (for use in the terminal) contains almost 11,000 icons.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Are the Bots the Only Ones Reading Books These Days?]]></title>
+        <id>https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days</id>
+        <link href="https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days"/>
+        <updated>2026-12-08T17:29:39.000Z</updated>
+        <summary type="html"><![CDATA[Great cover for this week’s New Yorker, created by Edward Sorel, who is 97 years old and has dozens of New Yorker covers under his belt. It’s his 49th cover for the magazine since 1992. From an interview about the cover:
+Q: Your new cover is about the dystopian world we live in now, and a not so distant future. You were born in 1929. What are the most surprising changes you’ve seen in nearly a hundred years?
+A: It’s amazing how much the world has changed in nearly a hundred years, and most of it is attributable to computers. They have killed print and they have killed movies. Whether you want it or not, now you get a movie every day. It has changed everything. The only good thing is that it has made it easier for people to meet each other. My grandparents met through an arranged marriage. My wife, Nancy, and I were very lucky; we met at a Quaker meeting. But it used to be nearly impossible for people in their fifties and sixties to meet new partners, and now it can happen online. And also computers are great for artists to find images to swipe.
+Q: Is the subway one of the few things that hasn’t changed in your lifetime?
+A: Maybe, but it was a whole other experience. Every man wore a fedora. Women were well dressed. I used to love riding the Third Avenue L. It was not as fast as the other subways, but it really gave you a window onto the city. I’d always try to ride in the first car, and it was a wonderful show. You’d see people hanging out their windows, see into people’s apartments. There were no high-rises with glass walls. It was a much prettier city than it is now.
+
+ 
+
+        
+         
+Tags: Edward Sorel · magazines · The New Yorker]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shhhh! Ze Frank is slowly putting all of his eponymous...]]></title>
+        <id>https://kottke.org/26/12/0050114-ze-frank</id>
+        <link href="https://kottke.org/26/12/0050114-ze-frank"/>
+        <updated>2026-12-08T16:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Shhhh! Ze Frank is slowly putting all of his eponymous website back online, including redoing Flash apps in HTML (e.g. How to Dance Properly).]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Warm Coats Report]]></title>
         <id>https://www.blackbirdspyplane.com/p/warm-coats-report</id>
@@ -5949,109 +6131,6 @@ The post Did Life Begin in an RNA World? first appeared on Quanta Magazine]]></s
         <summary type="html"><![CDATA[Dark Forestry. “What defense against this onslaught of talking machines? Craft, and ‘the nobility of a day’s work’, once-proud heraldry against inconsiderate design and careless release cycles, are threadbare banners in winter winds.”]]></summary>
         <author>
             <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[9nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19308</id>
-        <link href="https://warrenellis.ltd/status/9nov26/"/>
-        <updated>2026-11-09T11:58:01.000Z</updated>
-        <summary type="html"><![CDATA[I sat through the Avengers trailer at the cinema on Saturday night. Does anyone know why Robert Downey Jr is doing Werner Herzog’s voice? If…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pluralistic: America cannot undo Trumpism (09 Nov 2026)]]></title>
-        <id>https://pluralistic.net/?p=13487</id>
-        <link href="https://pluralistic.net/2026/11/09/brunch-is-canceled-forever/"/>
-        <updated>2026-11-09T08:12:24.000Z</updated>
-        <summary type="html"><![CDATA[Today's links America cannot undo Trumpism: The only way out is through. Hey look at this: Delights to delectate. Object permanence: Bruces x Pokemon; Rich countries and WIPO conspire to kill developement agenda; Wired photos go CC; "Mortality Bridge"; Drones over Disney; CBC v podcast apps; Realtor x election eschatology; Right-clicker mentality; "Victories Greater Than Death"; Facebook's fraud files; Zune v Universal; Ben and Jerry's x OWS; Nudging is bunk; History of Chinese sf; How Audi cheated; Trump runs the surveillance state; Stockholm v interop. Upcoming appearances: Courtenay, Vancouver, Folkestone, Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said…]]></summary>
-        <author>
-            <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dragoncatcher: Dear diary]]></title>
-        <id>https://www.robinsloan.com/lab/agent-feedback/</id>
-        <link href="https://www.robinsloan.com/lab/agent-feedback/"/>
-        <updated>2026-11-09T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>The work is the transcript. <a href="https://www.robinsloan.com/lab/agent-feedback/">Read here.</a></p>]]></summary>
-        <author>
-            <name>Robin Sloan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Web Is More Than Enough, by Paul Ford]]></title>
-        <id>https://simonwillison.net/2026/Nov/9/hn-50421091/</id>
-        <link href="https://simonwillison.net/2026/Nov/9/hn-50421091/"/>
-        <updated>2026-11-09T04:32:33.000Z</updated>
-        <summary type="html"><![CDATA[<p><a href="https://news.ycombinator.com/item?id=50416456#50421091">My comment</a> on <a href="https://news.ycombinator.com/item?id=50416456">The Web Is More Than Enough, by Paul Ford</a> &mdash; Hacker News.</p><p>OK, this comment convinced me to give that a shot.</p>
-<p>Here's a thing I made in Three.js this morning - a Nudibranch themed Faberge Egg: <a href="https://static.simonwillison.net/static/2026/Hidden-Reef-Egg-threejs.html">https://static.simonwillison.net/static/2026/Hidden-Reef-Egg...</a> (77KB)</p>
-<p>I just asked Claude (Opus 5.5 Medium running in regular Claude Chat) to port that to Vanilla JS, in the same thread where it had built it, and got this: <a href="https://static.simonwillison.net/static/2026/Hidden-Reef-Egg-Vanilla-WebGL.html">https://static.simonwillison.net/static/2026/Hidden-Reef-Egg...</a> (98KB)</p>
-<p>They aren't identical - you can see what Claude said about that in the transcript (I don't fully understand why it differed): <a href="https://claude.ai/share/e56d163e-2793-4677-aa11-191d5058b414">https://claude.ai/share/e56d163e-2793-4677-aa11-191d5058b414</a></p>
-<p>But yeah, it turns out Claude Opus 5.5 is perfectly capable of 3D modeling in Vanilla JS + WebGL without Three.js.</p>
-<p>In eyeballing the code I find the Three.js slightly easier to understand myself, but I rarely look at the code for these 3D projects so that isn't a particularly big deal.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/javascript">javascript</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/three-js">three-js</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hide your slop PR descriptions behind <details><summary>]]></title>
-        <id>https://simonwillison.net/2026/Nov/9/details-summary/</id>
-        <link href="https://simonwillison.net/2026/Nov/9/details-summary/"/>
-        <updated>2026-11-09T04:25:05.000Z</updated>
-        <summary type="html"><![CDATA[<p>Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding agents are great at writing PR descriptions.</p>
-<h4 id="they-re-too-good-at-describing-the-work">They're too good at describing the work</h4>
-<p>The problem is that they are <em>too</em> good. An agent-written PR description is accurate and comprehensive. It describes the problem, the detailed solution, and the steps taken to verify it. That's a lot of information to absorb.</p>
-<p>It's not necessarily slop, but it <em>reads</em> like slop!</p>
-<p>It's very easy to spot an AI-written PR, and as with other forms of AI writing my instant reaction is best summarized as "I'm not reading all of that". It doesn't matter how accurate or useful the information is, I'm instantly put off by the thought that it will take me longer to read than it took the driving author to write... even when that driving author is me!</p>
-<p>I want human editorial judgement. I want someone to have thought just long enough about the PR to give me a human-approved introduction that helps me understand, at a high level, what the PR is for and whether it deserves more of my attention.</p>
-<p>I think I've found a low-effort way to do this that feels right.</p>
-<h4 id="hide-most-of-it-in-a-details-summary">Hide most of it in a details/summary</h4>
-<p>The HTML <code>&lt;details&gt;&lt;summary&gt;</code> elements render as a collapsed heading (the summary) that can be expanded to view the larger piece of text. The code looks like this:</p>
-<div class="highlight highlight-text-html-basic"><pre><span class="pl-kos">&lt;</span><span class="pl-ent">details</span><span class="pl-kos">&gt;</span>
-  <span class="pl-kos">&lt;</span><span class="pl-ent">summary</span><span class="pl-kos">&gt;</span>Claude Opus 5.5<span class="pl-kos">&lt;/</span><span class="pl-ent">summary</span><span class="pl-kos">&gt;</span>
-  <span class="pl-kos">&lt;</span><span class="pl-ent">h2</span><span class="pl-kos">&gt;</span>The hook<span class="pl-kos">&lt;/</span><span class="pl-ent">h2</span><span class="pl-kos">&gt;</span>
-  Plugins implement <span class="pl-kos">&lt;</span><span class="pl-ent">code</span><span class="pl-kos">&gt;</span>register_agent_reference_types(datasette)<span class="pl-kos">&lt;/</span><span class="pl-ent">code</span><span class="pl-kos">&gt;</span>...
-<span class="pl-kos">&lt;/</span><span class="pl-ent">details</span><span class="pl-kos">&gt;</span></pre></div>
-<p>When rendered, it looks <a href="https://github.com/datasette/datasette-agent/pull/51">like this</a>:</p>
-<p><img src="https://static.simonwillison.net/static/2026/details-summary-pr.gif" alt="Screenshot of a GitHub PR. The text &quot;Claude Opus 5.5&quot; sits next to a little black arrow. Clicking on that text expands a full description inside the PR body." style="max-width: 100%;" /></p>
-<p>Crucially, <code>&lt;details&gt;&lt;summary&gt;</code> <em>is supported in GitHub Markdown</em>. You can drop those tags directly into an issue comment or PR description and GitHub will hide the details and display just the summary plus an expansion arrow.</p>
-<p>I've started using this for my AI-generated pull requests.</p>
-<p>The opening paragraph of my PRs will be carefully selected to act as a high-level explanation of what's going on - the shortest text a human can read that will help get them up to speed.</p>
-<p>I'll sometimes throw in a screenshot as well, since images are often the best way to quickly illustrate a new feature.</p>
-<p>The full agent-written essay then follows in a <code>&lt;details&gt;&lt;summary&gt;</code>. I use the model name and often the effort level as that summary, to make it abundantly clear what is going on - "Claude Opus 5.5 Medium" for example.</p>
-<p>My PRs don't feel nearly as sloppy now! The information is all still there, but a reader can glance at it and get the top, human-curated information without their eyes glazing over at multiple paragraphs of agent-written details.</p>
-<p>I don't always write the introduction myself - sometimes the agent has given me what I need already, hidden away in the avalanche of other text. My promise to the reader is that the short opener will represent my human judgement as to what is definitely worth their time.</p>
-<p>Here are some recent examples where I've used this pattern, including the opener I used:</p>
-<ul>
-<li>
-<a href="https://github.com/simonw/datasette/pull/3052">datasette PR #3052: Redesign row page as a vertical list of fields</a> - "The row page showed its single row as a one-row table. For wide tables, like a 46-column GitHub <code>repos</code> table, that scrolled far off to the right and left most of the page blank." (then a screenshot)</li>
-<li>
-<a href="https://github.com/simonw/datasette/pull/3043">datasette PR #3043: Pagination bar showing which rows are on the current page</a> - "Table pages that span more than one page now make it obvious where you are, and offer navigation at the top of the page as well as the bottom." (plus screenshot)</li>
-<li>
-<a href="https://github.com/simonw/datasette/pull/3042">datasette PR #3042: Load edit-tools.js on demand via a small loader</a> - "<code>edit-tools.js</code> (~220KB) was loaded on every table, row and database page, even for users who couldn't edit anything. Now only load it for users who can edit when they first interact with an edit feature (including mouse over an edit link)."</li>
-<li>
-<a href="https://github.com/datasette/datasette-agent/pull/51">datasette-agent PR #51: register_agent_reference_types plugin hook</a> - "Lets plugins add their own kinds of item to the <code>#</code> tagging in the chat composer using a new <code>register_agent_reference_types(datasette)</code> plugin hook." - pictured above.</li>
-<li>
-<a href="https://github.com/simonw/llm/pull/1838">llm PR #1838: Add llm openai endpoint add/list/remove/path commands</a> - "Adds commands for managing the records in <code>extra-openai-models.yaml</code>, so OpenAI-compatible endpoints can be saved from the command line instead of by hand-editing YAML." - then copied <code>--help</code> output.</li>
-</ul>
-<h4 id="the-mnemonic">The mnemonic</h4>
-<p>I used to have trouble remembering the order of the tags - is it <code>&lt;details&gt;&lt;summary&gt;</code> or <code>&lt;summary&gt;&lt;details&gt;</code>?</p>
-<p>Here are two tricks that helped me.</p>
-<p>First, and most obviously, the <code>&lt;summary&gt;</code> is clearly the bit where you summarize the details. That's the tag for your line of text that can be clicked to expand - the <code>&lt;details&gt;</code> element must then wrap everything else.</p>
-<p>An even better trick is to always refer to these two tags as "details-summary".</p>
-<p>"details-summary" is two syllables followed by three syllables. That rolls off the tongue more smoothly than the three-two punch of "summary-details".</p>
-<p>Say "details-summary" out loud just a few times and you'll never forget the order of the tags again.</p>
-<p>(I still wish GitHub would add a button to their Markdown editor for this - partly to save me painstakingly typing it on my mobile keyboard, and partly to help spread the word to more GitHub users that this feature exists.)</p>
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/github">github</a>, <a href="https://simonwillison.net/tags/html">html</a>, <a href="https://simonwillison.net/tags/markdown">markdown</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai-assisted-programming">ai-assisted-programming</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
