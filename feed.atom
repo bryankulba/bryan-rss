@@ -2,10 +2,157 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-09T01:38:36.325Z</updated>
+    <updated>2026-12-09T17:37:20.219Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem]]></title>
+        <id>https://www.quantamagazine.org/?p=169884</id>
+        <link href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"/>
+        <updated>2026-12-09T17:05:25.000Z</updated>
+        <summary type="html"><![CDATA[A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.             
+The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine]]></summary>
+        <author>
+            <name>Charlie Wood</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wallpapers From the Incredible Roman Space Telescope Images]]></title>
+        <id>https://kottke.org/26/12/wallpapers-from-the-incredible-roman-space-telescope-images</id>
+        <link href="https://kottke.org/26/12/wallpapers-from-the-incredible-roman-space-telescope-images"/>
+        <updated>2026-12-09T16:48:00.000Z</updated>
+        <summary type="html"><![CDATA[On December 7, NASA’s newly operational Nancy Grace Roman Space Telescope returned its first images and, whoa doctor, are they something else. I liked the Artemis II wallpapers so much that I made a bunch from the Roman Telescope images. You can get them here.
+
+There are 17 desktop and 21 phone wallpapers of the Carina Nebula Complex, galaxy cluster Abell 3128, the Orion Nebula, the Fornax A galaxy, and the core of the Milky Way. Each one is cropped from NASA’s original images but otherwise unmodified (no color correction etc.) The best ones are free for everyone, and the rest are exclusively for kottke.org members.1
+
+Again, you can peruse and download all of the Roman wallpapers right here.
+I decided on a freemium approach because I wanted everyone to have access to some of these but image bandwidth & transformations aren’t free and this is exactly the sort of thing membership financially supports. Might change my mind…just making it up as I go along! ↩
+
+
+ 
+
+        
+         
+Tags: astronomy · NASA · photography · Roman Space Telescope · science · space]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Older Maps lets you compare maps, aerial photos, and...]]></title>
+        <id>https://kottke.org/26/12/0050120-older-maps</id>
+        <link href="https://kottke.org/26/12/0050120-older-maps"/>
+        <updated>2026-12-09T15:41:31.000Z</updated>
+        <summary type="html"><![CDATA[Older Maps lets you compare maps, aerial photos, and satellite images from different times (e.g Tokyo in 1936 & 2019, NYC in 1924 & 1996, Paris in 1949 & 2024, and 17 other cities).]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)]]></title>
+        <id>https://pluralistic.net/?p=13641</id>
+        <link href="https://pluralistic.net/2026/12/09/drac-frank-jek/"/>
+        <updated>2026-12-09T10:24:35.000Z</updated>
+        <summary type="html"><![CDATA[Today's links 2027's public domain is a MONSTER: This is what they took from you. Hey look at this: Delights to delectate. Object permanence: Silly molecules; Junk aviation security; Standardized tests suck; Pardon for Turing; Carbon-fiber violin; "Same Difference"; Chatbot toys spy on kids; Elvis impersonator's massive Enterprise replica; Mr Robot v movie hackers; Trade secrets v vaccine waivers; Euphemisms for "corporate crime"; Rosetta Project; ESPer say skeptics are ESP-suppressing psychics; "Yellow Kid Weil"; Commute Chelsea; Gibson on privacy; GCHQ v Africa; Elite hobbies are the best tax dodges; Musk's Blue Tick scam. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. U…]]></summary>
+        <author>
+            <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dragoncatcher: The fourth age of personal computing]]></title>
+        <id>https://www.robinsloan.com/lab/fourth-age-computing/</id>
+        <link href="https://www.robinsloan.com/lab/fourth-age-computing/"/>
+        <updated>2026-12-09T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>Periodization, baby! <a href="https://www.robinsloan.com/lab/fourth-age-computing/">Read here.</a></p>]]></summary>
+        <author>
+            <name>Robin Sloan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette 1.0a48]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/datasette/"/>
+        <updated>2026-12-09T05:52:48.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/1.0a48">datasette 1.0a48</a></p>
+        <p>Another substantial feature release for the Datasette alpha series:</p>
+<ul>
+<li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href="https://github.com/simonw/datasette/pull/3174">in the PR</a>.</li>
+<li>A much improved UI for creating restricted API tokens. I <a href="https://www.youtube.com/watch?v=bCYrY5N1Rzo&amp;t=157s">demonstrated that one</a> in yesterday's advent calendar video.</li>
+<li>Users with the <code>trust-query</code> permission can now created <a href="https://docs.datasette.io/en/latest/sql_queries.html#trusted-stored-queries">trusted stored queries</a> through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables.</li>
+<li>Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. <a href="https://github.com/simonw/datasette/pull/3184">Video in PR</a>.</li>
+<li>You can now configure Datasette to <a href="https://docs.datasette.io/en/latest/configuration.html#configuration-reference-cors">allow CORS requests</a> from a specific list of domains.</li>
+</ul>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/cors">cors</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/annotated-release-notes">annotated-release-notes</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[dbshare.town publishes SQLite databases via AT Protocol and Bluesky]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/dbshare-town/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/dbshare-town/"/>
+        <updated>2026-12-09T04:01:29.000Z</updated>
+        <summary type="html"><![CDATA[<p><a href="https://dbshare.town/">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href="https://atproto.com">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new <a href="https://atproto.com/guides/spaces">Spaces mechanism</a>, which entered public beta <a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">on December 1st</a>.</p>
+<p>Here's what I see when I'm signed in:</p>
+<p><img src="https://static.simonwillison.net/static/2026/dbshare-squirrels.webp" alt="Screenshot of the dbshare.town web app. Top navigation: dbshare.town logo, Explore, a &quot;+ New database&quot; button and a user avatar menu. Heading: Publish SQLite databases to your PDS. Text: dbshare.town is a place to share databases you create or curate: city budgets, bird counts, side-project scrapers. Your databases live in your own ATProto account (highlighted), under the handle you already use. Find what others have published, like the ones you love, and open any of them in the browser to start digging. To the right is a large blue circle logo showing a building with a flag. Tabs: Explore, Your databases 2 (selected), Liked 0. A filter bar reads: All 2 · Public 1 · Private 1. First database: 2018 Central Park Squirrel Census, with a green &quot;listed&quot; badge - From https://github.com/mine-cetinkaya-rundel/nycsqui (truncated) - 616.0 KB · CC0 1.0 Universal · Created just now - with links Open in, Edit, Delete. The &quot;Open in&quot; menu is expanded showing: lite.datasette.io Datasette Lite, pdsls.dev the raw record, Blob URL downloads the file. Second database: fitness-data, with a padlock &quot;private&quot; badge - 956.0 KB · Created 4 days ago - with links Edit, Delete." style="max-width: 100%;" /></p>
+<p>I've shared a copy of the <a href="https://github.com/mine-cetinkaya-rundel/nycsquirrels18">NYC squirrel census</a>, compiled into a SQLite database. You can see the <a href="https://dbshare.town/@simonwillison.net/3n46v7zz7ud2d">dbshare.town page for that here</a>, but note that the actual data is stored in my PDS. If you click the "Open in Datasette Lite" link you'll get a URL like this one:</p>
+<p><a href="https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db">https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db</a></p>
+<p>Which decodes to:</p>
+<p><code>...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;name=/3n46v7zz7ud2d.db</code></p>
+<p>That URL for retrieving the SQLite database file from my PDS is stable - the <code>?did=</code> is my identity, the <code>&amp;cid=</code> is a content hash. I'm not sure what <code>&amp;name=</code> is for, it's not <a href="https://atp.readthedocs.io/en/latest/models/com/atproto/sync/getBlob/">listed in the getBlob documentation</a> - maybe it's there just to ensure the URL ends in <code>.db</code>?</p>
+<p>Bluesky's PDS serves open CORS headers (confirmed by my <a href="https://tools.simonwillison.net/cors-fetch#url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db">CORS fetch tester tool</a>), which means client-side web apps <a href="https://simonwillison.net/2026/Nov/17/datasette-lite/">like Datasette Lite</a> can directly access files that are hosted there.</p>
+<h4 id="outsourcing-file-hosting-to-someone-else">Outsourcing file hosting to someone else</h4>
+<p>Hosting files for other people is a risky business, especially as a free, volunteer-run service. <a href="https://denise.dreamwidth.org/91757.html" title="A guide to potential liability pitfalls for people running a Mastodon instance">A guide to potential liability pitfalls for people running a Mastodon instance</a> is a handy description of some of the challenges involved.</p>
+<p>A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice.</p>
+<p>Apps like <code>dbshare.town</code> work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service!</p>
+<h4 id="a-bit-more-on-how-it-works">A bit more on how it works</h4>
+<p>You sign into <code>dbshare.town</code> using your AT Protocol handle (mine is <code>simonwillison.net</code>) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog:</p>
+<p><img src="https://static.simonwillison.net/static/2026/atproto-dbshare.webp" alt="Screenshot of a Bluesky authorization dialog. Below the blue Bluesky butterfly logo: Authorize. Grant access to your account: @simonwillison.net. https://dbshare.town/client-metadata.json wants to access your account. Repository: Publish changes. Spaces: town.dbshare.vault spaces you own, with three permission badges: Read own data, Write, Manage. A yellow warning box reads: Spaces can hold private data. Use caution when granting apps access. Subject to the app's terms of service and privacy policy. Two buttons: Deny access and a blue Authorize button." style="max-width: 100%;" /></p>
+<p>Note that it's requesting Spaces access to <strong>town.dbshare.vault</strong>.</p>
+<p>If you view that <a href="https://dbshare.town/client-metadata.json">dbshare.town/client-metadata.json</a> file you can see the encoded scopes it's requesting, pretty-printed here:</p>
+<pre><code>atproto
+repo:town.dbshare.database
+repo:town.dbshare.like
+repo:town.dbshare.profile
+blob:application/x-sqlite3
+blob:image/*
+space:town.dbshare.vault
+  ?collection=town.dbshare.database
+  &amp;action=read_self
+  &amp;action=create
+  &amp;action=update
+  &amp;action=delete
+  &amp;manage=create
+</code></pre>
+<p>Those <code>repo:town.dbshare.</code> scopes define collections in the user's repository (a "content-addressed Merkle-tree", <a href="https://atproto.com/specs/repository">for what it's worth</a>) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the <code>dbshare.town</code> service.</p>
+<p>The <code>blob:</code> scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image.</p>
+<p>The <code>space:town.dbshare.vault</code> bit is <a href="https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data#oauth-scopes">documented here</a>. A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it.</p>
+<h4 id="cors-enabled-file-uploads">CORS-enabled file uploads</h4>
+<p>I uploaded a new file through the <code>dbshare.town</code> UI and used "copy as curl" to grab the request made by my browser. The uploaded data went directly to my PDS via the <code>com.atproto.repo.uploadBlob</code> method:</p>
+<pre><code>curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \
+  -X 'POST' \
+  -H 'Content-Type: application/x-sqlite3' \
+  -H 'Accept: */*' \
+  -H 'Authorization: DPoP eyJ0e...' \
+  -H 'Sec-Fetch-Site: cross-site' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Origin: https://dbshare.town' \
+  -H 'Content-Length: 835584' \
+  -H 'DPoP: eyJhb...' \
+  -H 'Priority: u=3, i' \
+  -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \
+  --data-raw $'SQLite format 3\x00\x10\x00...'
+</code></pre>
+<p>Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability.</p>
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/alex-garcia">alex-garcia</a>, <a href="https://simonwillison.net/tags/cors">cors</a>, <a href="https://simonwillison.net/tags/bluesky">bluesky</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Craig Simons Is James Acaster]]></title>
         <id>https://kottke.org/26/12/craig-simons-is-james-acaster</id>
@@ -21,6 +168,21 @@ This is commitment to the bit, people. Full send.
 Tags: comedy · James Acaster · remix · video]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Automatic Writing]]></title>
+        <id>https://www.thewire.co.uk/in-writing/essays/automatic-writing</id>
+        <link href="https://www.thewire.co.uk/in-writing/essays/automatic-writing"/>
+        <updated>2026-12-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Wire 515/516
+
+
+    Much of this work comes from long-established masters of alienation, those practised interpreters of non-understanding and friends to estrangement. M John Harrison’s Booker-winning novel The End Of Everything arrives like a tattered rag blown over from a post-apocalyptic beach: the ability to understand the story disintegrates over the course of reading it. A thinly veiled AI character, growing in confidence and articulacy throughout the book, observes to its human ward: “Your present day, like ours, is always-already vanishing. No history will be left at this site.” It speaks with an assured wordiness and sense of its own disembodied subjectivity, deploying the odd snappy sentence for rhetorical impact – sound familiar?
+
+Cold Sweat, performers are stuck in the proce…]]></summary>
+        <author>
+            <name>The Wire: Home</name>
         </author>
     </entry>
     <entry>
@@ -206,6 +368,24 @@ Tags: Edward Sorel · magazines · The New Yorker]]></summary>
         <summary type="html"><![CDATA[I am once again asking you to STOP GRANTING THE NOTION OF ORBITAL DATACENTERS EVEN THE SLIGHTEST CREDIBILITY AND TREAT PEOPLE "SELLING" THEM LIKE THE KUCKSTERS THEY ARE]]></summary>
         <author>
             <name>PGR</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette 0.65.7]]></title>
+        <id>https://simonwillison.net/2026/Dec/8/datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/8/datasette/"/>
+        <updated>2026-12-08T03:34:43.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/0.65.7">datasette 0.65.7</a></p>
+        <blockquote>
+<ul>
+<li>Fixed an exception caused by a POST to a non-write canned query. (<a href="https://github.com/simonw/datasette/issues/3172">#3172</a>)</li>
+</ul>
+</blockquote>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -433,6 +613,23 @@ Everyone is familiar with the tells of LLM-generated text - "worth naming", "No 
 
 
     <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude">claude</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette release notes to Markdown]]></title>
+        <id>https://simonwillison.net/2026/Dec/7/datasette-release-notes/</id>
+        <link href="https://simonwillison.net/2026/Dec/7/datasette-release-notes/"/>
+        <updated>2026-12-07T02:22:36.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Tool:</strong> <a href="https://tools.simonwillison.net/datasette-release-notes">Datasette release notes to Markdown</a></p>
+        <p>Another deeply specific tool. Datasette's changelog is maintained <a href="https://github.com/simonw/datasette/blob/main/docs/changelog.rst">as a changelog.rst file</a>, but I like to publish those release notes in parallel as Markdown through GitHub's "releases" feature.</p>
+<p>That means I need to convert reStructuredText to Markdown. I had previously used my <a href="https://tools.simonwillison.net/rich-text-to-markdown">Rich text to Markdown</a> tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it.</p>
+<p>I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub.</p>
+<p><a href="https://tools.simonwillison.net/datasette-release-notes"><img alt="Screenshot of a web tool titled &quot;Datasette release notes to Markdown&quot;, which converts a release from the Datasette changelog into Markdown for a GitHub release. It has two text inputs, one for a changelog.rst URL and one for an objects.inv URL, each pre-filled with a default, followed by a blue Convert button. Below that, a Release dropdown has 1.0a48 (2026-12-08) selected, and a Markdown section with a &quot;View in docs&quot; link shows a monospace text area containing the generated release notes, starting with a summary paragraph and a &quot;### Table filter form&quot; heading." src="https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp" /></a></p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/markdown">markdown</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/sphinx-docs">sphinx-docs</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/restructuredtext">restructuredtext</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
         </author>
@@ -5814,323 +6011,6 @@ Meta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Em
     <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/meta">meta</a>, <a href="https://simonwillison.net/tags/llm-pricing">llm-pricing</a>, <a href="https://simonwillison.net/tags/llm-release">llm-release</a>, <a href="https://simonwillison.net/tags/artificial-analysis">artificial-analysis</a>, <a href="https://simonwillison.net/tags/muse">muse</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quoting Prompting Claude Fable 5.2]]></title>
-        <id>https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/</id>
-        <link href="https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/"/>
-        <updated>2026-11-10T05:34:14.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote cite="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#say-who-owns-the-code"><p>Claude Fable 5.2 responds closely to what the prompt says about who owns the code it works on. In Anthropic’s testing on small coding tasks, when a prompt said nothing about ownership or presented the code base as someone else’s, the model tended to add to the existing structure, even when that repeated existing code. [...]</p>
-<p>If you want the model to improve the structure as it works, say that the code is its own:</p>
-<blockquote>
-<p><code>This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.</code></p>
-</blockquote>
-<p>In Anthropic’s testing on small coding tasks, the model merged repeated code in about half of the tries with this sentence, and in under a tenth of the tries without it.</p></blockquote>
-<p class="cite">&mdash; <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#say-who-owns-the-code">Prompting Claude Fable 5.2</a>, Anthropic documentation</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/prompt-engineering">prompt-engineering</a>, <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude-mythos-fable">claude-mythos-fable</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Yonkers Rises]]></title>
-        <id>https://simonwillison.net/2026/Nov/10/yonkers-rises/</id>
-        <link href="https://simonwillison.net/2026/Nov/10/yonkers-rises/"/>
-        <updated>2026-11-10T03:53:04.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Tool:</strong> <a href="https://tools.simonwillison.net/yonkers-rises">Yonkers Rises</a></p>
-        <p>I realized I didn't know where Yonkers was, so I looked it up on Google Maps and then, to help embed its location and shape in my head (and to try out Claude Fable 5.2's 3D modeling and animation skills), I <a href="https://claude.ai/share/97443910-2e0a-4e17-9b9e-11d14d8ff65c">prompted Fable 5.2 Medium</a> to:</p>
-<blockquote>
-<p><code>Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and átomos around manhattan and queens and Brooklyn, use openstreetmap mapping data</code></p>
-</blockquote>
-<p>It correctly deduced that "átomos" was a mobile keyboard typo for "stomps":</p>
-<video controls playsinline preload="none" width="572" height="360" poster="https://static.simonwillison.net/static/2026/yonkers.webp">
-  <source src="https://static.simonwillison.net/static/2026/yonkers-large.mp4" type="video/mp4">
-</video>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/three-js">three-js</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/claude-mythos-fable">claude-mythos-fable</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Video: ZeN's Bakırköy Psychiatric Hospital concert, Istanbul, 1998]]></title>
-        <id>https://www.thewire.co.uk/video/video-79994</id>
-        <link href="https://www.thewire.co.uk/video/video-79994"/>
-        <updated>2026-11-10T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[On 23 June 1998, Istanbul based experimental rock group ZeN performed at Bakırköy Psychiatric Hospital, following an invitation from two nurses who worked there. The musicians visited the hospital beforehand and decided to approach the performance with sensitivity to their audience while remaining true to their commitment to improvisation. At times, the lyrics seem to tell the story of the hospital and the concert itself, responding directly to the surroundings.
-
-
-    This exclusive edit with English subtitles is hosted by The Wire ahead of the release of a new documentary, ZeNistan, exploring the activities of ZeN throughout the 1990s.]]></summary>
-        <author>
-            <name>The Wire: Home</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[llm-anthropic 0.31]]></title>
-        <id>https://simonwillison.net/2026/Nov/9/llm-anthropic/</id>
-        <link href="https://simonwillison.net/2026/Nov/9/llm-anthropic/"/>
-        <updated>2026-11-09T23:58:46.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/llm-anthropic/releases/tag/0.31">llm-anthropic 0.31</a></p>
-        <p>Anthropic <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">released Fable 5.2 and Mythos 5.2</a> today. Fable 5.2 is currently <a href="https://artificialanalysis.ai/models/claude-fable-5-2">ranked first on Artificial Analysis</a>. Anthropic say it "solved two open problems in the physics of black holes", so clearly their internal benchmarks have become more ambitious!</p>
-<p>I've added the new models to <code>llm-anthropic</code>, so you can now run prompts through Fable 5.2 like this:</p>
-<pre><code>uv tool install llm
-llm install llm-anthropic
-llm keys set anthropic
-# paste key here
-llm -m claude-fable-5.2 "Generate an SVG of a pelican riding a bicycle"
-</code></pre>
-<p>I ran pelicans at all five reasoning levels - <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, and <code>max</code>. You can <a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Fbcd1a1bf38b929b0bbbae2e38b808e97">see them all here</a> - here's the best result I got, from <code>xhigh</code>:</p>
-<p><img alt="It's good - legs the right side of the bicycle, good frame, nice pouch, weird little fingers on the handlebars. The pouch looks slightly misaligned with the top of the beak." src="https://static.simonwillison.net/static/2026/fable-5.2-xhigh.avif" /></p>
-<p><code>max</code> failed to return an image at all, running out of tokens after spending 128,000 <a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Fbcd1a1bf38b929b0bbbae2e38b808e97#reasoning-2">thinking about them</a>. That's the same bug that I saw with <a href="https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/#claude-opus-5-5-max-over-thinks-to-the-point-of-breaking">Opus 5.5</a> - but it's new for the Fable series, both <a href="https://simonwillison.net/2026/Jun/9/claude-fable-5/#and-some-pelicans">Fable 5</a> and <a href="https://simonwillison.net/2026/Sep/1/claude-fable-5-1/#max">Fable 5.1</a> returned max effort pelicans just fine.</p>
-<p>It's priced at $8/million input and $40/million output, which is a 20% discount on the previous Fable 5.1 ($10/$50).</p>
-<p>I also used Fable 5.2 to <a href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/">help identify the source of a mysterious beep</a>.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle">pelican-riding-a-bicycle</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude-mythos-fable">claude-mythos-fable</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Locating the source of a mysterious beep with Claude]]></title>
-        <id>https://simonwillison.net/2026/Nov/9/mysterious-beeps/</id>
-        <link href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/"/>
-        <updated>2026-11-09T23:57:21.000Z</updated>
-        <summary type="html"><![CDATA[<p>Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started <em>intermittently beeping</em>. The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I really didn't want to dig through every one of those boxes. So I had Claude Code build <a href="https://github.com/simonw/beep-locator">Beep Locator</a>, a software system for triangulating the source of a mysterious beep using multiple devices scattered around the room.</p>
-<p>Here's what Beep Locator looks like after it has been running for a while:</p>
-<p><img src="https://static.simonwillison.net/static/2026/beep-locator-ui.webp" alt="Screenshot of a web app that uses several phones, tablets and laptops as microphones to locate a mystery beeping sound in a room. The left column has an &quot;Add a listener&quot; panel with a QR code and join link, a &quot;Controls&quot; panel with buttons including &quot;Calibrate&quot;, &quot;Test beep&quot; and &quot;It just beeped!&quot; plus a &quot;Listen for beeps&quot; checkbox, and a &quot;Mystery beep&quot; note reading &quot;3345 Hz · 3 confirmed · remembered across sessions&quot;. Below that, a &quot;Devices&quot; list shows five color-coded listeners (Simon iPhone, New iPad, Old iPad, MacBook Pro, Surface Ultra), each marked &quot;✓ mic working · ✓ speaker working&quot;. The main area is a gridded map with a 1 m scale bar that shows the five devices as colored dots and earlier sounds as small timestamped markers. A pink shaded circle near the MacBook Pro is labeled &quot;mystery beep · 2 hearings · within ~41 cm&quot;, and beside it a dashed plus marker suggests &quot;add a listener here? could tighten the mystery beep's position by ~12%&quot;. Below the map, a &quot;Mystery beep loudness warmer / colder&quot; panel shows a bar for each device: Surface Ultra is loudest at &quot;-6.0 dB ▲ +11.6 dB warmer&quot;, with the note &quot;about 6 dB louder means roughly half the distance&quot;. At the bottom, a &quot;Sounds located&quot; table lists recent claps and beeps with coordinates, or the warning &quot;arrival times are not physically possible (echo or a different sound?)&quot;." style="max-width: 100%;" /></p>
-<p>You run Python web server to show the primary UI, and then use the QR code or URL to connect as many devices as you can spare to act as listeners - I was using two iPads, a phone, a MacBook Pro and a Surface Ultra.</p>
-<p>The devices then play noises to each other to help estimate their locations. This didn't work particularly well, so I added a "Rough mode" where you can drag their icons around in the space to provide rough locations which are then adjusted based on those sounds.</p>
-<p>Once that's set up, the devices all listen for the beep!</p>
-<p>I added a clapping mode too so I could test it by clapping my hands in different locations around the room - displayed as diamonds on the map. This helped me gain confidence that it was capable of locating a sound.</p>
-<p>Beeps show up on the map as an X, plus a line in the "Sounds located" log. You can replay these sounds (from each device in turn) to confirm they are the mysterious beep you are looking for, then click "This is the mystery beep" to mark them as such.</p>
-<p>Once you've confirmed the mysterious beep frequency the system will listen out for it, measure the interval between beeps, and use the triangulated locations to lock down the most likely location on the map.</p>
-<p>The system worked as intended. It gave me the position of the beep to within about 40cm, then I dug through that specific pile of boxes and found an ancient carbon monoxide detector that desperately wanted its batteries replaced.</p>
-<h4 id="how-it-works">How it works</h4>
-<p>When I started working through this problem with Claude it quickly dug up <a href="https://www.cs.purdue.edu/homes/chunyi/pubs/sensys106-beepbeep.pdf">BeepBeep: A High-Accuracy Acoustic-Based System for Ranging and Localization Using COTS Devices</a>, a 2007 paper by Chunyi Peng, Guobin Shen, Yongguang Zhang, Yanlin Li, and Kun Tan. Here's that paper's abstract:</p>
-<blockquote>
-<p>We present the design, implementation, and evaluation of BeepBeep, a high-accuracy acoustic-based ranging system. It operates in a spontaneous, ad-hoc, and device-to-device context without leveraging any pre-planned infrastructure. It is a pure software-based solution and uses only the most basic set of commodity hardware – a speaker, a microphone, and some form of device-to-device communication – so that it is readily applicable to many low-cost sensor platforms and to most commercial-off-the-shelf mobile devices like cell phones and PDAs. It achieves high accuracy through a combination of three techniques: two-way sensing, self-recording, and sample counting.</p>
-</blockquote>
-<p>That sounded exactly like what we needed to build!</p>
-<p>Beep Locator runs a Python web application server that does most of the work. The listening devices then connect to that server via WebSockets and present a UI which requests browser microphone access. The listeners mainly work by recording a 60 second buffer of recent audio. They also run a simple beep detection algorithm (see <a href="https://github.com/simonw/beep-locator/blob/main/beep_locator/modules/listener/detector.js">detector.js</a>), which uses Fast Fourier Transform and a high-pass filter to identify potential beeps. It sends these events to the main server.</p>
-<p>When a beep is reported, the server has a device play a short chirp (the device with the lowest round-trip time to the server), then asks every listener upload a clip from about 0.6s before the beep to 0.8s after that chirp. This chirp allows the clips to be aligned with each other, a crucial step in locating the beep.</p>
-<h4 id="how-i-built-it">How I built it</h4>
-<p>I started this project using Claude Code Cloud via my iPhone, with Opus 5.5 running in Extra thinking effort mode. Here's <a href="https://claude.ai/code/cshk_016BvfqAWf7MeGZKeYCrUnN2MmRfCSAX9Gu8DiptXMuH9P">that shared starter session</a>, which began with this prompt against a newly created empty GitHub repository:</p>
-<blockquote>
-<p><code>Write out a problem.md file describing the problem we want to solve</code></p>
-<p><code>There is a device beeping in a room and I cannot find it</code></p>
-<p><code>I want to set up several devices - laptops, phones, iPads - around the room all listening at the same time and have them help triangulate where the beep comes from</code></p>
-<p><code>There needs to be a Python web app which coordinates it all - one device shows a web page for the app, other devices join a URL which turns them into listeners - all via browser WebAudio and WebSockets back to the Python server app</code></p>
-<p><code>Ideally I wouldn't need to manually input the relative locations of the devices - it would be amazing if they could play sounds to each other in order to locate each other in 2D space - is that even possible though?</code></p>
-</blockquote>
-<p>That got me <a href="https://github.com/simonw/beep-locator/blob/main/problem.md">this problem.md file</a>. As part of writing that up Claude found and read the BeepBeep paper, which is described in that file.</p>
-<p>The research looked good, so I told it:</p>
-<blockquote>
-<p><code>Ok try and build it, add a mechanism so you can send new code to the listeners which they will then run automatically - that way I can set everything up in the room and then leave you alone to continue hacking and experiment while I do something else</code></p>
-</blockquote>
-<p>That got me <a href="https://github.com/simonw/beep-locator/commits/e36ac93a81091a246403c074e34c0041c6972fac">to this point</a> - most of the system was built, but nothing had actually tried running it yet.</p>
-<p>I cloned the new repository to my laptop and fired up Claude Code... and then <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Fable 5.2 was released</a>, and this project seemed like an excellent opportunity to put that through its paces.</p>
-<p>I had Claude Code on my laptop start the server running, then made sure it could both see what was happening <em>and</em> make live changes to the software as it ran.</p>
-<p>This was already baked into the software: Opus 5.5 had built an <a href="https://github.com/simonw/beep-locator/blob/44fea65c918fb31a7d2c0e17797ee1a106860e23/beep_locator/static/runtime.js#L710">installModule()</a> method on the listeners that could be triggered over the WebSocket connection, meaning the admin server could execute arbitrary new code on any of its clients.</p>
-<p>On some devices, web pages that listen on the microphone request user permission any time the page reloads. The hot-swap module mechanism meant that we could deploy new code without having to manually interact with each of the listening devices in turn.</p>
-<p>From that point on my involvement was mainly to sit by the laptop chatting with Fable 5.2 about what was going on, and occasionally requesting new features. Here are some of the feature prompts I ran:</p>
-<blockquote>
-<p><code>I think we need to make it so I can drag things around on the map in “rough mode”, where my job is just to put them roughly where they are, then switch out of rough mode and it attempts to get them accurate</code></p>
-</blockquote>
-<p>This gave me the ability to drag listeners around the map.</p>
-<blockquote>
-<p><code>what’s a good way for me to test this I wonder? Can we have it listen for claps, then I could clap and it could identify the location of the clap? [...]</code></p>
-<p><code>Claps should use a different symbol on the map than beeps</code></p>
-</blockquote>
-<p>That added the thing where any time I clapped it would show on the map as a different symbol from the beeps.</p>
-<blockquote>
-<p><code>each symbol on the map should include a HH:MM:SS timestamp</code></p>
-</blockquote>
-<p>That made it easier to spot which symbol likely reflected which real-world sound.</p>
-<blockquote>
-<p><code>The log should show beeps and claps with their timestamps AND have a little play button which, when clicked, replays the recorded noise from each of the listeners in sequence (with clear text on screen showing which listener recorded which snippet) while temporarily turning off microphone recording while that replay plays</code></p>
-</blockquote>
-<p>Now I could replay sounds, making it much easier to identify which recorded clip was the mysterious beep I was looking for.</p>
-<blockquote>
-<p><code>There should be a button next to a recording for “This is the mystery beep” - then I can hit replay to see and then confirm it was the mystery beep if that’s the one I am looking for</code></p>
-<p><code>Then the system can categorize noises in the future to see if they are likely that same mysterious beep and use that information to build a more accurate idea of where it is</code></p>
-</blockquote>
-<p>At this point I was getting close - I had a solid idea of where the beep was coming from, but wouldn't it be neat if I could reposition the listeners around that point to get an even finer location?</p>
-<blockquote>
-<p><code>I want a feature for this, I don’t want to have to restart each listening device etc, I want to be able to click a “Reposition the devices” button which lets me switch into repositioning, then I click “Repositioned” and it puts me into Rough mode and asks me to roughly locate them, then I do that and click, then it starts up again. The previous session can be read-only viewed through the app.</code></p>
-</blockquote>
-<p>And since I had one spare device, I then said:</p>
-<blockquote>
-<p><code>add a feature where the map includes a spot that is a suggestion for a location that it would be useful to add a listener at - based on data collected so far</code></p>
-</blockquote>
-<h4 id="giving-claude-code-ears">Giving Claude Code ears</h4>
-<p>I think the most interesting part of this project is that I demonstrated it's possible to <em>give Claude Code ears</em>.</p>
-<p>Claude doesn't have native audio input (yet), but it can run JavaScript and Python code that can analyze audio captured by a microphone.</p>
-<p>I told it to run a web server with WebSocket connections to multiple listening devices, then had it both run a WebAudio microphone on those devices and hook them up so they could be sent fresh JavaScript code to execute via that WebSocket.</p>
-<p>Then I could pretty much leave Claude alone, hacking away at the problem, querying the audio logs, and reconfiguring its ears to help it solve the problem.</p>
-<p>I'm reminded of a similar hack I heard about at GitHub Universe a few weeks ago, where <a href="https://github.com/martinwoodward">Martin Woodward</a> told me he had been debugging the <a href="https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/">GitHub Universe Badge computers</a> by plugging them into a computer via USB-C and then pointing a webcam at their screen, so his coding agent could tell if updates were working correctly or not.</p>
-<p>Figuring out ways to let coding agents perceive the world around them is a whole lot of fun.</p>
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/claude-code">claude-code</a>, <a href="https://simonwillison.net/tags/claude-mythos-fable">claude-mythos-fable</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Crimson Star]]></title>
-        <id>https://kottke.org/26/11/crimson-star</id>
-        <link href="https://kottke.org/26/11/crimson-star"/>
-        <updated>2026-11-09T21:44:00.000Z</updated>
-        <summary type="html"><![CDATA[Watch the Sun’s atmosphere pulse and flow in extreme UV. Images are from NASA’s Solar Dynamics Observatory and “conformed, repaired, graded, blended, rescaled & retimed” by Seán Doran, whose video work is always incredible.
-It would be great to see this in IMAX or some other large screen format, like in the observatory on the ship in Sunshine.
-
- 
-
-        
-         
-Tags: Sean Doran]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The most intense shoe salesman you’ll ever meet, a CBS...]]></title>
-        <id>https://kottke.org/26/11/0049929-the-most-intense-shoe-sal</id>
-        <link href="https://kottke.org/26/11/0049929-the-most-intense-shoe-sal"/>
-        <updated>2026-11-09T20:44:00.000Z</updated>
-        <summary type="html"><![CDATA[The most intense shoe salesman you’ll ever meet, a CBS News report by Charles Kuralt from 1983 about a “champion” shoe salesman.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Welcome Rain Falling From the Sky]]></title>
-        <id>https://kottke.org/26/11/the-welcome-rain-falling-from-the-sky</id>
-        <link href="https://kottke.org/26/11/the-welcome-rain-falling-from-the-sky"/>
-        <updated>2026-11-09T19:40:00.000Z</updated>
-        <summary type="html"><![CDATA[I love Taiwanese artist Kuang-Yu Tsui’s 1997 conceptual art piece The Welcome Rain Falling From the Sky but I couldn’t really tell you what it means. Something about the way people are bombarded with advertisements for consumer goods? I also couldn’t help but think of the iOS game co-created Neven Mrgan, The Incident.
-
- 
-
-        
-         
-Tags: art · Kuang-Yu Tsui · video]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Award-winning photographer Stephen Voss is making a book...]]></title>
-        <id>https://kottke.org/26/11/0049952-making-a-book-about-the-w</id>
-        <link href="https://kottke.org/26/11/0049952-making-a-book-about-the-w"/>
-        <updated>2026-11-09T18:33:00.000Z</updated>
-        <summary type="html"><![CDATA[Award-winning photographer Stephen Voss is making a book about the world’s largest data-center hub in Northern Virginia. “Forests have disappeared. Empty fields have become enormous buildings.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Computer Chips Are the Most Magnificent Things Humanity...]]></title>
-        <id>https://kottke.org/26/11/0049953-computer-chips-are-the-mo</id>
-        <link href="https://kottke.org/26/11/0049953-computer-chips-are-the-mo"/>
-        <updated>2026-11-09T17:45:00.000Z</updated>
-        <summary type="html"><![CDATA[Computer Chips Are the Most Magnificent Things Humanity Has Ever Made. “The phone in your pocket is several orders of magnitude more sophisticated than the computers used for the Apollo mission. One AirPod could easily calculate a path to the moon.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chimera]]></title>
-        <id>https://waxy.org/?p=51362</id>
-        <link href="https://chimera-vocal-synth.vercel.app/"/>
-        <updated>2026-11-09T17:37:05.000Z</updated>
-        <summary type="html"><![CDATA[a physical-modeling voice synthesizer with sounds made from simulated airways; try the singing mode
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Executable Emoji]]></title>
-        <id>https://waxy.org/?p=51360</id>
-        <link href="https://martypc.blogspot.com/2026/08/executable-emoji.html"/>
-        <updated>2026-11-09T17:28:52.000Z</updated>
-        <summary type="html"><![CDATA[the 🐐 emoji is valid 8088 machine code, and other fun arcana
-Hackaday #]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Neal.fun’s Battle Draw]]></title>
-        <id>https://waxy.org/?p=51358</id>
-        <link href="https://neal.fun/battle-draw/"/>
-        <updated>2026-11-09T17:24:55.000Z</updated>
-        <summary type="html"><![CDATA[don’t miss Team Battle mode, where you can pit the cavalry against a zombie horde
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A YouTuber discovered that most videos contain inaudible...]]></title>
-        <id>https://kottke.org/26/11/0049951-most-videos-contain-inaud</id>
-        <link href="https://kottke.org/26/11/0049951-most-videos-contain-inaud"/>
-        <updated>2026-11-09T16:55:00.000Z</updated>
-        <summary type="html"><![CDATA[A YouTuber discovered that most videos contain inaudible background audio that can be geolocated by using airplane flight data. Incredible. I wonder how long the NSA has known about this though…]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Winners of the 2026 Photomicrography Competition]]></title>
-        <id>https://kottke.org/26/11/winners-of-the-2026-photomicrography-competition</id>
-        <link href="https://kottke.org/26/11/winners-of-the-2026-photomicrography-competition"/>
-        <updated>2026-11-09T15:41:00.000Z</updated>
-        <summary type="html"><![CDATA[Ok, I’m gonna use the word gobsmacking here because I think it’s completely appropriate. This image of an inkjet printer laying down ink on a piece of paper is gobsmacking.
-
-Like what?! You can check out photographer Ole Bielfeldt’s behind-the-scenes process on Instagram; he built a whole custom rig to capture this composite image.
-The biggest challenge was speed and lighting.
-The printhead, in the printer, moves at a very high speed over the paper. Simultaneously, the ink droplets get injected at around 20 m/s. So to capture the ink droplets mid air and get my lens close enough, this required me to build a custom setup where, instead of the printhead moving over the paper, the paper moved below the printhead. This allowed me to keep the nozzles in focus while printing.
-As the max shutter speed of 1/8000s on my camera is way too slow, I used a high speed flash setup. Here the flash acts as the effective shutter, freezing the droplets mid air. I then used focus stacking to capture the depth of the scene.
-
-	
-Bielfeldt’s took the top spot in the Nikon Small World 2026 Photomicrography Competition. The top 20 images are all quite something…here are a couple more of my favorites, from Justin Theodore Benttinen and Dr. Francisco Lázaro-Diéguez.
-
-
-(via curious about everything)
-
- 
-
-        
-         
-Tags: best of · best of 2026 · photography]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Did Life Begin in an RNA World?]]></title>
-        <id>https://www.quantamagazine.org/?p=168601</id>
-        <link href="https://www.quantamagazine.org/did-life-begin-in-an-rna-world-20261109/"/>
-        <updated>2026-11-09T15:20:29.000Z</updated>
-        <summary type="html"><![CDATA[Some believe the earliest life emerged from self-copying molecules that could mutate and even evolve. But that may not have been enough.            
-The post Did Life Begin in an RNA World? first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Philip Ball</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dark Forestry. “What defense against this onslaught of...]]></title>
-        <id>https://kottke.org/26/11/0049908-dark-forestry</id>
-        <link href="https://kottke.org/26/11/0049908-dark-forestry"/>
-        <updated>2026-11-09T14:55:00.000Z</updated>
-        <summary type="html"><![CDATA[Dark Forestry. “What defense against this onslaught of talking machines? Craft, and ‘the nobility of a day’s work’, once-proud heraldry against inconsiderate design and careless release cycles, are threadbare banners in winter winds.”]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>
