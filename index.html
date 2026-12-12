@@ -35,6 +35,485 @@
   </div>
 
   <main class="feed">
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T23:52:35.000Z">2026-12-11</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener noreferrer">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a>
+          </h2>
+          <p class="feed-item__desc">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
+datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.
+The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.
+This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.
+ 
+Tags: sqlite, youtube, graphql, datasette, datasette-agent</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T22:30:41.000Z">2026-12-11</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra</a>
+          </h2>
+          <p class="feed-item__desc">GPT-6.3 Astra
+OpenAI's self-reported benchmarks are strong:
+On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:
+GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead
+And notably for OpenAI subscribers and API users:
+We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks.
+The model is also multi-modal beyond just image inputs. From the new model page:
+In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls.
+Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data.
+That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion:
+reasoning={"experimental": {"persistent": {"deadline": "24h"}}}
+
+I ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max:
+I really like the illustration style here (previous OpenAI models for comparison). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.
+Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem.
+
+    
+Via Hacker News
+Tags: ai, openai, generative-ai, llms, pelican-riding-a-bicycle, llm-release, gpt</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T22:30:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff" target="_blank" rel="noopener noreferrer">Short Talk on the Sensation of Aeroplane Takeoff</a>
+          </h2>
+          <p class="feed-item__desc">Ok, to close out our time here together this week, this is a delightful little speech by literature prize-winner Anne Carson at the Nobel Prize banquet yesterday:
+
+She divided the crowd in two and led everyone in the recitation of an “interactive poem” called Short Talk on the Sensation of Aeroplane Takeoff. The result is the very definition of charming. Have a good weekend, everyone.
+P.S. She also dressed in cowboy boots.
+
+ 
+
+        
+         
+Tags: Anne Carson · Nobel Prize · poetry · video</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://i.ytimg.com/vi/vyh7b7NKHrQ/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050152-how-much-ram-your-first-c">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T22:00:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050152-how-much-ram-your-first-c" target="_blank" rel="noopener noreferrer">Ok, let’s do the “How much RAM your first computer had...</a>
+          </h2>
+          <p class="feed-item__desc">Ok, let’s do the “How much RAM your first computer had tells me your age” meme going around. Options for the initial version of the question started at 512 MB. 😂 (The first two computers in our households had 16 and 128 KB of RAM.)</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050152-how-much-ram-your-first-c" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050152-how-much-ram-your-first-c">Mark read</button>
+            <span class="feed-item__reading-time">9 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050146-an-unpublished-george-smi">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T21:27:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050146-an-unpublished-george-smi" target="_blank" rel="noopener noreferrer">“An unpublished George Smiley novella by John le Carré...</a>
+          </h2>
+          <p class="feed-item__desc">“An unpublished George Smiley novella by John le Carré has been found in the author’s archive at the University of Oxford’s Bodleian Libraries, almost 60 years after he wrote it.” It’ll be published late next year.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050146-an-unpublished-george-smi" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050146-an-unpublished-george-smi">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50146-417387c4.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/11/datasette-graphql/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T21:16:05.000Z">2026-12-11</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener noreferrer">datasette-graphql 3.2a0</a>
+          </h2>
+          <p class="feed-item__desc">Release: datasette-graphql 3.2a0
+Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110
+Demonstrated in my latest advent video.
+Tags: datasette, graphql</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/11/datasette-graphql/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/11/datasette-graphql/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050145-wrote-about-the-experienc">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T20:42:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050145-wrote-about-the-experienc" target="_blank" rel="noopener noreferrer">My pal Matt Haughey picked up a part-time job as a USPS...</a>
+          </h2>
+          <p class="feed-item__desc">My pal Matt Haughey picked up a part-time job as a USPS mail carrier and wrote about the experience so far. “My brain and my body are being pushed to the max, but I help keep people connected with one another through the mail.”</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050145-wrote-about-the-experienc" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050145-wrote-about-the-experienc">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50145-9b63f05f.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050144-the-pudding-analyzed-more">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T19:58:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050144-the-pudding-analyzed-more" target="_blank" rel="noopener noreferrer">The Pudding analyzed more than 50,000 letters to Santa...</a>
+          </h2>
+          <p class="feed-item__desc">The Pudding analyzed more than 50,000 letters to Santa from last year. “I found 132 ways to misspell ‘Christmas.’” Like: christhmas, crismos, christmess, chreesmes, crismistmas. Adorable.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050144-the-pudding-analyzed-more" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050144-the-pudding-analyzed-more">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50144-47b46e71.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050095-why-dont-mammals-come-in-">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T19:20:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050095-why-dont-mammals-come-in-" target="_blank" rel="noopener noreferrer">“You won’t find any green mammals, even in places where...</a>
+          </h2>
+          <p class="feed-item__desc">“You won’t find any green mammals, even in places where it seems like being green would be really handy. Why don’t mammals come in green?”</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050095-why-dont-mammals-come-in-" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050095-why-dont-mammals-come-in-">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50095-310231d8.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/teaser-trailer-for-neuromancer">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T18:21:53.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/teaser-trailer-for-neuromancer" target="_blank" rel="noopener noreferrer">Teaser Trailer for Neuromancer</a>
+          </h2>
+          <p class="feed-item__desc">Apple TV seems to have found its niche: science fiction: Silo, Severance, Pluribus, For All Mankind, Dark Matter, Foundation, Murderbot, and several others. Add to that list an adaptation of William Gibson’s pioneering Neuromancer, a series scheduled to begin streaming January 22. The teaser trailer just dropped a few days ago. Gibson himself seems to be pleased with it, as he shared the trailer the other day.
+
+ 
+
+        
+         
+Tags: books · Neuromancer · trailers · TV · video · William Gibson</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/teaser-trailer-for-neuromancer" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/teaser-trailer-for-neuromancer">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://i.ytimg.com/vi/jH0_d4i72WQ/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://brucesterling.tumblr.com/post/835725872113778688">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T17:31:39.000Z">2026-12-11</time>
+        <span class="feed-item__source">BruceS</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://brucesterling.tumblr.com/post/835725872113778688" target="_blank" rel="noopener noreferrer">*You never see any “futuristic” version of History, although obviously that’s her job. The famous…</a>
+          </h2>
+          <p class="feed-item__desc">*You never see any “futuristic” version of History, although obviously that’s her job. The famous “judgement of History” that will assess the present day, that’s gotta be Clio doing the heavy lifting.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://brucesterling.tumblr.com/post/835725872113778688" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://brucesterling.tumblr.com/post/835725872113778688">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://64.media.tumblr.com/b8046de43d2f8f07764040178f6b9db1/5b24c7044c91c1c5-e8/s1280x1920/3d1bfa32eed9bde9ce437b1de1fcdc59eaea9c7c.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://waxy.org/?p&#x3D;51419">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T17:24:07.000Z">2026-12-11</time>
+        <span class="feed-item__source">Waxy.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://pudding.cool/2026/12/santa/" target="_blank" rel="noopener noreferrer">The Pudding analyzes 52,109 letters to Santa</a>
+          </h2>
+          <p class="feed-item__desc">a sweet and sad look at what children want for Christmas
+Web Curios #</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51419" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51419">Mark read</button>
+            <span class="feed-item__reading-time">19 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://pudding.cool/2026/12/santa/assets/custom/social.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050054-jasper-van-de-ree-drew-on">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T17:15:00.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050054-jasper-van-de-ree-drew-on" target="_blank" rel="noopener noreferrer">Many typefaces don’t have a custom symbol for Bitcoin (₿)...</a>
+          </h2>
+          <p class="feed-item__desc">Many typefaces don’t have a custom symbol for Bitcoin (₿) so Jasper van de Ree drew one for dozens of familiar typefaces.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050054-jasper-van-de-ree-drew-on" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050054-jasper-van-de-ree-drew-on">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50054-0271e005.webp" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://waxy.org/?p&#x3D;51417">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T16:55:59.000Z">2026-12-11</time>
+        <span class="feed-item__source">Waxy.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://tasvideos.org/10874S" target="_blank" rel="noopener noreferrer">Tool-assisted speedrun of Zork I for the Apple II</a>
+          </h2>
+          <p class="feed-item__desc">incredible use of cApiTaliZatiON in game commands to manipulate the RNG, turning the thief into a helpful companion
+Andrew Plotkin #</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51417" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51417">Mark read</button>
+            <span class="feed-item__reading-time">52 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://tasvideos.org/images/logo-embed.png" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://waxy.org/?p&#x3D;51413">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T16:28:19.000Z">2026-12-11</time>
+        <span class="feed-item__source">Waxy.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/" target="_blank" rel="noopener noreferrer">Matt Haughey on his experience as a rural mail carrier for USPS</a>
+          </h2>
+          <p class="feed-item__desc">a surprising career pivot gives an inside look at what it takes to deliver your mail
+#</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51413" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51413">Mark read</button>
+            <span class="feed-item__reading-time">13 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://kottke.org/26/12/0050136-a-japanese-kei-truck">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T16:20:39.000Z">2026-12-11</time>
+        <span class="feed-item__source">kottke.org</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://kottke.org/26/12/0050136-a-japanese-kei-truck" target="_blank" rel="noopener noreferrer">You know what would sell like absolute gangbusters? An...</a>
+          </h2>
+          <p class="feed-item__desc">You know what would sell like absolute gangbusters? An official Lego set of a Japanese kei truck.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/12/0050136-a-japanese-kei-truck" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/12/0050136-a-japanese-kei-truck">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50136-eada21e9.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.quantamagazine.org/?p&#x3D;169930">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T16:15:03.000Z">2026-12-11</time>
+        <span class="feed-item__source">Quanta Magazine</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/" target="_blank" rel="noopener noreferrer">The AI Avalanche Continues to Sweep Over Math</a>
+          </h2>
+          <p class="feed-item__desc">Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.            
+The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.quantamagazine.org/?p&#x3D;169930" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.quantamagazine.org/?p&#x3D;169930">Mark read</button>
+            <span class="feed-item__reading-time">11 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.blackbirdspyplane.com/p/the-rarest-comoli-drop-of-the-year">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T12:01:39.000Z">2026-12-11</time>
+        <span class="feed-item__source">Blackbird Spyplane | Unbeatable Recon | Style•Culture•Travel</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.blackbirdspyplane.com/p/the-rarest-comoli-drop-of-the-year" target="_blank" rel="noopener noreferrer">The rarest Comoli drop of the year</a>
+          </h2>
+          <p class="feed-item__desc">Exclusive Intel</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.blackbirdspyplane.com/p/the-rarest-comoli-drop-of-the-year" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.blackbirdspyplane.com/p/the-rarest-comoli-drop-of-the-year">Mark read</button>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://substackcdn.com/image/fetch/$s_!NV7e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40dbf915-ec00-4be0-80bb-2b3ed4c2927d_1302x1185.png" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T08:30:19.000Z">2026-12-11</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener noreferrer">Unpatched critical vulnerabilities in orjson</a>
+          </h2>
+          <p class="feed-item__desc">Unpatched critical vulnerabilities in orjson
+orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. 
+If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.
+You should also check that none of the software or libraries you use depend on orjson. According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.
+
+
+    
+Tags: json, python, security</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://webcurios.co.uk/?p&#x3D;1840">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T06:23:23.000Z">2026-12-10</time>
+        <span class="feed-item__source">webcurios</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://webcurios.co.uk/webcurios-11-12-26/" target="_blank" rel="noopener noreferrer">Webcurios 11/12/26</a>
+          </h2>
+          <p class="feed-item__desc">Reading Time:  41 minutes   And so it is that we have once again come to the end. 41 issues of Web Curios, some, ooh, 4000 links, and an if-I’m-honest-quite-troubling-if-I-think-about-it-too-hard 400,000 words or so of largely-dreadful prose. What could I achieve if I ploughed all this effort into something worthwhile and meaningful? Lol, like such a pastime exists! You…
+Continue reading →</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://webcurios.co.uk/?p&#x3D;1840" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://webcurios.co.uk/?p&#x3D;1840">Mark read</button>
+            <span class="feed-item__reading-time">42 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
     <article class="feed-item" data-article-id="https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one">
       <div class="feed-item__meta">
         <time class="feed-item__date" datetime="2026-12-11T01:59:00.000Z">2026-12-10</time>
@@ -106,6 +585,31 @@ Tags: movies · Spaceballs · trailers · video</p>
         </div>
         <div class="feed-item__image-wrap">
           <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50119-1a0a207f.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.thewire.co.uk/in-writing/essays/vital-organs">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-11T00:00:00.000Z">2026-12-10</time>
+        <span class="feed-item__source">The Wire: Home</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.thewire.co.uk/in-writing/essays/vital-organs" target="_blank" rel="noopener noreferrer">Vital Organs</a>
+          </h2>
+          <p class="feed-item__desc">The Wire 515/516
+
+
+    I’ll begin by saying that the organist often has the worst seat in the house, so to speak. Most of the time, when you’re so close to the pipes, you lose something of the way that the sound resonates in the space, and you get a distorted framing of volume and timbre. When you’re performing, there’s a translation that you need to achieve in order to reconcile what you’re hearing and what you imagine the audience is hearing. This phenomenon isn’t unique – amplified musicians who perform on stage behind a PA navigate the limited capabilities of monitors in the same way – but I do think that it’s more extreme in this case. I was recently reminded of this while rehearsing for a concert at the LA Phil’s Walt Disney Concert Hall here in Los Angeles: the Rosales organ install…</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.thewire.co.uk/in-writing/essays/vital-organs" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.thewire.co.uk/in-writing/essays/vital-organs">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.thewire.co.uk/img/max/1200/1200/2026/12/11/SARAH_DAVACHI_THE_WIRE5_CMYK_copy.jpg" alt="" loading="lazy">
         </div>
       </div>
     </article>
@@ -457,6 +961,150 @@ Vernice and Annie, two motherless…</p>
         </div>
         <div class="feed-item__image-wrap">
           <img class="feed-item__image" src="http://kottke.org/images/posts/01/editor-1796857985-41fd22c5.png" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://www.thewire.co.uk/audio/on-air/chris-bohn-presents-adventures-in-sound-and-music-80248">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-10T00:00:00.000Z">2026-12-09</time>
+        <span class="feed-item__source">The Wire: Home</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://www.thewire.co.uk/audio/on-air/chris-bohn-presents-adventures-in-sound-and-music-80248" target="_blank" rel="noopener noreferrer">Chris Bohn presents  Adventures In Sound And Music</a>
+          </h2>
+          <p class="feed-item__desc">The Wire's weekly show on Resonance FM and Resonance Extra featured music by Pantaleimon, Black Belt Eagle Scout, Moor Mother, The Art Ensemble Of Chicago and more
+
+Tracklist
+
+Deutsche Geisha Freundschaft
+    
+“Menschenrechte”
+    
+Menschenrechte
+    
+ (wine and dine digital)
+
+Maggie Nicols/Phil Durrant/Emil Karlsen
+    
+“Limehouse Pt 1”
+    
+What Remains
+    
+ (Bead)
+
+Pantaleimon
+    
+“When I Get Home”
+    
+Ragged And Naive
+    
+ (Grass Girl Music)
+
+Black Belt Eagle Scout
+    
+“Fantasy”
+    
+Saddle Creek)
+
+Moor Mother
+    
+“The Music Curator As Artificial Intelligence”
+    
+Noise Saints 3
+    
+ (Bandcamp)
+
+International Contemporary Ensemble/Tebogo Monnakgotla
+    
+“Wooden Bodies”
+    
+Composing While Black: Afrodiasporic Experimentalism Today
+    
+ (New Focus Recordings)
+
+Haley Fohr
+    
+“Nosferatu Sighting #2”
+    
+Selector Series 001: Nosferatu
+    
+ (Luv Records)
+
+Filmy Ghost
+    
+“Anna Vs Helen (Screams In The Subway”
+    
+Humanfobia: Possession (Personnalité Possédée)
+    
+ (Camembert Electrique)
+
+Laura Ortman
+    
+“Grip My Hand”
+    
+The Suzanne Langille Songbook
+    
+ (Family Vineyard/Feeding Tube)
+
+Keiji Haino/Otomo Yoshihide/Chris Pitsiokos/Tatsuya Nakamura
+    
+“Eins”
+    
+On The Impossibility Of Change
+    
+ (Eleatic)
+
+Anton Ponomarev/Li Jianhong
+    
+“Drift Patterns”
+    
+Residual Light
+    
+ (Utech)
+
+Augenblick (Anton Ponomarev & Li Xing)
+    
+“Through Static Fields”
+    
+Glint & Dissonance
+    
+ (Badhead)
+
+The Art Ensemble Of Chicago
+    
+“Ouffnoon”
+    
+Bap-Tizum
+    
+ (play loud!)
+
+Lilith Isa & Muri Anda
+    
+“Is it okay”
+    
+parrots, partout
+    
+ (Bandcamp)
+
+Cold Dew
+    
+“A Gift To Nature”
+    
+Taipei, A Landscape
+    
+ (WV Sorcerer Productions)
+
+Adventures In Sound And Music broadcasts at 9pm every Thursday on Resonance 104.4FM and Resonance Extra. Explore past shows in our On Air archive.</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://www.thewire.co.uk/audio/on-air/chris-bohn-presents-adventures-in-sound-and-music-80248" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://www.thewire.co.uk/audio/on-air/chris-bohn-presents-adventures-in-sound-and-music-80248">Mark read</button>
+            <span class="feed-item__reading-time">2 min read</span>
+          </div>
+        </div>
+        <div class="feed-item__image-wrap">
+          <img class="feed-item__image" src="https://www.thewire.co.uk/img/max/1200/1200/2026/12/10/aism_10_december.jpg" alt="" loading="lazy">
         </div>
       </div>
     </article>
@@ -9712,826 +10360,6 @@ The post Can Network Science Transform Health and Nutrition? first appeared on Q
           <div class="feed-item__actions">
             <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51369" title="Favourite">☆</button>
             <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51369">Mark read</button>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/map-of-new-england-places-everybody-pronounces-wrong">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T16:44:00.000Z">2026-11-12</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/map-of-new-england-places-everybody-pronounces-wrong" target="_blank" rel="noopener noreferrer">Map of New England Places Everybody Pronounces Wrong</a>
-          </h2>
-          <p class="feed-item__desc">As part of the 30 Day Map Challenge, Maxwell Howe created a map of New England places that many out-of-towners mispronounce (Instagram). As you would expect when you start talking about local pronunciations and accents, he’s getting some blowback:
-You’re mixing accent with correct pronunciation. It’s only WUH-stah if you have a non-rhotic accent. If a non-native dropped that instead of “WUH-ster” in conversation they’d sound like an asshat. Same with Lem-in-ster et al. You do this correctly when you write Concord as CON-kerd, where the local accent would have it sound like “CON-kid”…. We expect the accent on the first syllable, but not for the R to drop. Source: native new englander with a rhotic accent.
-
-	
-Growing up in the Midwest, we had plenty of our own place names like this: Madrid (MAD-rid) and What Cheer (WATCH-ear) in Iowa were two of my favorites.
-As a baseball card collector in my teens, I was familiar with the Rhode Island city of Pawtucket from the minor league stats listings on the backs of the cards of Red Sox players (Pawtucket is the Sox’s AAA team). My friends and I pronounced it like it looked. It was only when I went to a Red Sox game like 15 years ago that I overheard a guy talking about some prospect coming up from Puh-TUCK-it (he made it sound like a single syllable somehow) that my eyes went wide and my brain exploded. That’s how you pronounce it?
-
- 
-
-        
-         
-Tags: language · maps · Maxwell Howe</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/map-of-new-england-places-everybody-pronounces-wrong" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/map-of-new-england-places-everybody-pronounces-wrong">Mark read</button>
-            <span class="feed-item__reading-time">6 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="http://kottke.org/images/posts/01/editor-1794459903-2b2e38d3.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.quantamagazine.org/?p&#x3D;169152">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T16:20:28.000Z">2026-11-12</time>
-        <span class="feed-item__source">Quanta Magazine</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112/" target="_blank" rel="noopener noreferrer">A New Era for the Dawn of Life</a>
-          </h2>
-          <p class="feed-item__desc">Creative, interdisciplinary, and bold, the study of the origins of life has entered a new age. Welcome to Quanta Magazine’s special series on the origins of life.            
-The post A New Era for the Dawn of Life first appeared on Quanta Magazine</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.quantamagazine.org/?p&#x3D;169152" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.quantamagazine.org/?p&#x3D;169152">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://www.quantamagazine.org/wp-content/uploads/2026/11/OriginsOfLife-Ads-Social.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.quantamagazine.org/?p&#x3D;168783">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T15:45:27.000Z">2026-11-12</time>
-        <span class="feed-item__source">Quanta Magazine</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/" target="_blank" rel="noopener noreferrer">The Evolving Story of How Chemistry Became Biology</a>
-          </h2>
-          <p class="feed-item__desc">After decades of bickering about which molecules came first, a new generation of scientists is rethinking what life was, is, and could be.            
-The post The Evolving Story of How Chemistry Became Biology first appeared on Quanta Magazine</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.quantamagazine.org/?p&#x3D;168783" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.quantamagazine.org/?p&#x3D;168783">Mark read</button>
-            <span class="feed-item__reading-time">29 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://www.quantamagazine.org/wp-content/uploads/2026/11/Origin-of-Life-cr.Mark-Belan-Social.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0049985-400-volunteers-will-read-">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T15:27:00.000Z">2026-11-12</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0049985-400-volunteers-will-read-" target="_blank" rel="noopener noreferrer">Starting today at 7pm in NYC, 400 volunteers will read...</a>
-          </h2>
-          <p class="feed-item__desc">Starting today at 7pm in NYC, 400 volunteers will read Robert Caro’s The Power Broker in 10-minute increments for 4 days. They’re gonna livestream it on YouTube.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0049985-400-volunteers-will-read-" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0049985-400-volunteers-will-read-">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-49985-74984322.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0049977-this-is-not-at-all-metaph">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T14:20:00.000Z">2026-11-12</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0049977-this-is-not-at-all-metaph" target="_blank" rel="noopener noreferrer">Nope, this is not at all metaphorical: “In its glory...</a>
-          </h2>
-          <p class="feed-item__desc">Nope, this is not at all metaphorical: “In its glory days, the S.S. United States was fast, luxurious and all but indestructible.” RIP, the United States.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0049977-this-is-not-at-all-metaph" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0049977-this-is-not-at-all-metaph">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-preview-33048b64.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/robyns-tiny-desk-concert">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T12:05:00.000Z">2026-11-12</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/robyns-tiny-desk-concert" target="_blank" rel="noopener noreferrer">Robyn’s Tiny Desk Concert</a>
-          </h2>
-          <p class="feed-item__desc">NPR recently welcomed Swedish pop star Robyn to their office for a Tiny Desk Concert. She sings four songs, including one of her first hits, Show Me Love.
-Every choice here is a tender one, down to the teardrop glued to her cheek. Every move is confident, yet comes from a place of vulnerability. Most of these arrangements play up the quiet desperation in her outsized songs, though on “Ever Again,” Robyn pulls off a magic trick by inviting us into the conversation, opening a broken heart to defiant resilience. “Light Up,” in particular, sounds revelatory, a glitchy synth banger reborn as a piano ballad. “I was looking at you like a mirror,” she sings with a catch in her throat, like an old memory surfacing for a split second, as she builds to a moment of emotional release.
-Robyn was 16 years old when “Show Me Love” appeared on her debut album, Robyn Is Here. “For me, this is where it all started, in a way,” she tells the audience, understating the foundational impact the hit would have on late-’90s pop. Behind the Desk, its lite new jack swing slows to something more spacious and reflective, if no less flirtatious. She lets the music age with her.
-
- 
-
-        
-         
-Tags: music · robyn · Tiny Desk Concerts · video</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/robyns-tiny-desk-concert" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/robyns-tiny-desk-concert">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://i.ytimg.com/vi/R39hGT1iM7w/sddefault.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.blackbirdspyplane.com/p/are-you-a-mapcuck">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T12:03:45.000Z">2026-11-12</time>
-        <span class="feed-item__source">Blackbird Spyplane | Unbeatable Recon | Style•Culture•Travel</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.blackbirdspyplane.com/p/are-you-a-mapcuck" target="_blank" rel="noopener noreferrer">Are you a mapcuck?</a>
-          </h2>
-          <p class="feed-item__desc">Travel-ruining pin prisons vs. the risks of free-form flaneuring</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.blackbirdspyplane.com/p/are-you-a-mapcuck" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.blackbirdspyplane.com/p/are-you-a-mapcuck">Mark read</button>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://substackcdn.com/image/fetch/$s_!YpqZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbb2b313-70e9-442c-966d-227fbf9c063e_1308x928.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="http://fo.am/blog/2026/04/10/arka-kinari-socotra/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T11:19:20.000Z">2026-11-12</time>
-        <span class="feed-item__source">fo.am weblog feed</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="http://fo.am/blog/2026/04/10/arka-kinari-socotra/" target="_blank" rel="noopener noreferrer">Arka Kinari — Socotra</a>
-          </h2>
-          <p class="feed-item__desc">All three factions of the Abrahamic faith agree that creation began somewhere called Eden, a place of innocence, nudity and nature. Here God initiated a human project which was promptly corrupted by a bite of forbidden fruit, which left us self-conscious and divided from the rest of primordial nature.
-Meanwhile almost nobody agrees where that Eden might have been. One of the better theories is that Eden, as described in the book of Genesis, was the island of Socotra. Windswept, rocky and remote, encircled by hostile seas, and sandwiched between the civil war of Yemen and the failed state of Somalia, if Eden signifies a state of divine nature poisoned by human folly, then Socotra is certainly an excellent candidate.
-
-
-    
-
-    
-
-After weeks of uninterrupted blue horizons and soporific seas, the setting moon reveals a jagged sawtooth profile atop the sea where the bowsprit and compass align due west. The next warning of solid ground is a dawn sky impregnated with red earthen dust. Then come the roving birds. Hours later the spyglass reveals our destination: barren stone cliffs and dunes of sand spilling towards an encircling reef pounded by oceanic swell.
-Isolation from the world can be the result of distance or of difficulty. The island of Socotra has both. It is a place left to its own parallel evolution, an Arabian Galapagos home to so many unique species that nearly 40% of Socotra’s plants and animals exist nowhere else on this earth.
-We drop anchor at the island’s only harbor, which is not a harbor at all, but a single concrete pier jutting bravely into an exposed bay, punctuated by the wrecks of wooden dhows thrown ashore by storms, and guarded over by the rusted husks of abandoned Russian T-72 tanks.
-Welcome to Eden.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="http://fo.am/blog/2026/04/10/arka-kinari-socotra/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="http://fo.am/blog/2026/04/10/arka-kinari-socotra/">Mark read</button>
-            <span class="feed-item__reading-time">1 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://fo.am/media/images/Socotra.2e16d0ba.fill-600x600.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="http://fo.am/blog/2026/03/30/arka-kinari-top-ten-vessel-names/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T11:14:18.000Z">2026-11-12</time>
-        <span class="feed-item__source">fo.am weblog feed</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="http://fo.am/blog/2026/03/30/arka-kinari-top-ten-vessel-names/" target="_blank" rel="noopener noreferrer">Arka Kinari — Top Ten Vessel Names</a>
-          </h2>
-          <p class="feed-item__desc">...of the Arabian Sea, March 2026
-Specter (bulk carrier, Panama flag, DWT 10,050, LOA 113m)
-
-Planet Team (bulk carrier, Panama flag, DWT 53,500, LOA 190m)
-
-New Joviality (crude oil tanker, Hong Kong, DWT 318,220, LOA 333m)
-
-Suez Ice Supreme (crude oil tanker, Liberia flag, DWT 146,500, LOA 274m)
-
-Ocean Feather (bulk carrier, Singapore flag, DWT 56,600, LOA190m)
-
-Twerk (crude oil tanker, Liberia flag, DWT 74,270, LOA 228m)
-
-Ever Vigorous (oil/chemical tanker, Liberia flag, DWT 36,600, LOA 170m)
-
-Sun Flute (chemical tanker, Panama flag, LDWT 37,270, LOA 182m)
-
-Night Glory (oil tanker, Russian shadow fleet often using flags of Equatorial Guinea, Sierra Leone, and Gambia, DWT 109,640, LOA 245m)
-
-Gas Melody (tanker, Liberian flag, DWT 23,360, LOA 160m)
-
-
-DWT - deadweight tonnage, the vessels weight
-LOA - length overall</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="http://fo.am/blog/2026/03/30/arka-kinari-top-ten-vessel-names/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="http://fo.am/blog/2026/03/30/arka-kinari-top-ten-vessel-names/">Mark read</button>
-            <span class="feed-item__reading-time">1 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://fo.am/media/images/Vessel_Names_Indian_Ocean.2e16d0ba.fill-600x600.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="http://fo.am/blog/2026/03/10/arka-kinari-departing-india/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T11:08:20.000Z">2026-11-12</time>
-        <span class="feed-item__source">fo.am weblog feed</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="http://fo.am/blog/2026/03/10/arka-kinari-departing-india/" target="_blank" rel="noopener noreferrer">Arka Kinari — Departing India</a>
-          </h2>
-          <p class="feed-item__desc">We’re a big crew of seven for an ocean crossing that was originally planned for five. Jorge will remain captain until I’m healthy. There’s Iris as bosun, Elnino on deck, Alaps as engineer, Nova running the galley, and a promising new recruit named Heather as the first mate in training. I’m meant to be only cargo and consultant until reaching Socotra, my task onboard is to recover from dengue fever.
-Seven souls may be a lot for this small ship, and at one billionth of the global population it's hard to imagine that our efforts will amount to much. Although, to quote a famous Himalayan mystic “If you think you are too small to make a difference, try sleeping with a mosquito.” Over the last month we’ve learned a lesson about the power of small things, especially mosquitos.
-After finishing the byzantine Indian exit clearance, the ship’s lines are cast off at midnight on March 5th, 2026, the very minute our immigration paperwork expires. The late hour has diminished neither the heat nor the humidity. The air remains dense and tactile, the crew is sticky with sweat, and the ship soaked in condensation. We navigate anxiously down the Mandovi river estuary and into the darkness of a sea circumscribed by piracy and wars. I have never been less sure of anything.
-
-
-    
-
-    
-
-A video from dawn, the 6th of March, 2026, documents our…
-
-1st day navigating the Arabian Sea
-3rd day since since my hospital discharge
-6th day of a new regional war
-13th day of Ramadan
-90th day crossing the Indian Ocean.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="http://fo.am/blog/2026/03/10/arka-kinari-departing-india/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="http://fo.am/blog/2026/03/10/arka-kinari-departing-india/">Mark read</button>
-            <span class="feed-item__reading-time">1 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://fo.am/media/images/Arka_Kinari_India_Departure.2e16d0ba.fill-600x600.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="http://fo.am/blog/2026/02/01/arka-kinari-bay-of-bengal/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T11:05:07.000Z">2026-11-12</time>
-        <span class="feed-item__source">fo.am weblog feed</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="http://fo.am/blog/2026/02/01/arka-kinari-bay-of-bengal/" target="_blank" rel="noopener noreferrer">Arka Kinari — Bay of Bengal</a>
-          </h2>
-          <p class="feed-item__desc">Months ago in Singapore we witnessed the world’s ships converge into the confined maritime artery of the Melaka strait. At the entrance to the Bay of Bengal this constricted shipping lane now blooms outward like a flower, scattering ships like pollen into the Indian Ocean. A small fraction of the blossoming fleet head north for Bengali ports, others aim southwest to round Africa, but the majority plot a course due west along the sixth parallel of latitude. They, like us, are bound for the Suez Canal.
-
-
-    
-
-    
-
-An invisible marine superhighway connects the northern tip of Sumatra to the southern edge of Sri Lanka. Careless of the wind, modern ships steam quickly along this route. Meanwhile Arka Kinari gybes and tacks, adapting to nature’s capricious whims- riding currents and counter-cu…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="http://fo.am/blog/2026/02/01/arka-kinari-bay-of-bengal/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="http://fo.am/blog/2026/02/01/arka-kinari-bay-of-bengal/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://fo.am/media/images/AK-Bay-of-Bengal.2e16d0ba.fill-600x600.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="http://fo.am/blog/2026/01/12/arka-kinari-andaman-sea/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T10:46:51.000Z">2026-11-12</time>
-        <span class="feed-item__source">fo.am weblog feed</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="http://fo.am/blog/2026/01/12/arka-kinari-andaman-sea/" target="_blank" rel="noopener noreferrer">Arka Kinari — Andaman Sea</a>
-          </h2>
-          <p class="feed-item__desc">A preamble to the Indian ocean, the Andaman is a green-hued sea triangulated by the lands of Thailand, the northern tip of Sumatra, and a chain of tiny islands extending in a gentle crescent demarcating Asia’s continent shelf from the pelagic depths beyond.
-This first leg of the Indian Ocean crossing should also be the easiest leg. In fact I’ve been counting on that ease, because the crew are thoroughly exhausted after months of hard labor in a Thai shipyard, followed by a busy week of performances on the island of Langkawi. But the Andaman stubbornly insists on being difficult, leaving no rest for the wicked. A windstorm churns these shallow seas into a frothing mess, the deck becomes a mechanical bull, the interior of the ship feels like being inside of an off-balanced washing machine.
-A…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="http://fo.am/blog/2026/01/12/arka-kinari-andaman-sea/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="http://fo.am/blog/2026/01/12/arka-kinari-andaman-sea/">Mark read</button>
-            <span class="feed-item__reading-time">2 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://fo.am/media/images/works_list_malaysia_to_sri_lanka.2e16d0ba.fill-600x600.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="http://fo.am/blog/2026/01/01/arka-kinari-launching-from-asia/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T10:35:09.000Z">2026-11-12</time>
-        <span class="feed-item__source">fo.am weblog feed</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="http://fo.am/blog/2026/01/01/arka-kinari-launching-from-asia/" target="_blank" rel="noopener noreferrer">Arka Kinari - Launching from Asia</a>
-          </h2>
-          <p class="feed-item__desc">Phithak Shipyard
-6°39'N 99°58'E
-A moon and a half, that’s how we measured our time at a shipyard tucked deep inside a Thai swamp, accessible only on the tides of the full and new moons.
-For the second time this year our patience and perseverance was sorely tested. At the lowest moment the ship was sitting in the tidal muck, listing heavily against a cement pier, with the engine torn into a thousand little pieces, all of the replacement parts being held hostage by Thai customs, and catastrophic flooding from a nearby cyclone endangering the crew and stopping all work.
-
-
-    
-
-    
-
-Meanwhile, on faith alone, we were simultaneously signing contracts with festivals and funders across the Indian Ocean. Because we’ve been here before, in fact only a few months ago we were in a worse situation, and brought the ship back from near-death. Although if this ship is a phoenix she does not rise from the ashes for free, her tribute is sweat, blood and perseverance. And this crew delivered all in spades.
-Yesterday we launched gracefully into the tidal river to a cacophony of firecrackers (as local custom dictates) and navigated back home to the sea, before dropping anchor in the most spectacular anchorage we have yet experienced, surrounded by limestone cliffs, a symphony of singing birds, and howling monkeys.
-Malaysia, Sri Lanka, India… we are ready for you.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="http://fo.am/blog/2026/01/01/arka-kinari-launching-from-asia/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="http://fo.am/blog/2026/01/01/arka-kinari-launching-from-asia/">Mark read</button>
-            <span class="feed-item__reading-time">1 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://fo.am/media/images/AK_Voyage_Launch.2e16d0ba.fill-600x600.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.velcro-city.co.uk/?p&#x3D;12446">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T10:01:00.000Z">2026-11-12</time>
-        <span class="feed-item__source">Velcro City Tourist Board</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.velcro-city.co.uk/did-you-notice-anything-strange-about-the-dog/" target="_blank" rel="noopener noreferrer">did you notice anything strange about the dog?</a>
-          </h2>
-          <p class="feed-item__desc">A brief and surely unoriginal reading of The Thing as a parable of the academy in an age of LLMs.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.velcro-city.co.uk/?p&#x3D;12446" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.velcro-city.co.uk/?p&#x3D;12446">Mark read</button>
-            <span class="feed-item__reading-time">9 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0049976-capturing-bigfoot">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T03:56:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0049976-capturing-bigfoot" target="_blank" rel="noopener noreferrer">A recent documentary called Capturing Bigfoot offers...</a>
-          </h2>
-          <p class="feed-item__desc">A recent documentary called Capturing Bigfoot offers proof that the famous clip of Bigfoot was a hoax in the form of “a lost 16mm film shot in 1966, the year before the famous Bigfoot footage, and what it shows is a kind of rehearsal for it.”</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0049976-capturing-bigfoot" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0049976-capturing-bigfoot">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-49976-8a8713c8.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.thewire.co.uk/audio/on-air/shane-woolman-presents-adventures-in-sound-and-music-80033">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T00:00:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">The Wire: Home</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.thewire.co.uk/audio/on-air/shane-woolman-presents-adventures-in-sound-and-music-80033" target="_blank" rel="noopener noreferrer">Shane Woolman presents  Adventures In Sound And Music</a>
-          </h2>
-          <p class="feed-item__desc">The Wire's weekly radio show featured an exclusive guest mix by reggae legend King Jammy, plus music by Black Flute Brigade, Caixa Cubo, Tapes, Sampa The Great, Sarah Ruth and more
-
-Tracklist
-    
- Tropic Brut
-    
-Variations On Mass Tourism — Songs From The Modular Coast
-    
-Discrepant)
-
-Adam Rudolph
-    
-Invisible Threads
-    
-Omni Sound)
-
-Gordan
-    
-Gastarbeiter
-    
-Glitterbeat)
-
-Rasha Nahas
-    
-TOKSIK توكسيك
-    
-Glitterbeat)
-    
-Andrew Spackman
-    
-Heftibag
-    
-Mortality Tables)
-
-Sampa The Great
-    
-Nu Zamrock
-    
-Loma Vista Recordings)
-
-Caixa Cubo
-    
-Ultracooked
-    
-Far Out Recordings)
-
-drumcorps
-    
-Breakdown
-    
-Morning Under Leaves)
-
-Sarah Ruth
-    
-Words On The Wind
-    
-Pour le Corps Music)
-
-OBF/Red Lion /Arruda /Peralta/Raiz/Figura
-    
-“MAIS ECOA”
-    
-ECOA
-    
-…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.thewire.co.uk/audio/on-air/shane-woolman-presents-adventures-in-sound-and-music-80033" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.thewire.co.uk/audio/on-air/shane-woolman-presents-adventures-in-sound-and-music-80033">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://www.thewire.co.uk/img/max/1200/1200/2026/11/13/Jammys_Super_Power_for_web.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.thewire.co.uk/audio/tracks/global-ear-colombo">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T00:00:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">The Wire: Home</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.thewire.co.uk/audio/tracks/global-ear-colombo" target="_blank" rel="noopener noreferrer">Global Ear: Colombo</a>
-          </h2>
-          <p class="feed-item__desc">The Wire 514, Simon Coates compiles an annotated playlist of tracks from the Sri Lankan city
-
-
-    Simultaneously a collective, a school (Perera now teaches there), a record label and home to the Sound Room performance space, Musicmatters offers both an alternative to exam-heavy Western music education and provides space for explorations in sound as art and experimentation. Many of the musicians in this playlist have links to the organisation.
-
-Isuru Kumarasinghe
-    
-“Time #1”
-    
-Ekāgra: Sitting With Trees Under Skies
-    
-Bandcamp) 2020
-
-Ekāgra: Sitting With Trees Under Skies, that formed the soundtrack to a video artwork Isuru Kumarasinghe made during the Covid lockdowns. In yogic studies, Ekāgra means 'one-point’, the practise of fixing attention on a single point or object to calm a…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.thewire.co.uk/audio/tracks/global-ear-colombo" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.thewire.co.uk/audio/tracks/global-ear-colombo">Mark read</button>
-            <span class="feed-item__reading-time">5 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://www.thewire.co.uk/img/max/1200/1200/2026/11/12/Baliphonics_-_image_2_1_for_web.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://disjunctionsmag.com/articles/structuring-knowable">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-12T00:00:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">Disjunctions Magazine</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://disjunctionsmag.com/articles/structuring-knowable" target="_blank" rel="noopener noreferrer">Structuring the Knowable</a>
-          </h2>
-          <p class="feed-item__desc">Intellectual monopolies and the capture of value</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://disjunctionsmag.com/articles/structuring-knowable" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://disjunctionsmag.com/articles/structuring-knowable">Mark read</button>
-            <span class="feed-item__reading-time">13 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://disjunctionsmag.com/_astro/foxconn-milwaukee.DjtTrfrv.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://waxy.org/?p&#x3D;51367">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T23:36:19.000Z">2026-11-11</time>
-        <span class="feed-item__source">Waxy.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://vimeo.com/1234190827" target="_blank" rel="noopener noreferrer">Paper Trail</a>
-          </h2>
-          <p class="feed-item__desc">mesmerizing new Don Hertzfeldt short, animating a lifetime of handwriting in 14 minutes
-@lauraehall #</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://waxy.org/?p&#x3D;51367" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://waxy.org/?p&#x3D;51367">Mark read</button>
-            <span class="feed-item__reading-time">1 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://i.vimeocdn.com/video/2210099538-c8d668916f0e1b7a9a1f5d7035e69d29c6c709c0a224f6dcfc8c3d0316455aa1-d?f&#x3D;webp&amp;amp;region&#x3D;us" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/techno-marching-band">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T22:08:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/techno-marching-band" target="_blank" rel="noopener noreferrer">Techno Marching Band!</a>
-          </h2>
-          <p class="feed-item__desc">When someone says “German techno group”, you probably have a pretty good picture in your mind. MEUTE, on the other hand, is an 11-piece techno marching band that plays electronic music with acoustic instruments: tubas, trombones, drums kits, etc. Reset (above) is a single from their new album, KOSMOS. I love this.
-
-
- 
-
-        
-         
-Tags: Meute · music · remix · video</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/techno-marching-band" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/techno-marching-band">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://i.ytimg.com/vi/JPcVyq_BYjU/sddefault.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T22:03:25.000Z">2026-11-11</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/" target="_blank" rel="noopener noreferrer">Gemini Decisions API</a>
-          </h2>
-          <p class="feed-item__desc">Gemini Decisions API
-Jev and OpenAI in the decision model category with "Gemini Decision 1". This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev's term "Noul" for a yes/no question.
-It's priced the same as the GPT-6 Luna decision model: 10 cents per million input tokens, and output is free. Jev remains the cheapest of the three, at 4.2 cents per million.
-Jev is text (and JSON) only. OpenAI can handle text and images. Gemini Decision 1 is fully multi-model: it covers text, images, audio, video, and PDFs.
-I tested it against video by passing these questions to it along with my Yonkers stomping robot video file:
-dragon: Does this video have a dragon in it?
-robot: Does this video have a robot in it?
-france: Is this video set in France?
-usa: Is this video set in the USA?
-
-Jev and OpenAI both return 1.0 or 0.0 for yes/no questions, but Gemini insists on being a little less confident than that:
-{
-  "dragon": {
-    "type": "yes_no",
-    "probability": 0.04976021841520312
-  },
-  "robot": {
-    "type": "yes_no",
-    "probability": 0.9234055387792485
-  },
-  "france": {
-    "type": "yes_no",
-    "probability": 0.08329171353166241
-  },
-  "usa": {
-    "type": "yes_no",
-    "probability": 0.9230459995157706
-  }
-}
-
-
-    
-Via Hacker News
-Tags: ai, generative-ai, gemini, llm-release, jev, decision-models</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/11/aws-emulator/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T21:18:30.000Z">2026-11-11</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Nov/11/aws-emulator/" target="_blank" rel="noopener noreferrer">aws-emulator</a>
-          </h2>
-          <p class="feed-item__desc">aws-emulator
-It's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project. Swaminathan (Swami) Sivasubramanian wrote about how it came to be in a guest post on Werner Vogels' blog.
-It currently requires Docker to run on macOS or Windows. I'm hoping they fix that in the future - it would be great if you could download a single binary and use that as part of a standard test suite in other languages and on other platforms.
-
-
-    
-Tags: amazon, amazon-web-services, testing, werner-vogels, ai, rust, docker, generative-ai, llms, agentic-engineering</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/11/aws-emulator/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/11/aws-emulator/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/staying-cool-at-the-airport">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T20:51:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/staying-cool-at-the-airport" target="_blank" rel="noopener noreferrer">Staying Cool at the Airport</a>
-          </h2>
-          <p class="feed-item__desc">A comment by Adam Keys about showing grace in airports over on Craig Mod’s site reminded me of this story from the introduction of Genny Rumancik’s book The Wisdom of Feeling: Finding Clarity, Courage, and Connection Through Emotional Intelligence:
-I was in the last boarding group, and when they finally called our zone, there was a bottleneck of people trying to get in line to board. As I stood waiting and shuffling around, I watched as a man took a step forward to get in line and saw him step right in front of a woman who was on her last nerve.
-She threw her hands up in the air and spoke angrily but passively to the man’s back, “What an ass. Oh, well, I guess you must be sooo important—you should just go right ahead! Don’t worry about the rest of us.”
-She rolled her eyes and heaved heavy …</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/staying-cool-at-the-airport" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/staying-cool-at-the-airport">Mark read</button>
-            <span class="feed-item__reading-time">6 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0049955-scientists-have-identifie">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T20:04:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0049955-scientists-have-identifie" target="_blank" rel="noopener noreferrer">Scientists have identified a new species of penguin, the...</a>
-          </h2>
-          <p class="feed-item__desc">Scientists have identified a new species of penguin, the first in 100 years. “Genetic evidence shows that what scientists once treated as a single, widely distributed gentoo penguin species is actually made up of four separate species.”</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0049955-scientists-have-identifie" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0049955-scientists-have-identifie">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0049969-what-will-starting-a-crea">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T19:15:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0049969-what-will-starting-a-crea" target="_blank" rel="noopener noreferrer">What Will Starting a Creative Career Look Like in the...</a>
-          </h2>
-          <p class="feed-item__desc">What Will Starting a Creative Career Look Like in the Next Few Years? “We can’t keep asking where all the good designers are if we’re unwilling to help anyone become one.”</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0049969-what-will-starting-a-crea" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0049969-what-will-starting-a-crea">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/11/tools-tags/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T18:42:50.000Z">2026-11-11</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Nov/11/tools-tags/" target="_blank" rel="noopener noreferrer">Browse tools.simonwillison.net by tag</a>
-          </h2>
-          <p class="feed-item__desc">Browse tools.simonwillison.net by tag
-collection of vibe-coded tools (244 and counting) for a while. I had a few Fable 5.2 credits left over before my weekly reset so I set it to work using tree-sitter to analyze the code for JavaScript APIs, libraries, and web API hosts used by each tool.
-The homepage now features tag clouds for browsing by each of those categories of tag:
-
-
-
-    
-Tags: javascript, tools, ai, generative-ai, llms, claude, vibe-coding</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/11/tools-tags/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/11/tools-tags/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://static.simonwillison.net/static/2026/tools-tag-cloud.webp" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0049971-why-does-japan-have-such-">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T18:26:00.000Z">2026-11-11</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0049971-why-does-japan-have-such-" target="_blank" rel="noopener noreferrer">Why Does Japan Have Such Good Railways? “Successful...</a>
-          </h2>
-          <p class="feed-item__desc">Why Does Japan Have Such Good Railways? “Successful public policies can be emulated by one good government. Much about Japan’s railway system could be replicable around the world.”</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0049971-why-does-japan-have-such-" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0049971-why-does-japan-have-such-">Mark read</button>
-            <span class="feed-item__reading-time">2 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Nov/11/llm/">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-11T17:19:52.000Z">2026-11-11</time>
-        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://simonwillison.net/2026/Nov/11/llm/" target="_blank" rel="noopener noreferrer">llm 0.37.2</a>
-          </h2>
-          <p class="feed-item__desc">Release: llm 0.37.2
-Fixes a security issue reported by Daniel de Araujo in GHSA-v9h7-jj4g-f862 and GHSA-r639-rr7r-x72w.
-LLM has a mechanism called extra-openai-models.yaml - now managed by the new-in-0.37 llm openai endpoint add command - for using LLM with OpenAI-compatible API endpoints from other providers.
-Daniel reported two ways this could accidentally send your configured OpenAI API key to one of those providers: if the key named by api_key_name had never been stored, or if a responses: true model was run with -o chat_completions 1.
-Tags: projects, security, llm, releases</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Nov/11/llm/" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Nov/11/llm/">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
           </div>
         </div>
       </div>
