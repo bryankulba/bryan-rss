@@ -2,10 +2,207 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-14T08:52:59.433Z</updated>
+    <updated>2026-12-15T09:26:58.979Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[I added some new stuff to my holiday gift guide,...]]></title>
+        <id>https://kottke.org/26/12/0050166-i-added-some-new-stuff-to</id>
+        <link href="https://kottke.org/26/12/0050166-i-added-some-new-stuff-to"/>
+        <updated>2026-12-15T00:39:41.000Z</updated>
+        <summary type="html"><![CDATA[I added some new stuff to my holiday gift guide, including some great deals on Apple products (AirPods Pro 3 for only $149).]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Teaser trailer for The Lord of the Rings: The Hunt for...]]></title>
+        <id>https://kottke.org/26/12/0050164-teaser-trailer-for-the-lo</id>
+        <link href="https://kottke.org/26/12/0050164-teaser-trailer-for-the-lo"/>
+        <updated>2026-12-14T23:53:00.000Z</updated>
+        <summary type="html"><![CDATA[Teaser trailer for The Lord of the Rings: The Hunt for Gollum. Ana Taylor-Joy was born to play an elf.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/refactoring-tables/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"/>
+        <updated>2026-12-14T23:52:55.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://datasette.io/videos/day-14-extract-columns">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p>
+Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" (<a href="https://github.com/simonw/datasette/pull/3225">PR here</a>), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.</p>
+<p>I'm evolving Datasette to add more features for cleaning data. This one is a UI over the <a href="https://sqlite-utils.datasette.io/en/stable/python-api.html#extracting-columns-into-a-separate-table">sqlite-utils extract</a> mechanism, which is becoming a bit of a trend for Datasette features.</p>
+<p><lite-youtube videoid="Dp9qQLwf_u8" js-api="js-api"
+  title="Refactoring tables in Datasette with extract columns (Datasette Advent Day 14)"
+  playlabel="Play: Refactoring tables in Datasette with extract columns (Datasette Advent Day 14)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/sqlite-utils">sqlite-utils</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Sarah Drasner]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/sarah-drasner/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/sarah-drasner/"/>
+        <updated>2026-12-14T23:01:10.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote cite="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p>
+<p>You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.</p></blockquote>
+<p class="cite">&mdash; <a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/">Sarah Drasner</a>, Recalculating How We Use WebAssembly</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/sandboxing">sandboxing</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[sqlite-utils 4.4]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/sqlite-utils/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/sqlite-utils/"/>
+        <updated>2026-12-14T22:41:58.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/sqlite-utils/releases/tag/4.4">sqlite-utils 4.4</a></p>
+        <blockquote>
+<p><code>table.transform()</code> and <code>table.extract()</code> now accept a <code>before_swap=</code> callback. You can use this to <a href="https://sqlite-utils.datasette.io/en/latest/python-api.html#python-api-before-swap">inspect or modify the replacement table</a> after the rows have been copied but before it takes the place of the original. (<a href="https://github.com/simonw/sqlite-utils/pull/1064">#1064</a>)</p>
+</blockquote>
+<p>That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of <a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">column extraction for Datasette</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/sqlite-utils">sqlite-utils</a>, <a href="https://simonwillison.net/tags/annotated-release-notes">annotated-release-notes</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An AI “Earned” a College Degree. Now What?]]></title>
+        <id>https://kottke.org/26/12/an-ai-earned-a-college-degree-now-what</id>
+        <link href="https://kottke.org/26/12/an-ai-earned-a-college-degree-now-what"/>
+        <updated>2026-12-14T22:41:00.000Z</updated>
+        <summary type="html"><![CDATA[Riley Walz enrolled in an online college course but set up an AI agent to do all of the work. And it was able to graduate. My jaw hit the floor like 5 times reading this.
+Amiee Flynn-Curran, an anthropology professor, passed my essay, but her feedback noted that I should avoid terms like “straight-up” and write less casually in the future. “I will admit, in a world where A.I. writing is increasingly common,” she wrote, “to encounter the human voice was really refreshing.”
+Theoretically, Newlane does have a mechanism in place designed to prevent cheating. The one task the agent couldn’t do on its own was the course hearing, a 30-minute video call at the end of each class in which a professor asks about the material and work completed. Newlane’s academic integrity policy calls it “a best pra…]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wow, this is such a cool interface for flipping through a...]]></title>
+        <id>https://kottke.org/26/12/0050159-this-is-such-a-cool-inter</id>
+        <link href="https://kottke.org/26/12/0050159-this-is-such-a-cool-inter"/>
+        <updated>2026-12-14T20:37:00.000Z</updated>
+        <summary type="html"><![CDATA[Wow, this is such a cool interface for flipping through a comics collection. Crate-digging vibes.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Incredible Mystery Behind The “House Number Font”....]]></title>
+        <id>https://kottke.org/26/12/0050096-the-incredible-mystery-be</id>
+        <link href="https://kottke.org/26/12/0050096-the-incredible-mystery-be"/>
+        <updated>2026-12-14T19:31:00.000Z</updated>
+        <summary type="html"><![CDATA[The Incredible Mystery Behind The “House Number Font”. “You’ve seen this house number font many many times throughout your life. But what do you actually know about it?”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Love this idea for an EGOT replacement: SCHT (SNL,...]]></title>
+        <id>https://kottke.org/26/12/0050160-this-idea</id>
+        <link href="https://kottke.org/26/12/0050160-this-idea"/>
+        <updated>2026-12-14T18:48:00.000Z</updated>
+        <summary type="html"><![CDATA[Love this idea for an EGOT replacement: SCHT (SNL, Criterion Closet, Hot Ones, Tiny Desk). Other suggestions from the comments: Z (Ziwe), D (Dancing With the Stars), G (Good Hang), A (Architectural Digest house tour), and S (Subway Takes).]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best Aurora Photos of 2026]]></title>
+        <id>https://kottke.org/26/12/the-best-aurora-photos-of-2026</id>
+        <link href="https://kottke.org/26/12/the-best-aurora-photos-of-2026"/>
+        <updated>2026-12-14T17:48:56.000Z</updated>
+        <summary type="html"><![CDATA[It’s that time of year again: Capture the Atlas has named the winners of the 2026 Northern Lights Photographer of the Year awards. I’ve shared a couple of my favorites above — the first one is by Tom Rae in New Zealand and the second is by Jim Tang in Kansas of all places.
+
+ 
+
+        
+         
+Tags: astronomy · best of · best of 2026 · photography]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wow, Tom Whitwell is not doing his annual “52 things I...]]></title>
+        <id>https://kottke.org/26/12/0050148-tom-whitwell-is-not-doing</id>
+        <link href="https://kottke.org/26/12/0050148-tom-whitwell-is-not-doing"/>
+        <updated>2026-12-14T15:58:00.000Z</updated>
+        <summary type="html"><![CDATA[Wow, Tom Whitwell is not doing his annual “52 things I learned” posts anymore. He switched from doing work across many disciplines to drilling deeply into a single discipline and it resulted in a “decline in my own interestingness”.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)]]></title>
+        <id>https://pluralistic.net/?p=13659</id>
+        <link href="https://pluralistic.net/2026/12/14/filial-piety-2/"/>
+        <updated>2026-12-14T15:54:20.000Z</updated>
+        <summary type="html"><![CDATA[Today's links Daddy-daughter podcast, 2026 edition: A parenting time-series. Hey look at this: Delights to delectate. Object permanence: Queen plans SMS Christmas speech; Pirates of Hollywood; What tech bosses should say to Trump; Federal Wallet Inspectors; Bill Gates v DRM; Memoir of Gitmo child; Star Wars snowflakes; Skull and crossbones hair-bun covers; DOE won't tell Trump who does climate research; "Papergirls"; Yahoo lost 1B users' data. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Daddy-daughter podcast, 2026 edition (permalink) It was my daughter's fourth Christmas, in 2012, and the…]]></summary>
+        <author>
+            <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If anyone misses TweetDeck: SweetDeck. Works with...]]></title>
+        <id>https://kottke.org/26/12/0050157-sweetdeck</id>
+        <link href="https://kottke.org/26/12/0050157-sweetdeck"/>
+        <updated>2026-12-14T15:06:00.000Z</updated>
+        <summary type="html"><![CDATA[If anyone misses TweetDeck: SweetDeck. Works with Threads, Instagram, TikTok, LinkedIn, Facebook, and Twitter. Don’t see any reason it couldn’t also support Bluesky and Mastodon. “Each column is the platform’s own website in a native web view, stripped down to its timeline.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Protein-Folding Expert Would Like a Word With Mathematicians]]></title>
+        <id>https://www.quantamagazine.org/?p=169943</id>
+        <link href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"/>
+        <updated>2026-12-14T14:50:19.000Z</updated>
+        <summary type="html"><![CDATA[Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.            
+The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine]]></summary>
+        <author>
+            <name>Claire L. Evans</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Teaser Trailer for Season Two of A Knight of the Seven Kingdoms]]></title>
+        <id>https://kottke.org/26/12/teaser-trailer-for-season-two-of-a-knight-of-the-seven-kingdoms</id>
+        <link href="https://kottke.org/26/12/teaser-trailer-for-season-two-of-a-knight-of-the-seven-kingdoms"/>
+        <updated>2026-12-14T14:20:00.000Z</updated>
+        <summary type="html"><![CDATA[I have no idea why, but I had assumed that A Knight of the Seven Kingdoms would be a one-and-done limited series. So I was surprised and delighted to stumble across the teaser trailer for season two. Dunk and Egg, together again!
+I didn’t think Targaryens could burn.
+We’re blood of the dragon, ser, not skin of the dragon.
+
+ 
+
+        
+         
+Tags: Game of Thrones · trailers · TV · video]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Some Tangles: 14dec26]]></title>
+        <id>https://warrenellis.ltd/?p=19506</id>
+        <link href="https://warrenellis.ltd/status/some-tangles-14dec26/"/>
+        <updated>2026-12-14T13:40:58.000Z</updated>
+        <summary type="html"><![CDATA[Cal Newport is talking about the idea of a “rebel internet.” An interestingly tangled notion where the humans hide from the AIs as in THE…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)]]></title>
         <id>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</id>
@@ -5813,119 +6010,6 @@ The Black Phone (2021) vents a dark audiovisual language into a seemingly innoce
     
     
         <p>Tags: <a href="https://simonwillison.net/tags/security">security</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Internet Archive on preserving 30 years of Salon]]></title>
-        <id>https://waxy.org/?p=51377</id>
-        <link href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/"/>
-        <updated>2026-11-15T20:47:16.000Z</updated>
-        <summary type="html"><![CDATA[they made a dedicated site for exploring Salon’s 260k articles from over 23,000 writers
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why people went nutty for natty fibies]]></title>
-        <id>https://www.blackbirdspyplane.com/p/why-people-went-nutty-for-natty-fibies</id>
-        <link href="https://www.blackbirdspyplane.com/p/why-people-went-nutty-for-natty-fibies"/>
-        <updated>2026-11-15T14:03:46.000Z</updated>
-        <summary type="html"><![CDATA[The best half-zip natural-fiber fleeces, plus party clothes and earrings, bags made in collaboration with the sea & more]]></summary>
-        <author>
-            <name>Blackbird Spyplane</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[15nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19340</id>
-        <link href="https://warrenellis.ltd/status/15nov26/"/>
-        <updated>2026-11-15T13:14:04.000Z</updated>
-        <summary type="html"><![CDATA[Aaaabsolutely pissing down today. Kind of glad that I decided to spend today reading. This Sunday’s edition of Orbital Operations is out – subscribe for…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building the “New Equilibrium” economy ⊗ Let the Internet die]]></title>
-        <id>6af79882439de70001ebc45e</id>
-        <link href="https://sentiers.media/building-the-new-equilibrium-economy-let-the-internet-die-no-425/"/>
-        <updated>2026-11-15T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[No.425 — Palestinian diaspora futures ⊗ Reverse Engineer Anything ⊗ The polar vortex is about to go haywire ⊗ Giant eagles once ruled the skies]]></summary>
-        <author>
-            <name>Patrick Tanguay</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-apps 0.4a0]]></title>
-        <id>https://simonwillison.net/2026/Nov/15/datasette-apps/</id>
-        <link href="https://simonwillison.net/2026/Nov/15/datasette-apps/"/>
-        <updated>2026-11-15T04:02:45.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-apps/releases/tag/0.4a0">datasette-apps 0.4a0</a></p>
-        <p>Datasette Apps are sandboxed HTML and JavaScript applications that live inside Datasette - think Claude Artifacts, but these ones can run SQL queries against your data.</p>
-<p>0.4a0 adds support for linking: you can link to an app with <code>#fragments</code> in the URL and the app can see and use those, plus supported URL schemes are reported back to Datasette Agent so it can help write apps that link to each other.</p>
-<p>This means you can have e.g. an app that shows details about a specific record, and a completely separate app that searches those records and links to their representations in the first app.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/datasette-apps">datasette-apps</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/urls">urls</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-agent 0.6a0]]></title>
-        <id>https://simonwillison.net/2026/Nov/15/datasette-agent/</id>
-        <link href="https://simonwillison.net/2026/Nov/15/datasette-agent/"/>
-        <updated>2026-11-15T03:49:47.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-agent/releases/tag/0.6a0">datasette-agent 0.6a0</a></p>
-        <p>Accumulated small fixes for Datasette Agent, my agent plugin for Datasette that lets you ask questions about your data. Most notably, it now adds an agent prompt directly to the Datasette homepage, with support for hash-mentions of tables and queries:</p>
-<p><img alt="Datasette homepage. Below the search box is a Datasette Agent heading with a text input and an ask button. User has typed: Tell me about #re - the box is showing autocomplete results for the repos and releases tables." src="https://static.simonwillison.net/static/cors-allow/2026/datasette-agent-homepage.webp" /></p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[RIDGELINE] Walking a Bit of the Izu Peninsula]]></title>
-        <id>https://craigmod.com/ridgeline/238/</id>
-        <link href="https://craigmod.com/ridgeline/238/"/>
-        <updated>2026-11-15T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ridgeline subscribers —
-A little note to begin:
-
-A buddy of mine, Nick Dwyer, is running a Kickstarter campaign for his A Century in Sound documentary. He’s looking at 100 years of Tokyo history through its music cafés (classical, jazz, rock, noise, etcetera). He’s collaborated with photographer Lee Chapman on a companion book. I am a backer. Nick handed me the book in person last week — it’s stunning. They nailed it. What makes this project extra special is that Nick has truly put in the shoe leather for cultivating intimate relationships with all the shops they feature. He’s been working on this documentary series for a decade. The shop owners adore the hell out of him. (I’ve seen it in person.) I also got a sneak peek at half of the doc in August — it’s fabulous, and deserves to be seen all over. Consider giving it a back and grabbing the book. It’s a good’un. Six days left, and they’re almost at their goal.]]></summary>
-        <author>
-            <name>Craig Mod</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-llm 0.1a11]]></title>
-        <id>https://simonwillison.net/2026/Nov/14/datasette-llm/</id>
-        <link href="https://simonwillison.net/2026/Nov/14/datasette-llm/"/>
-        <updated>2026-11-14T23:59:28.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-llm/releases/tag/0.1a11">datasette-llm 0.1a11</a></p>
-        <p><code>datasette-llm</code> is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins.</p>
-<p>This release adds support for OpenAI-compatible endpoints, so you can configure Datasette to use an LLM hosted anywhere that talks the OpenAI pseudo-standard web protocol.</p>
-<p>This means that if you're running local models with <a href="https://lmstudio.ai">LM Studio</a> or <a href="https://ollama.com">Ollama</a> or <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> (which just hit <a href="https://huggingface.co/blog/ggml-org/llama-cpp-v1">v1.0.0</a>) you can run Datasette via <code>uvx</code> like this:</p>
-<div class="highlight highlight-source-shell"><pre>wget https://datasette.io/content.db
-
-uvx --with datasette-agent datasette \
-  --root --secret 1 \
-  -s plugins.datasette-llm.default_model <span class="pl-s"><span class="pl-pds">'</span>{</span>
-<span class="pl-s">    "model": "lmstudio-qwen",</span>
-<span class="pl-s">    "model_name": "qwen/qwen3.8-27b",</span>
-<span class="pl-s">    "api_base": "http://localhost:1234/v1"</span>
-<span class="pl-s">  }<span class="pl-pds">'</span></span> content.db</pre></div>
-
-<p>And you'll get a local server running a Datasette Agent instance powered by your local model!</p>
-<p><img alt="Screenshot of a chat interface. Header bar reads &quot;home&quot; on the left and &quot;root&quot; with a hamburger menu icon on the right. Below is a back arrow, the heading &quot;Chat&quot;, a model label &quot;lmstudio-qwen&quot; and an &quot;EXPORT&quot; button. A blue user message bubble says &quot;how many repos and how many releases are there?&quot; Below it is a collapsed tool call &quot;list_databases_and_tables&quot; and an expanded tool call &quot;sql_query&quot;. Its REQUEST section shows database &quot;content&quot;, display &quot;both&quot; and the SQL: SELECT (SELECT COUNT(*) FROM repos) AS repo_count, (SELECT COUNT(*) FROM releases) AS release_count. Its RESPONSE section shows columns repo_count and release_count with a single row of 200 and 1889. Below that is a table with columns repo_count and release_count and one row: 200, 1889, followed by a &quot;View SQL query&quot; button. The assistant reply reads &quot;There are 200 repos and 1,889 releases in the content database.&quot; At the bottom is a text input with placeholder &quot;Type a message... (# to tag a table or query)&quot; and a blue &quot;Send&quot; button." src="https://static.simonwillison.net/static/2026/lmstudio-datasette-agent.webp" /></p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/uv">uv</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
         </author>
