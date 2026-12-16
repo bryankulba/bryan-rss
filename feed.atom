@@ -2,10 +2,244 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-15T09:26:58.979Z</updated>
+    <updated>2026-12-16T05:33:01.471Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"/>
+        <updated>2026-12-15T23:54:07.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://datasette.io/videos/day-15-fly-sprites">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p>
+<a href="https://fly.io/">Fly.io</a> released <a href="https://fly.io/blog/sprites-2/">Sprites 2.0</a> today - the upgraded version of their Sprites sandboxing product, which I first wrote about <a href="https://simonwillison.net/2026/Jan/9/sprites-dev/">back in January</a>.</p>
+<p>I've been looking for ways to add sandboxed code execution to <a href="https://agent.datasette.io/">Datasette Agent</a>, to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries.</p>
+<p>Today's video is a demo of the brand new <a href="https://github.com/datasette/datasette-agent-sandbox-sprites">datasette-agent-sandbox-sprites</a> plugin, the first backend for my planned general <a href="https://github.com/datasette/datasette-agent-sandbox">datasette-agent-sandbox</a> abstraction.</p>
+<p><lite-youtube videoid="qYDOK5alwy8" js-api="js-api"
+  title="Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+  playlabel="Play: Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+> </lite-youtube></p>
+
+<p><small>Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content.</small>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/sandboxing">sandboxing</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/fly">fly</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rogue Waves Are Real and They’re Spectacular]]></title>
+        <id>https://kottke.org/26/12/rogue-waves-are-real-and-theyre-spectacular</id>
+        <link href="https://kottke.org/26/12/rogue-waves-are-real-and-theyre-spectacular"/>
+        <updated>2026-12-15T23:30:00.000Z</updated>
+        <summary type="html"><![CDATA[The history of boating and shipping is teeming with reports of singularly giant waves. Until more recently, these massive waves were not taken seriously by scientists. Veritasium visited a hydrodynamics lab to show us exactly how scientists figured out how rogue waves can form.
+
+ 
+
+        
+         
+Tags: science · veritasium · video]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-agent-sandbox-sprites 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"/>
+        <updated>2026-12-15T22:58:14.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0">datasette-agent-sandbox-sprites 0.1a0</a></p>
+        <p>A new plugin for <a href="https://agent.datasette.io/">Datasette Agent</a> that lets your agent sessions execute code in a sandbox powered by Fly's new <a href="https://fly.io/blog/sprites-2/">Sprites 2.0</a>. See <a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">today's video demo</a> for details.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/fly">fly</a>, <a href="https://simonwillison.net/tags/sandboxing">sandboxing</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-agent-sandbox 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"/>
+        <updated>2026-12-15T22:50:58.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0">datasette-agent-sandbox 0.1a0</a></p>
+        <p>An underlying abstraction that currently powers just <a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">datasette-agent-sandbox-sprites</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/sandboxing">sandboxing</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-secrets 0.3a1]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-secrets/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-secrets/"/>
+        <updated>2026-12-15T22:27:05.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-secrets/releases/tag/0.3a1">datasette-secrets 0.3a1</a></p>
+        <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your <code>internal.db</code> database.</p>
+<p>The new release fixes one minor bug and upgrades the UI.</p>
+<p><img alt="Not set (3) - then notes about adding SPRITES_API_KEY (for the Sprites 2 sandbox backend) and OPENAI_API_KEY with a link to their admin page." src="https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp" /></p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Middle school teacher Jay Wamsted solved the problem of...]]></title>
+        <id>https://kottke.org/26/12/0050173-solved-the-problem-of-cel</id>
+        <link href="https://kottke.org/26/12/0050173-solved-the-problem-of-cel"/>
+        <updated>2026-12-15T21:48:00.000Z</updated>
+        <summary type="html"><![CDATA[Middle school teacher Jay Wamsted solved the problem of cell phones in the classroom. “‘Our brains work best when our phones are away from our bodies!’ I say, loudly, and then I drop my phone into the hotel. ‘I invite you to take advantage of this opportunity.’”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)]]></title>
+        <id>https://pluralistic.net/?p=13665</id>
+        <link href="https://pluralistic.net/2026/12/15/hoa/"/>
+        <updated>2026-12-15T21:31:16.000Z</updated>
+        <summary type="html"><![CDATA[Today's links Fixing the world without being a buzzkill: If I can't dance… Hey look at this: Delights to delectate. Object permanence: "Geek syndrome"; Sarkozy is a pirate; Get your SOPA on; Everybody hates SOPA: Universal uses copyfraud to censor copyfraud accusations; Spider Robinson reads "Chronic Offender"; NC GOP stages administrative coup; Schneier's Trump survival plan; Creative Computing; California will launch its own satellite. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Fixing the world without being a buzzkill (permalink) There's a great rant in A Fish Called Wanda where Jamie …]]></summary>
+        <author>
+            <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lost Footage From Star Wars: The Empire Strikes Back]]></title>
+        <id>https://kottke.org/26/12/lost-footage-from-star-wars-the-empire-strikes-back</id>
+        <link href="https://kottke.org/26/12/lost-footage-from-star-wars-the-empire-strikes-back"/>
+        <updated>2026-12-15T20:58:00.000Z</updated>
+        <summary type="html"><![CDATA[This video clip shows about 14 minutes of lost footage from Star Wars: The Empire Strikes Back, some of which hasn’t been seen publicly before. Here’s the story of how it found its way onto the internet:
+46 years ago, during the editing of The Empire Strikes Back, a large number of editing tests were discarded and thrown away by the editing team at Lucasfilm. After a building worker recognized the shots as being a part of the then work-in-progress sequel to Star Wars, he waited until the dumpster was to be emptied and legally took as many of the discarded clips as he could.
+
+	
+The clips sat in a box in the guy’s attic under recently, when they were scanned. The compiled video is a mix of live shots and animated storyboards — much of it is in poor shape and there’s no sound. But it’s still interesting to watch, to see an extremely rough version of a cinema classic.
+
+ 
+
+        
+         
+Tags: movies · Star Wars · video]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Remember this ridiculously hard matching game from last...]]></title>
+        <id>https://kottke.org/26/12/0050171-this-ridiculously-hard-ma</id>
+        <link href="https://kottke.org/26/12/0050171-this-ridiculously-hard-ma"/>
+        <updated>2026-12-15T19:58:00.000Z</updated>
+        <summary type="html"><![CDATA[Remember this ridiculously hard matching game from last December? Well, the same creator is back with a new version. Enjoy?]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SNL: Medieval Art Class. All the paintings they presented...]]></title>
+        <id>https://kottke.org/26/12/0050169-medieval-art-class</id>
+        <link href="https://kottke.org/26/12/0050169-medieval-art-class"/>
+        <updated>2026-12-15T19:11:00.000Z</updated>
+        <summary type="html"><![CDATA[SNL: Medieval Art Class. All the paintings they presented were based on actual works of art.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kendra Stanton Lee is a female Uber driver who says that...]]></title>
+        <id>https://kottke.org/26/12/0050167-has-been-absolutely-life-</id>
+        <link href="https://kottke.org/26/12/0050167-has-been-absolutely-life-"/>
+        <updated>2026-12-15T18:22:00.000Z</updated>
+        <summary type="html"><![CDATA[Kendra Stanton Lee is a female Uber driver who says that the company’s Women Preferences feature has been “absolutely life-changing” for her. Both she and her female passengers experience less male harassment.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best Movie Posters of 2026]]></title>
+        <id>https://kottke.org/26/12/the-best-movie-posters-of-2026</id>
+        <link href="https://kottke.org/26/12/the-best-movie-posters-of-2026"/>
+        <updated>2026-12-15T17:13:00.000Z</updated>
+        <summary type="html"><![CDATA[One of my most-looked-forward-to end-of-year lists is Daniel Benneworth-Gray’s selection of the year’s best movie posters. I also looked at this list from I Choose to Stand, a Reddit thread of best posters, and these two Insta posts — here are some of my favorites.
+
+
+
+
+
+
+
+
+ 
+
+        
+         
+Tags: best of · best of 2026 · Daniel Benneworth-Gray · design · movie posters · movies]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The AIDS Stack is a HyperCard program created in 1987 by...]]></title>
+        <id>https://kottke.org/26/12/0050163-the-aids-stack</id>
+        <link href="https://kottke.org/26/12/0050163-the-aids-stack"/>
+        <updated>2026-12-15T16:20:00.000Z</updated>
+        <summary type="html"><![CDATA[The AIDS Stack is a HyperCard program created in 1987 by activist Michael Tidmus. “The project grew out of an urgent need to distribute information about AIDS as widely as possible, during a time when the Reagan administration was actively neglecting the epidemic.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: How do I stop getting dumber]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/hn-50906511/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/hn-50906511/"/>
+        <updated>2026-12-15T15:58:40.000Z</updated>
+        <summary type="html"><![CDATA[<p><a href="https://news.ycombinator.com/item?id=50906074#50906511">My comment</a> on <a href="https://news.ycombinator.com/item?id=50906074">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p>
+<p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p>
+<p>In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.</p>
+<p>See also "The Law of Leaky Abstractions" by Joel Spolsky: <a href="https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/">https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</a></p>
+<p>AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.</p>
+<p>If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.</p>
+<p>(Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I <em>suck</em> at that.)</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/joel-spolsky">joel-spolsky</a>, <a href="https://simonwillison.net/tags/brad-fitzpatrick">brad-fitzpatrick</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/careers">careers</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Was Celibate for More Than 10 Years. “I had the room to...]]></title>
+        <id>https://kottke.org/26/12/0050165-i-was-celibate-for-more-t</id>
+        <link href="https://kottke.org/26/12/0050165-i-was-celibate-for-more-t"/>
+        <updated>2026-12-15T15:31:00.000Z</updated>
+        <summary type="html"><![CDATA[I Was Celibate for More Than 10 Years. “I had the room to focus on my friendships, family, and professional ambitions.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[White sneakers are at a historic low point coolnesswise]]></title>
+        <id>https://www.blackbirdspyplane.com/p/white-sneakers-are-at-a-historic-low-point-coolnesswise</id>
+        <link href="https://www.blackbirdspyplane.com/p/white-sneakers-are-at-a-historic-low-point-coolnesswise"/>
+        <updated>2026-12-15T12:02:37.000Z</updated>
+        <summary type="html"><![CDATA[Personal Spyplane wisdom and epiphanies]]></summary>
+        <author>
+            <name>Blackbird Spyplane</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dragoncatcher: Getting the stank off]]></title>
+        <id>https://www.robinsloan.com/lab/stank-strings/</id>
+        <link href="https://www.robinsloan.com/lab/stank-strings/"/>
+        <updated>2026-12-15T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>Choosing your words carefully. <a href="https://www.robinsloan.com/lab/stank-strings/">Read here.</a></p>]]></summary>
+        <author>
+            <name>Robin Sloan</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[I added some new stuff to my holiday gift guide,...]]></title>
         <id>https://kottke.org/26/12/0050166-i-added-some-new-stuff-to</id>
@@ -835,6 +1069,21 @@ Tags: movies · Spaceballs · trailers · video]]></summary>
         <summary type="html"><![CDATA[Boredom and decadence are under-appreciated forces in modern politics.]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ebb And Flow]]></title>
+        <id>https://www.thewire.co.uk/in-writing/essays/ebb-and-flow</id>
+        <link href="https://www.thewire.co.uk/in-writing/essays/ebb-and-flow"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Wire 515/516
+
+Music For Two Films About Water presented two scores by the artist who also works under the name Grouper. Azul by NikNak saw the Leeds based producer thread aquatic field recordings into her electronic productions. These two records weren’t outliers; in 2026, water was a recurring inspiration in the worlds of experimental composition and electronics.
+
+
+    Admittedly, you could find multiple albums made about or with water in any year, but the specifics of context changed the stakes of watery sonics in 2026. Music inspired by water has a long history too vast to even skim here. Liquid metaphors, such as dry and wet, are integral to how we apprehend sound. Watery noises, from drips to babbling streams, are common background textures in all manner of music. Once you’re list…]]></summary>
+        <author>
+            <name>The Wire: Home</name>
         </author>
     </entry>
     <entry>
@@ -1995,6 +2244,50 @@ Everyone is familiar with the tells of LLM-generated text - "worth naming", "No 
         <p>Tags: <a href="https://simonwillison.net/tags/markdown">markdown</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/sphinx-docs">sphinx-docs</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/restructuredtext">restructuredtext</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 Rewind: Contributors' Charts]]></title>
+        <id>https://www.thewire.co.uk/issues/charts/2026-rewind-contributors-charts</id>
+        <link href="https://www.thewire.co.uk/issues/charts/2026-rewind-contributors-charts"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Wire’s Releases of the Year chart for 2026 was compiled from the individual votes of more than 70 of the magazine’s staff and contributors – here are those votes in full
+
+Yewande Adeniran
+    
+ Klein my own fairytale (Parkwuud Entertainment)
+    
+RIPyellowranger (WORLD MUSIC)
+    
+Injury Episode (Sumerian)
+    
+motionblur(DELUXE) (Epitaph)
+    
+ONE (Self-released)
+    
+Funeral Rites On Planet Saturn (RTZ )
+    
+Saints In The Wethouse (XL)
+    
+Give Me Some More (Ninja Tune)
+    
+Dying Is The Internet (Dekmantel)
+    
+Jiggly Bow Bow (CMG/Interscope)
+
+Vanessa Ague
+    
+ Sarah Davachi The Will Of Tongues (Late Music)
+    
+Prisoner’s Cinema (Best Hill)
+    
+Occam XIII, Occam River XI, Occam V (Blank Forms)
+    
+ance! skip! hop! (Out Of Your Head)
+    
+Music For Intersecting Planes (Ideolog…]]></summary>
+        <author>
+            <name>The Wire: Home</name>
         </author>
     </entry>
     <entry>
@@ -5838,180 +6131,6 @@ Caro is 91 now, so every interview with him is a precious jewel, but one wonders
 Tags: Dwarkesh Patel · interviews · Robert Caro · video]]></summary>
         <author>
             <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I’m someone for whom “welcome in” grates. “We usually say...]]></title>
-        <id>https://kottke.org/26/11/0050000-welcome-in</id>
-        <link href="https://kottke.org/26/11/0050000-welcome-in"/>
-        <updated>2026-11-16T17:09:00.000Z</updated>
-        <summary type="html"><![CDATA[I’m someone for whom “welcome in” grates. “We usually say we appreciate a human touch, and ‘welcome in’ seems to provide exactly that — at least, until you’ve heard it enough times that it starts to sound mechanical and perfunctory.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seven Ways Democrats Can Help Ordinary Americans and...]]></title>
-        <id>https://kottke.org/26/11/0049998-seven-ways-democrats-can-</id>
-        <link href="https://kottke.org/26/11/0049998-seven-ways-democrats-can-"/>
-        <updated>2026-11-16T16:35:00.000Z</updated>
-        <summary type="html"><![CDATA[Seven Ways Democrats Can Help Ordinary Americans and Stand Up to the Oligarchs, including pass Medicare for All, roll back that idiot’s tariffs, stop funding the war, and stop taxing low and moderate incomes.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.]]></title>
-        <id>https://www.quantamagazine.org/?p=169228</id>
-        <link href="https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/"/>
-        <updated>2026-11-16T15:15:33.000Z</updated>
-        <summary type="html"><![CDATA[An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology.              
-The post What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Charlie Wood</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Kottke.org Video Closet]]></title>
-        <id>https://kottke.org/26/11/the-kottkeorg-video-closet</id>
-        <link href="https://kottke.org/26/11/the-kottkeorg-video-closet"/>
-        <updated>2026-11-16T14:55:00.000Z</updated>
-        <summary type="html"><![CDATA[Ok folks, I’m gonna apologize in advance for totally ruining any plans you might have had for the rest of your day. This weekend I knocked together the Video Closet, a simple tool for exploring & watching every YouTube & Vimeo video1 I’ve posted to KDO since 2014 that’s still live: almost 5400 of them in total. It’s like a YouTube that’s just for people who read KDO. Click a video to play it or click the title to go to the original post containing the video.
-The toughest thing about building the Video Closet was getting repeatedly distracted by videos while I was testing it. Seriously, don’t open this thing if you want to get any work done for the rest of the day!
-I also tweaked how video embeds work on the main site: there’s now a play button (plays the video in place), an “open on [service]” button (opens it in a new tab on YT or Vimeo), and, on desktop browsers, a widescreen button that embiggens the video in the current window and plays it (my favorite). I like rolling my own video embeds because the default ones from YT & Vimeo are heavy and include a lot of tracking — and now you can choose three different ways of watching, according to the customs of your people.
-See also a bunch of other stuff I’ve launched lately.
-I didn’t include Instagram because Instagram doesn’t want to be part of the open internet, their embeds suck, and a few more reasons I could probably think up if I wanted to spend any more precious seconds on this. ↩
-
-
- 
-
-        
-         
-Tags: kottke.org · video · Video Closet]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“The only way to turn a new friend into a forever friend...]]></title>
-        <id>https://kottke.org/26/11/0050006-is-to-go-through-somethin</id>
-        <link href="https://kottke.org/26/11/0050006-is-to-go-through-somethin"/>
-        <updated>2026-11-16T14:17:00.000Z</updated>
-        <summary type="html"><![CDATA[“The only way to turn a new friend into a forever friend is to go through something a little bad together.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[16nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19348</id>
-        <link href="https://warrenellis.ltd/status/16nov26/"/>
-        <updated>2026-11-16T14:03:50.000Z</updated>
-        <summary type="html"><![CDATA[Every year, I spend money I don’t have and buy a special bottle of champagne for the table on Christmas Day. For the last few…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From a week ago (before the US-wide ground stop): Just 2...]]></title>
-        <id>https://kottke.org/26/11/0049997-just-2-more-years-until-w</id>
-        <link href="https://kottke.org/26/11/0049997-just-2-more-years-until-w"/>
-        <updated>2026-11-16T04:37:00.000Z</updated>
-        <summary type="html"><![CDATA[From a week ago (before the US-wide ground stop): Just 2 More Years Until We’re Done With Floppy Disks, F.A.A. Says. 💾😂🫠😳🤯🫨🤷‍♂️]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mark Korven: Borderline Sonics and Dimensional Demarcation]]></title>
-        <id>https://www.thewire.co.uk/in-writing/columns/mark-korven-borderline-sonics-and-dimensional-demarcation</id>
-        <link href="https://www.thewire.co.uk/in-writing/columns/mark-korven-borderline-sonics-and-dimensional-demarcation"/>
-        <updated>2026-11-16T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The Black Phone (2021) and Them (2021) destabilise hermetic soundworlds to convey psychological violence, writes Philip Brophy in his latest Secret History of Film Music column
-
-
-    Its abject sonics pepper Robert Eggers’s The Lighthouse (2019) with terse shudders and emotional spikes, and are also audible in Adam Schindler and Brian Netto’s Don’t Move (2024). The granularity of those scores makes for great listening, reminiscent of Toru Takemitsu’s experimental approach in Masaki Kobayashi’s folk horror omnibus Kwaidan (1964). Yet Korven pushes his sounds conceptually further in more mainstream commissions.
-
-The Black Phone (2021) vents a dark audiovisual language into a seemingly innocent setting: suburban Denver in 1978. Having earlier struck a home run at baseball, a teen rides his bi…]]></summary>
-        <author>
-            <name>The Wire: Home</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-maplibre 0.1a0]]></title>
-        <id>https://simonwillison.net/2026/Nov/15/datasette-maplibre/</id>
-        <link href="https://simonwillison.net/2026/Nov/15/datasette-maplibre/"/>
-        <updated>2026-11-15T23:58:36.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-maplibre/releases/tag/0.1a0">datasette-maplibre 0.1a0</a></p>
-        <p>The first new Datasette geospatial plugin in quite a while! This one combines the excellent <a href="https://maplibre.org/maplibre-gl-js/docs/">MapLibre GL</a> library with <a href="https://openfreemap.org">OpenFreeMap</a>, the free vector map server operated by Zsolt Ero (you should <a href="https://github.com/sponsors/hyperknot">sponsor Zsolt on GitHub</a>.)</p>
-<p>I built most of this with a single prompt to Claude Fable 5.2:</p>
-<blockquote>
-<p><code>Look at datasette-cluster-map and datasette-leaflet-geojson plugins, then look at ~/dev/tools/openfreemap-demo.html - then build a brand new Datasette plugin that uses maplibreGL and openfreemap and combines the features of those other two plugins - but be creative and think outside the box for other useful features the plugin might have</code></p>
-</blockquote>
-<p>"Be creative and think outside the box" resulted in a few neat ideas - my favorite is that it displays SVG previews of GeoJSON shapes, then loads a WebGL preview only when they scroll into view.</p>
-<p>I also had Claude build a comprehensive demo which works in the latest Datasette Lite, so you can <a href="https://lite.datasette.io/?install=datasette-maplibre&amp;url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&amp;metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml">visit this link</a> to load the plugin and a demo database in your browser via Pyodide and WebAssembly.</p>
-<p>I like <a href="https://lite.datasette.io/?install=datasette-maplibre&amp;url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&amp;metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&amp;color=continent">this demo page</a> showing both GeoJSON shapes and lat/lon points on the same map:</p>
-<p><img alt="Screenshot of a web map interface. Toolbar: &quot;View&quot; set to &quot;Clusters&quot;, &quot;Colour by&quot; set to &quot;continent&quot;, plus &quot;Filter to this area&quot; and &quot;Download GeoJSON&quot; buttons. A world map shows countries outlined and shaded by continent, with coloured dots and numbered cluster circles. A popup for a point in South America reads: capital Caracas, country Venezuela, continent South America, capital_population 2985000, latitude 10.502944, longitude -66.918983. Legend: Africa (52), Asia (45), Europe (39), North America (16), South America (13), Oceania (6). Text: &quot;All 171 rows are on the map&quot;. Below, a table with columns country, continent, capital_population, latitude, longitude, boundary. First row: Afghanistan, Asia, 3277000, 34.518636, 69.181314, with a small map in the boundary column showing Afghanistan outlined and shaded in blue." src="https://static.simonwillison.net/static/cors-allow/2026/datasette-maplibre.webp" /></p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/visualization">visualization</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/claude-mythos-fable">claude-mythos-fable</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/geospatial">geospatial</a>, <a href="https://simonwillison.net/tags/openstreetmap">openstreetmap</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette 1.0a43]]></title>
-        <id>https://simonwillison.net/2026/Nov/15/datasette/</id>
-        <link href="https://simonwillison.net/2026/Nov/15/datasette/"/>
-        <updated>2026-11-15T23:20:27.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/1.0a43">datasette 1.0a43</a></p>
-        <p>I've been leaning hard into Claude Fable 5.2 to help knock things off the <a href="https://github.com/simonw/datasette/milestone/37">1.0 milestone</a>, which is now 53% complete.</p>
-<p>The biggest 1.0 item in this release is <a href="https://docs.datasette.io/en/latest/plugin_hooks.html#plugin-register-output-renderer-streaming">streaming support for output renderers</a> - the built-in TSV and CSV export mechanisms now use this as well, and plugins can register themselves as capable of streaming every row in a table in one go via the new <a href="https://docs.datasette.io/en/latest/internals.html#internals-response-stream">Response.stream()</a> method.</p>
-<p>There are a couple of security fixes, one of which I deemed <a href="https://github.com/simonw/datasette/security/advisories/GHSA-mw6v-83vp-7c4c">deserving of a GitHub advisory</a>: private stored queries could be exposed, granting access to the title and SQL of the query (but not allowing that query to be executed).</p>
-<p>There are dozens of smaller improvements. The row page JSON representation <a href="https://docs.datasette.io/en/latest/json_api.html#json-api-row">finally has a design suitable for 1.0</a>. A new <code>&lt;datasette-copy-button&gt;</code> Web Component provides copy-schema in various places. JSON in columns on the row page can be pretty-printed. There's a new <a href="https://docs.datasette.io/en/latest/javascript_plugins.html#javascript-plugins-modal-confirm">DatasetteModal.confirm()</a> JavaScript utility method. Plus dozens of bug fixes, including contributions by <a href="https://github.com/PDGGK">Zihan Dai</a>, <a href="https://github.com/peterolkhov">Peter Olkhovets</a>, <a href="https://github.com/IlyaKhalafi">Ilya Khalafi</a>, and <a href="https://github.com/AnkitaAdvitot">Ankita Advitot</a>.</p>
-<p>The feature I'm most excited about is a pretty tiny one: I've added CSS multi-page view transitions to Datasette! <a href="https://github.com/simonw/datasette/commit/7da8a85ea77786edef975a4066bbadfab0966a0c">Here's the commit</a> - key CSS is as follows:</p>
-<div class="highlight highlight-source-css"><pre><span class="pl-c">/* Enable cross-document view transitions,</span>
-<span class="pl-c">   for anyone without prefers-reduced-motion */</span>
-<span class="pl-k">@media</span> <span class="pl-kos">(</span><span class="pl-c1">prefers-reduced-motion</span><span class="pl-kos">:</span> no-preference<span class="pl-kos">)</span> <span class="pl-kos">{</span>
-    <span class="pl-k">@view-transition</span> <span class="pl-kos">{</span>
-        <span class="pl-c1">navigation</span><span class="pl-kos">:</span> auto<span class="pl-kos">;</span>
-    <span class="pl-kos">}</span>
-<span class="pl-kos">}</span>
-<span class="pl-c">/* .facet-results should morph from old position to new */</span>
-<span class="pl-ent">html</span><span class="pl-kos">:</span><span class="pl-c1">active-view-transition</span> <span class="pl-kos">.</span><span class="pl-c1">content</span> <span class="pl-c1">&gt;</span> <span class="pl-kos">.</span><span class="pl-c1">facet-results</span> <span class="pl-kos">{</span>
-    <span class="pl-c1">view-transition-name</span><span class="pl-kos">:</span> facet-results<span class="pl-kos">;</span>
-<span class="pl-kos">}</span>
-<span class="pl-c">/* So should a .table-wrapper, provided it contains .rows-and-columns */</span>
-<span class="pl-ent">html</span><span class="pl-kos">:</span><span class="pl-c1">active-view-transition</span> <span class="pl-kos">.</span><span class="pl-c1">table-wrapper</span><span class="pl-kos">:</span><span class="pl-c1">has</span><span class="pl-kos">(</span><span class="pl-c1">&gt;</span> <span class="pl-ent">table</span><span class="pl-kos">.</span><span class="pl-c1">rows-and-columns</span><span class="pl-kos">)</span> <span class="pl-kos">{</span>
-    <span class="pl-c1">view-transition-name</span><span class="pl-kos">:</span> rows-table<span class="pl-kos">;</span>
-<span class="pl-kos">}</span></pre></div>
-
-<p>With that in place, navigations within Datasette - still staunchly a multi-page application - feel more like an SPA. This works on Safari and Chrome at the moment and I believe supports for Firefox is due to land in <a href="https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162#changes_for_web_developers">Firefox 162</a> on December 8th 2026 (seeing as they are no longer feature-flagged in Firefox Nightly.)</p>
-<video controls playsinline preload="none" width="930" height="720" poster="https://static.simonwillison.net/static/cors-allow/2026/css-transitions-datasette.webp">
-  <source src="https://static.simonwillison.net/static/cors-allow/2026/css-transitions-datasette.mp4" type="video/mp4">
-</video>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/security">security</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/css">css</a>, <a href="https://simonwillison.net/tags/browsers">browsers</a>, <a href="https://simonwillison.net/tags/annotated-release-notes">annotated-release-notes</a>, <a href="https://simonwillison.net/tags/firefox">firefox</a>, <a href="https://simonwillison.net/tags/javascript">javascript</a>, <a href="https://simonwillison.net/tags/safari">safari</a>, <a href="https://simonwillison.net/tags/chrome">chrome</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette 0.65.6]]></title>
-        <id>https://simonwillison.net/2026/Nov/15/datasette-2/</id>
-        <link href="https://simonwillison.net/2026/Nov/15/datasette-2/"/>
-        <updated>2026-11-15T23:18:17.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/0.65.6">datasette 0.65.6</a></p>
-        <p>I backported a minor security fix from 1.0a43:</p>
-<blockquote>
-<p>Fixed a security issue where a database registered using <code>add_database(db, name=..., route=...)</code> with a route that differs from its name could be downloaded from <code>/&lt;route&gt;.db</code> by actors who were denied access to it. [...]</p>
-</blockquote>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/security">security</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
