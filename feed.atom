@@ -2,10 +2,114 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-16T20:45:55.216Z</updated>
+    <updated>2026-12-17T04:36:35.668Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[An interactive map of places in the US whose official...]]></title>
+        <id>https://kottke.org/26/12/0050180-an-interactive-map-of-pla</id>
+        <link href="https://kottke.org/26/12/0050180-an-interactive-map-of-pla"/>
+        <updated>2026-12-17T01:02:41.000Z</updated>
+        <summary type="html"><![CDATA[An interactive map of places in the US whose official names have changed, including Fartknocker Canyon, Whorehouse Meadow, Murderers Kill, and many unprintable names.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette Enrichments (Datasette Advent Day 16)]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"/>
+        <updated>2026-12-16T23:54:15.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=WpLscCvXOCg">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p>
+Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p>
+<p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.</p>
+<p><lite-youtube videoid="WpLscCvXOCg" js-api="js-api"
+  title="Datasette Enrichments (Datasette Advent Day 16)"
+  playlabel="Play: Datasette Enrichments (Datasette Advent Day 16)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/enrichments">enrichments</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pluralistic: More of something worse (16 Dec 2026)]]></title>
+        <id>https://pluralistic.net/?p=13672</id>
+        <link href="https://pluralistic.net/2026/12/16/see-you-in-2027/"/>
+        <updated>2026-12-16T22:54:32.000Z</updated>
+        <summary type="html"><![CDATA[Today's links More of something worse: Market power plus automation equals enshittification. Hey look at this: Delights to delectate. Object permanence: Moorcock on subversive sf; Tolkein on South Africa; London cops say Occupy is as bad as Al Qaeda; UMG and Google have a secret takedown deal; "Folding Beijing"; America's collapsing consumption. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. More of something worse (permalink) In the history of technology, one pattern recurs nearly every time something new gets automated: when workers drive automation, it's to improve the quality of the work …]]></summary>
+        <author>
+            <name>Cory Doctorow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-enrichments 0.7a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"/>
+        <updated>2026-12-16T22:37:40.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0">datasette-enrichments 0.7a0</a></p>
+        <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p>
+<p>This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core.</p>
+<p><img alt="A modal dialog that says Enrich data in places - 50 rows selected, OpenCage geocoded, Geocode to latitude/longitude points using OpenCage - a Geocode input field holds {{ address}} and there is an Enrich data button at the bottom." src="https://static.simonwillison.net/static/2026/enrich-ui.webp" /></p>
+<p>Enrichments also now integrate with <a href="https://agent.datasette.io/">Datasette Agent</a>. You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populate the form for you so you can hit "Enrich data" to apply the transformation yourself.</p>
+<p>See <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">today's advent calendar video</a> for a demo of enrichments in action.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/enrichments">enrichments</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[xkcd 3338: Internet Friends]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"/>
+        <updated>2026-12-16T22:17:40.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://xkcd.com/3338/">xkcd 3338: Internet Friends</a></strong></p>
+Today's xkcd is beautiful, and worth spending some time with (it's a long one).
+
+    <p><small></small>Via <a href="https://lobste.rs/s/zxir67/internet_friends">Lobste.rs</a></small></p>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/internet-history">internet-history</a>, <a href="https://simonwillison.net/tags/xkcd">xkcd</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What an interesting interface: Goldfinger is a matrix...]]></title>
+        <id>https://kottke.org/26/12/0050179-goldfinger</id>
+        <link href="https://kottke.org/26/12/0050179-goldfinger"/>
+        <updated>2026-12-16T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[What an interesting interface: Goldfinger is a matrix music mixer that you play with your fingers. “It takes a little while to learn. The map is a grid of finger-sized regions containing all the possible combinations of signals. It’s easier to navigate by ear than by eye.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anna’s Archive shuts down after enforcement action]]></title>
+        <id>https://waxy.org/?p=51434</id>
+        <link href="https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"/>
+        <updated>2026-12-16T21:18:56.000Z</updated>
+        <summary type="html"><![CDATA[the massive volunteer-run shadow library may be gone for good
+#]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple iPhone 1.0 (2007) simulator. I still have my OG...]]></title>
+        <id>https://kottke.org/26/12/0050178-apple-iphone-10-2007-simu</id>
+        <link href="https://kottke.org/26/12/0050178-apple-iphone-10-2007-simu"/>
+        <updated>2026-12-16T21:11:00.000Z</updated>
+        <summary type="html"><![CDATA[Apple iPhone 1.0 (2007) simulator. I still have my OG iPhone and when I was sorting through stuff to move in the fall, I charged it up and it actually turned on!]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Really interesting recap of what happened when the...]]></title>
         <id>https://kottke.org/26/12/0050062-really-interesting-recap</id>
@@ -62,6 +166,20 @@ Tags: best of · best of 2026 · photography]]></summary>
         <summary type="html"><![CDATA[David Byrne made a playlist called Christmas Music for People Who Hate Christmas Music, including songs from Prince, Neko Case, Phoebe Bridgers, Run–DMC, and Macy Gray.]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[California Brown Pelican]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/"/>
+        <updated>2026-12-16T16:35:00.000Z</updated>
+        <summary type="html"><![CDATA[<p><img src="https://static.inaturalist.org/photos/775173386/large.jpg" alt="California Brown Pelican"></p><p><img src="https://static.inaturalist.org/photos/775173409/large.jpg" alt="California Brown Pelican"></p><p><img src="https://static.inaturalist.org/photos/775173444/large.jpg" alt="California Brown Pelican"></p><p><img src="https://static.inaturalist.org/photos/775173481/large.jpg" alt="California Brown Pelican"></p><p>California Brown Pelican, in Pillar Point Harbor, CA, US</p><p>It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.</p>
+<p>International Bird Rescue wrote about this in <a href="https://www.birdrescue.org/a-tough-winter-for-seabirds/">A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds</a>. They have a large number of pelican patients right now, and would <a href="https://www.birdrescue.org/donate/">appreciate your financial support</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/wildlife">wildlife</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -6036,66 +6154,6 @@ What was needed for the growth of real knowledge, accordin…]]></summary>
         <p>Tags: <a href="https://simonwillison.net/tags/javascript">javascript</a>, <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/urls">urls</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/service-workers">service-workers</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Courtesy of The Internet Archive, you can read &amp; explore...]]></title>
-        <id>https://kottke.org/26/11/0050009-courtesy-of-the-internet-</id>
-        <link href="https://kottke.org/26/11/0050009-courtesy-of-the-internet-"/>
-        <updated>2026-11-17T16:18:00.000Z</updated>
-        <summary type="html"><![CDATA[Courtesy of The Internet Archive, you can read & explore 250,000 articles from the past 30 years of Salon, which recently ceased publication.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I had way too much fun playing around with this vocal...]]></title>
-        <id>https://kottke.org/26/11/0050015-this-vocal-simulator</id>
-        <link href="https://kottke.org/26/11/0050015-this-vocal-simulator"/>
-        <updated>2026-11-17T15:28:00.000Z</updated>
-        <summary type="html"><![CDATA[I had way too much fun playing around with this vocal simulator. You can make it talk, sign, beatbox, and do some animal sounds. Some folks are using it to sing songs like California Dreamin’ and yodeling.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[17nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19356</id>
-        <link href="https://warrenellis.ltd/status/17nov26/"/>
-        <updated>2026-11-17T13:31:11.000Z</updated>
-        <summary type="html"><![CDATA[Surviving on coffee and spite today. Monday was very much A Monday. Pulling out old notebooks full of schemes and plans, doing a lot of…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pluralistic: Remembrance of proteins past (17 Nov 2026)]]></title>
-        <id>https://pluralistic.net/?p=13524</id>
-        <link href="https://pluralistic.net/2026/11/17/mississippi-gosh-darn/"/>
-        <updated>2026-11-17T13:01:56.000Z</updated>
-        <summary type="html"><![CDATA[Today's links Remembrance of proteins past: People like what they like. Hey look at this: Delights to delectate. Object permanence: BBC's bullshit DRM story; Radical hotel-room coffee independence; Foreclosure map predicts Trump vote; Pinkest pink v Anish Kapoor; Bruce Sterling on the Trump election; Keep the hope machine running; "Messy"; Jam To-Day; Billy Bragg x file-sharing; Second Life v copying; Best Buy claims copyright over prices; All cab conversations in Oxford must be recorded; The end of "software objectivity"; "Pirate Utopia"; Mamdani's photocopier-kicker; Biden does(n't) like SOPA; "The Freedom Maze"; Obama's weapons in Trump's hands; Gilmore/Barlow audio; MPAA v video iPods; RIP SF's neon Yahoo sign; NYC deputy mayor says no filming cops; Bannon wants to deport Indian CEOs; …]]></summary>
-        <author>
-            <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The G.I.F.T.S. List 2026 | Profound Bundles]]></title>
-        <id>https://www.blackbirdspyplane.com/p/2026-blackbird-spyplane-gift-guide-bundles-edition</id>
-        <link href="https://www.blackbirdspyplane.com/p/2026-blackbird-spyplane-gift-guide-bundles-edition"/>
-        <updated>2026-11-17T11:50:29.000Z</updated>
-        <summary type="html"><![CDATA[Give the gift of a life-improving Mindset: Part One of Spyplane G.I.F.T.S. Week]]></summary>
-        <author>
-            <name>Blackbird Spyplane</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Complete G.I.F.T.S. List Archive]]></title>
-        <id>https://www.blackbirdspyplane.com/p/the-complete-spyplane-gifts-lists</id>
-        <link href="https://www.blackbirdspyplane.com/p/the-complete-spyplane-gifts-lists"/>
-        <updated>2026-11-17T11:45:37.000Z</updated>
-        <summary type="html"><![CDATA[Cool uncommon things for cool uncommon people!!]]></summary>
-        <author>
-            <name>Blackbird Spyplane</name>
         </author>
     </entry>
     <entry>

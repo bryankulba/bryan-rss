@@ -376,6 +376,36 @@
       "siteUrl": "https://kottke.org/",
       "articles": [
         {
+          "id": "https://kottke.org/26/12/0050180-an-interactive-map-of-pla",
+          "author": null,
+          "description": "An interactive map of places in the US whose official names have changed, including Fartknocker Canyon, Whorehouse Meadow, Murderers Kill, and many unprintable names.",
+          "link": "https://kottke.org/26/12/0050180-an-interactive-map-of-pla",
+          "publishedOn": "2026-12-17T01:02:41.000Z",
+          "wordCount": 786,
+          "title": "An interactive map of places in the US whose official...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50180-ce769525.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050179-goldfinger",
+          "author": null,
+          "description": "What an interesting interface: Goldfinger is a matrix music mixer that you play with your fingers. “It takes a little while to learn. The map is a grid of finger-sized regions containing all the possible combinations of signals. It’s easier to navigate by ear than by eye.”",
+          "link": "https://kottke.org/26/12/0050179-goldfinger",
+          "publishedOn": "2026-12-16T22:00:00.000Z",
+          "wordCount": 692,
+          "title": "What an interesting interface: Goldfinger is a matrix...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50179-3bf4e0f7.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050178-apple-iphone-10-2007-simu",
+          "author": null,
+          "description": "Apple iPhone 1.0 (2007) simulator. I still have my OG iPhone and when I was sorting through stuff to move in the fall, I charged it up and it actually turned on!",
+          "link": "https://kottke.org/26/12/0050178-apple-iphone-10-2007-simu",
+          "publishedOn": "2026-12-16T21:11:00.000Z",
+          "wordCount": 711,
+          "title": "Apple iPhone 1.0 (2007) simulator. I still have my OG...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50178-fc69b118.png"
+        },
+        {
           "id": "https://kottke.org/26/12/0050062-really-interesting-recap",
           "author": null,
           "description": "Really interesting recap of what happened when the world’s top Go player played a “superhuman” AI Go engine. “It’s like, okay, now we know — we’ve lived for 10 years in this world with superhuman Go AI, and it’s maybe not as different as we thought.”",
@@ -2034,26 +2064,6 @@
           "wordCount": 1037,
           "title": "Why Rich People Used To Collect Unicorn Horns",
           "imageUrl": "https://i.ytimg.com/vi/1AdRE5qFzuE/maxresdefault.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/0050009-courtesy-of-the-internet-",
-          "author": null,
-          "description": "Courtesy of The Internet Archive, you can read & explore 250,000 articles from the past 30 years of Salon, which recently ceased publication.",
-          "link": "https://kottke.org/26/11/0050009-courtesy-of-the-internet-",
-          "publishedOn": "2026-11-17T16:18:00.000Z",
-          "wordCount": 753,
-          "title": "Courtesy of The Internet Archive, you can read &amp; explore...",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-50009-7c5afca3.png"
-        },
-        {
-          "id": "https://kottke.org/26/11/0050015-this-vocal-simulator",
-          "author": null,
-          "description": "I had way too much fun playing around with this vocal simulator. You can make it talk, sign, beatbox, and do some animal sounds. Some folks are using it to sing songs like California Dreamin’ and yodeling.",
-          "link": "https://kottke.org/26/11/0050015-this-vocal-simulator",
-          "publishedOn": "2026-11-17T15:28:00.000Z",
-          "wordCount": 765,
-          "title": "I had way too much fun playing around with this vocal...",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-50015-e8ca6d1c.jpg"
         }
       ]
     },
@@ -2062,6 +2072,16 @@
       "feedUrl": "https://waxy.org/feed/",
       "siteUrl": "https://waxy.org/",
       "articles": [
+        {
+          "id": "https://waxy.org/?p=51434",
+          "author": "Andy Baio",
+          "description": "the massive volunteer-run shadow library may be gone for good\n#",
+          "link": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+          "publishedOn": "2026-12-16T21:18:56.000Z",
+          "wordCount": 1775,
+          "title": "Anna’s Archive shuts down after enforcement action",
+          "imageUrl": null
+        },
         {
           "id": "https://waxy.org/?p=51431",
           "author": "Andy Baio",
@@ -2129,6 +2149,16 @@
       "feedUrl": "https://pluralistic.net/feed/",
       "siteUrl": "https://pluralistic.net",
       "articles": [
+        {
+          "id": "https://pluralistic.net/?p=13672",
+          "author": "Cory Doctorow",
+          "description": "Today's links More of something worse: Market power plus automation equals enshittification. Hey look at this: Delights to delectate. Object permanence: Moorcock on subversive sf; Tolkein on South Africa; London cops say Occupy is as bad as Al Qaeda; UMG and Google have a secret takedown deal; \"Folding Beijing\"; America's collapsing consumption. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. More of something worse (permalink) In the history of technology, one pattern recurs nearly every time something new gets automated: when workers drive automation, it's to improve the quality of the work …",
+          "link": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+          "publishedOn": "2026-12-16T22:54:32.000Z",
+          "wordCount": 3633,
+          "title": "Pluralistic: More of something worse (16 Dec 2026)",
+          "imageUrl": null
+        },
         {
           "id": "https://pluralistic.net/?p=13665",
           "author": "Cory Doctorow",
@@ -2338,21 +2368,6 @@
           "wordCount": 4125,
           "title": "Pluralistic: Enshittifiers groom us for scammers (18 Nov 2026)",
           "imageUrl": null
-        },
-        {
-          "id": "https://pluralistic.net/?p=13524",
-          "author": "Cory Doctorow",
-          "description": "Today's links Remembrance of proteins past: People like what they like. Hey look at this: Delights to delectate. Object permanence: BBC's bullshit DRM story; Radical hotel-room coffee independence; Foreclosure map predicts Trump vote; Pinkest pink v Anish Kapoor; Bruce Sterling on the Trump election; Keep the hope machine running; \"Messy\"; Jam To-Day; Billy Bragg x file-sharing; Second Life v copying; Best Buy claims copyright over prices; All cab conversations in Oxford must be recorded; The end of \"software objectivity\"; \"Pirate Utopia\"; Mamdani's photocopier-kicker; Biden does(n't) like SOPA; \"The Freedom Maze\"; Obama's weapons in Trump's hands; Gilmore/Barlow audio; MPAA v video iPods; RIP SF's neon Yahoo sign; NYC deputy mayor says no filming cops; Bannon wants to deport Indian CEOs; …",
-          "link": "https://pluralistic.net/2026/11/17/mississippi-gosh-darn/",
-          "publishedOn": "2026-11-17T13:01:56.000Z",
-          "wordCount": 4385,
-          "title": "Pluralistic: Remembrance of proteins past (17 Nov 2026)",
-          "enclosure": {
-            "url": "https://web.archive.org/web/20070202190231/http://centeronpublicdiplomacy.com/podcasts/061113_gilmore_barlow.mp3",
-            "length": "57063966",
-            "type": "audio/mpeg"
-          },
-          "imageUrl": null
         }
       ]
     },
@@ -2506,16 +2521,6 @@
           "wordCount": 1365,
           "title": "18nov26",
           "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/11/IMG_2689-scaled-1.jpeg"
-        },
-        {
-          "id": "https://warrenellis.ltd/?p=19356",
-          "author": "Warren Ellis",
-          "description": "Surviving on coffee and spite today. Monday was very much A Monday. Pulling out old notebooks full of schemes and plans, doing a lot of…",
-          "link": "https://warrenellis.ltd/status/17nov26/",
-          "publishedOn": "2026-11-17T13:31:11.000Z",
-          "wordCount": 1932,
-          "title": "17nov26",
-          "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/11/43156.jpg"
         }
       ]
     },
@@ -2726,38 +2731,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!lTbe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57500add-53a3-4219-9d29-c488e6e33294_1432x960.png"
-        },
-        {
-          "id": "https://www.blackbirdspyplane.com/p/2026-blackbird-spyplane-gift-guide-bundles-edition",
-          "author": "Blackbird Spyplane",
-          "description": "Give the gift of a life-improving Mindset: Part One of Spyplane G.I.F.T.S. Week",
-          "link": "https://www.blackbirdspyplane.com/p/2026-blackbird-spyplane-gift-guide-bundles-edition",
-          "publishedOn": "2026-11-17T11:50:29.000Z",
-          "wordCount": null,
-          "title": "The G.I.F.T.S. List 2026 | Profound Bundles",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!AgYP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c794c8-1045-4ed8-8563-1e5f09a70a40_1432x960.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!AgYP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c794c8-1045-4ed8-8563-1e5f09a70a40_1432x960.png"
-        },
-        {
-          "id": "https://www.blackbirdspyplane.com/p/the-complete-spyplane-gifts-lists",
-          "author": "Blackbird Spyplane",
-          "description": "Cool uncommon things for cool uncommon people!!",
-          "link": "https://www.blackbirdspyplane.com/p/the-complete-spyplane-gifts-lists",
-          "publishedOn": "2026-11-17T11:45:37.000Z",
-          "wordCount": null,
-          "title": "The Complete G.I.F.T.S. List Archive",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!vScW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41cb5673-8646-4b96-a3f5-76fb3ba03ad1_1376x834.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!vScW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41cb5673-8646-4b96-a3f5-76fb3ba03ad1_1376x834.png"
         }
       ]
     },
@@ -2952,6 +2925,46 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p>\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p>\n<p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.</p>\n<p><lite-youtube videoid=\"WpLscCvXOCg\" js-api=\"js-api\"\n  title=\"Datasette Enrichments (Datasette Advent Day 16)\"\n  playlabel=\"Play: Datasette Enrichments (Datasette Advent Day 16)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/enrichments\">enrichments</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "publishedOn": "2026-12-16T23:54:15.000Z",
+          "wordCount": 876,
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "imageUrl": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p>\n        <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p>\n<p>This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core.</p>\n<p><img alt=\"A modal dialog that says Enrich data in places - 50 rows selected, OpenCage geocoded, Geocode to latitude/longitude points using OpenCage - a Geocode input field holds {{ address}} and there is an Enrich data button at the bottom.\" src=\"https://static.simonwillison.net/static/2026/enrich-ui.webp\" /></p>\n<p>Enrichments also now integrate with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populate the form for you so you can hit \"Enrich data\" to apply the transformation yourself.</p>\n<p>See <a href=\"https://simonwillison.net/2026/Dec/16/datasette-enrichments/\">today's advent calendar video</a> for a demo of enrichments in action.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/enrichments\">enrichments</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "publishedOn": "2026-12-16T22:37:40.000Z",
+          "wordCount": 876,
+          "title": "datasette-enrichments 0.7a0",
+          "imageUrl": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p>\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/zxir67/internet_friends\">Lobste.rs</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/internet-history\">internet-history</a>, <a href=\"https://simonwillison.net/tags/xkcd\">xkcd</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+          "publishedOn": "2026-12-16T22:17:40.000Z",
+          "wordCount": 767,
+          "title": "xkcd 3338: Internet Friends",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+          "author": null,
+          "description": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173444/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173481/large.jpg\" alt=\"California Brown Pelican\"></p><p>California Brown Pelican, in Pillar Point Harbor, CA, US</p><p>It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.</p>\n<p>International Bird Rescue wrote about this in <a href=\"https://www.birdrescue.org/a-tough-winter-for-seabirds/\">A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds</a>. They have a large number of pelican patients right now, and would <a href=\"https://www.birdrescue.org/donate/\">appreciate your financial support</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/wildlife\">wildlife</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+          "publishedOn": "2026-12-16T16:35:00.000Z",
+          "wordCount": 735,
+          "title": "California Brown Pelican",
+          "imageUrl": "https://static.inaturalist.org/photos/775173444/original.jpg"
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/16/datasette/",
           "author": null,
