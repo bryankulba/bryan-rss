@@ -350,6 +350,66 @@
       "siteUrl": "https://kottke.org/",
       "articles": [
         {
+          "id": "https://kottke.org/26/12/0050196-his-the-best-of-2026-post",
+          "author": null,
+          "description": "I like how David Bauer did his The Best of 2026 post, with categories like Fascism-resisting Joy of the Year, Mental Models of the Year, and Nudge of the Year. Great links too.",
+          "link": "https://kottke.org/26/12/0050196-his-the-best-of-2026-post",
+          "publishedOn": "2026-12-18T22:20:00.000Z",
+          "wordCount": 741,
+          "title": "I like how David Bauer did his The Best of 2026 post,...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50196-20a0caa5.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050199-this-profile-of-the-four-",
+          "author": null,
+          "description": "I loved reading this profile of the four actors who played the middle schoolers in season four of The Wire. “The characters they gave us endure because their performances made grievous, delicate and infuriating what can happen to young lives in the other America.”",
+          "link": "https://kottke.org/26/12/0050199-this-profile-of-the-four-",
+          "publishedOn": "2026-12-18T21:26:00.000Z",
+          "wordCount": 746,
+          "title": "I loved reading this profile of the four actors who...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50199-9b7f76c7.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050197-ask-yourself-this",
+          "author": null,
+          "description": "“Ask yourself this: Do you want to be able to think for yourself in freedom? Or are you happy to let Big Tech do it for you?”",
+          "link": "https://kottke.org/26/12/0050197-ask-yourself-this",
+          "publishedOn": "2026-12-18T20:49:00.000Z",
+          "wordCount": 751,
+          "title": "“Ask yourself this: Do you want to be able to think for...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50197-6c3f0df4.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050195-ibm-1401-a-users-manual",
+          "author": null,
+          "description": "Today’s work music, which I hadn’t heard in a while: IBM 1401, A User’s Manual by Jóhann Jóhannsson. Available on Spotify, Apple Music, Tidal, and elsewhere.",
+          "link": "https://kottke.org/26/12/0050195-ibm-1401-a-users-manual",
+          "publishedOn": "2026-12-18T20:06:00.000Z",
+          "wordCount": 723,
+          "title": "Today’s work music, which I hadn’t heard in a while: IBM...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50195-cd580285.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050192-a-wes-anderson-color-pale",
+          "author": null,
+          "description": "A Wes Anderson color palette generator. Not quite sure these are particularly Andersonesque, but they do look nice. See also Wes Anderson Palettes.",
+          "link": "https://kottke.org/26/12/0050192-a-wes-anderson-color-pale",
+          "publishedOn": "2026-12-18T19:20:00.000Z",
+          "wordCount": 709,
+          "title": "A Wes Anderson color palette generator. Not quite sure...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-fd3f709b.png"
+        },
+        {
+          "id": "https://kottke.org/26/12/the-best-books-of-2026",
+          "author": null,
+          "description": "For some of us, the end of the year can be a great time to catch up on all the wonderful books that have come out over the past 12 months. But where to start?\nKDO has you covered. I went through a couple dozen best books of the year lists for 2026 and came up with a selection of books that I thought were the most interesting to me (and hopefully to you). And if that’s not enough, all the lists I consulted are linked at the bottom of the post. Happy hunting! (Books I’ve read are marked with an **.)\n\nAmerican Hagwon by Min Jin Lee (Amazon, Libro.fm)\nIn schools and churches, hotel rooms and nail salons, law firms and fried-fish shops; in cramped, dingy apartments and luxury, gated communities, the men, women, and children in American Hagwon struggle to find satisfaction and meaning in a world…",
+          "link": "https://kottke.org/26/12/the-best-books-of-2026",
+          "publishedOn": "2026-12-18T17:37:04.000Z",
+          "wordCount": 4104,
+          "title": "The Best Books of 2026",
+          "imageUrl": "http://kottke.org/images/posts/01/editor-1797614636-bfbb75c2.png"
+        },
+        {
           "id": "https://kottke.org/26/12/0050194-incredibly-positive-revie",
           "author": null,
           "description": "Incredibly positive review of the new Avengers movie: “Imagine this: Herman Melville, Toni Morrison, Gertrude Stein, William Shakespeare and John Grisham all get together to co-write a novel.” Morrison! Shakespeare! Wow.",
@@ -2925,6 +2985,26 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for Datasette Advent today:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li>\n<li><a href=\"https://github.com/datasette/datasette-open-data-search\">datasette-open-data-search</a> searches <a href=\"https://en.wikipedia.org/wiki/Socrata\">Socrata</a> government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.</li>\n</ul>\n<p>You can try them out <a href=\"https://lite.datasette.io/?install=datasette-open-data-search&amp;root=1&amp;data=1#/-/open-data\">directly in Datasette Lite</a> in your browser.</p>\n<p><lite-youtube videoid=\"oFLKMW2BvLA\" js-api=\"js-api\"\n  title=\"Search open data portals and import data into Datasette (Datasette Advent Day 18)\"\n  playlabel=\"Play: Search open data portals and import data into Datasette (Datasette Advent Day 18)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/open-data\">open-data</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+          "publishedOn": "2026-12-18T21:31:00.000Z",
+          "wordCount": 906,
+          "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "imageUrl": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>\n<p>You can use it in <code>pyproject.toml</code> like this:</p>\n<pre><code>dependencies = [\n    \"ijson; sys_platform != 'emscripten'\",\n    \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n</code></pre>\n<p>Now that Datasette plugins <a href=\"https://simonwillison.net/2026/Nov/17/datasette-lite/\">work in Datasette Lite</a> I keep finding dependencies like this that need a Pyodide wheel.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/json\">json</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+          "publishedOn": "2026-12-18T17:30:39.000Z",
+          "wordCount": 836,
+          "title": "ijson-pyodide 3.6.0.post1",
+          "imageUrl": null
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/18/hang-xu/",
           "author": null,

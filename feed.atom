@@ -2,10 +2,118 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-18T17:22:04.157Z</updated>
+    <updated>2026-12-18T23:20:10.850Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[I like how David Bauer did his The Best of 2026 post,...]]></title>
+        <id>https://kottke.org/26/12/0050196-his-the-best-of-2026-post</id>
+        <link href="https://kottke.org/26/12/0050196-his-the-best-of-2026-post"/>
+        <updated>2026-12-18T22:20:00.000Z</updated>
+        <summary type="html"><![CDATA[I like how David Bauer did his The Best of 2026 post, with categories like Fascism-resisting Joy of the Year, Mental Models of the Year, and Nudge of the Year. Great links too.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Search open data portals and import data into Datasette (Datasette Advent Day 18)]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/"/>
+        <updated>2026-12-18T21:31:00.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://datasette.io/videos/day-18-search-open-data-portals">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>
+Two new plugins for Datasette Advent today:</p>
+<ul>
+<li><a href="https://github.com/datasette/datasette-import-from-url">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li>
+<li><a href="https://github.com/datasette/datasette-open-data-search">datasette-open-data-search</a> searches <a href="https://en.wikipedia.org/wiki/Socrata">Socrata</a> government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.</li>
+</ul>
+<p>You can try them out <a href="https://lite.datasette.io/?install=datasette-open-data-search&amp;root=1&amp;data=1#/-/open-data">directly in Datasette Lite</a> in your browser.</p>
+<p><lite-youtube videoid="oFLKMW2BvLA" js-api="js-api"
+  title="Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+  playlabel="Play: Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/open-data">open-data</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I loved reading this profile of the four actors who...]]></title>
+        <id>https://kottke.org/26/12/0050199-this-profile-of-the-four-</id>
+        <link href="https://kottke.org/26/12/0050199-this-profile-of-the-four-"/>
+        <updated>2026-12-18T21:26:00.000Z</updated>
+        <summary type="html"><![CDATA[I loved reading this profile of the four actors who played the middle schoolers in season four of The Wire. “The characters they gave us endure because their performances made grievous, delicate and infuriating what can happen to young lives in the other America.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“Ask yourself this: Do you want to be able to think for...]]></title>
+        <id>https://kottke.org/26/12/0050197-ask-yourself-this</id>
+        <link href="https://kottke.org/26/12/0050197-ask-yourself-this"/>
+        <updated>2026-12-18T20:49:00.000Z</updated>
+        <summary type="html"><![CDATA[“Ask yourself this: Do you want to be able to think for yourself in freedom? Or are you happy to let Big Tech do it for you?”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Today’s work music, which I hadn’t heard in a while: IBM...]]></title>
+        <id>https://kottke.org/26/12/0050195-ibm-1401-a-users-manual</id>
+        <link href="https://kottke.org/26/12/0050195-ibm-1401-a-users-manual"/>
+        <updated>2026-12-18T20:06:00.000Z</updated>
+        <summary type="html"><![CDATA[Today’s work music, which I hadn’t heard in a while: IBM 1401, A User’s Manual by Jóhann Jóhannsson. Available on Spotify, Apple Music, Tidal, and elsewhere.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Wes Anderson color palette generator. Not quite sure...]]></title>
+        <id>https://kottke.org/26/12/0050192-a-wes-anderson-color-pale</id>
+        <link href="https://kottke.org/26/12/0050192-a-wes-anderson-color-pale"/>
+        <updated>2026-12-18T19:20:00.000Z</updated>
+        <summary type="html"><![CDATA[A Wes Anderson color palette generator. Not quite sure these are particularly Andersonesque, but they do look nice. See also Wes Anderson Palettes.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best Books of 2026]]></title>
+        <id>https://kottke.org/26/12/the-best-books-of-2026</id>
+        <link href="https://kottke.org/26/12/the-best-books-of-2026"/>
+        <updated>2026-12-18T17:37:04.000Z</updated>
+        <summary type="html"><![CDATA[For some of us, the end of the year can be a great time to catch up on all the wonderful books that have come out over the past 12 months. But where to start?
+KDO has you covered. I went through a couple dozen best books of the year lists for 2026 and came up with a selection of books that I thought were the most interesting to me (and hopefully to you). And if that’s not enough, all the lists I consulted are linked at the bottom of the post. Happy hunting! (Books I’ve read are marked with an **.)
+
+American Hagwon by Min Jin Lee (Amazon, Libro.fm)
+In schools and churches, hotel rooms and nail salons, law firms and fried-fish shops; in cramped, dingy apartments and luxury, gated communities, the men, women, and children in American Hagwon struggle to find satisfaction and meaning in a world…]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ijson-pyodide 3.6.0.post1]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/"/>
+        <updated>2026-12-18T17:30:39.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1">ijson-pyodide 3.6.0.post1</a></p>
+        <p>See alse <a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/">re2-pyodide</a> the other day - the <a href="https://github.com/ICRAR/ijson">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>
+<p>You can use it in <code>pyproject.toml</code> like this:</p>
+<pre><code>dependencies = [
+    "ijson; sys_platform != 'emscripten'",
+    "ijson-pyodide; sys_platform == 'emscripten'",
+]
+</code></pre>
+<p>Now that Datasette plugins <a href="https://simonwillison.net/2026/Nov/17/datasette-lite/">work in Datasette Lite</a> I keep finding dependencies like this that need a Pyodide wheel.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/json">json</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Incredibly positive review of the new Avengers movie:...]]></title>
         <id>https://kottke.org/26/12/0050194-incredibly-positive-revie</id>
