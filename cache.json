@@ -101,16 +101,6 @@
           "wordCount": 965,
           "title": "We launched our first Inanimate AI devices a.k.a. Promptable Products",
           "imageUrl": "https://interconnected.org/home/2026/11/25/inanimate.png?v=1"
-        },
-        {
-          "id": "https://interconnected.org/home/2026/11/20/flex",
-          "author": null,
-          "description": "I am tickled by reports that, among elite AI researchers, cigarettes are back.\nThe logic goes like this:\nIf you really believe in AI and that AI will hit recursive self-improvement and achieve super-intelligence,\nand that it will solve all disease,\nand that all of this will happen imminently (or at least imminently enough that you have nothing to fear from smoking-related diseases),\nand you want to show that you, yes you, are close enough to the action to have come to this conclusion, and you are a true believer,\nthen a really great way to signal this is to conspicuously take up smoking cigarettes.\nActually I think that smoking cigarettes shows great strength of character.\nOr at least that’s the gag I say to my smoking buddies when they light up.\nGiven everything we know about what smoking…",
-          "link": "https://interconnected.org/home/2026/11/20/flex",
-          "publishedOn": "2026-11-20T09:52:00.000Z",
-          "wordCount": 1184,
-          "title": "Cool flex AI bro",
-          "imageUrl": "https://interconnected.org/home/2026/11/20/flex.png?v=1"
         }
       ]
     },
@@ -267,16 +257,6 @@
           "wordCount": 5132,
           "title": "Dragoncatcher: Intellectual telescopes",
           "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
-        },
-        {
-          "id": "https://www.robinsloan.com/lab/human-voice/",
-          "author": null,
-          "description": "<p>Sparkles on the screen. <a href=\"https://www.robinsloan.com/lab/human-voice/\">Read here.</a></p>",
-          "link": "https://www.robinsloan.com/lab/human-voice/",
-          "publishedOn": "2026-11-20T08:00:00.000Z",
-          "wordCount": 4923,
-          "title": "Dragoncatcher: The human voice",
-          "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
         }
       ]
     },
@@ -370,16 +350,6 @@
           "publishedOn": "2026-12-04T06:23:23.000Z",
           "wordCount": 11752,
           "title": "Webcurios 04/12/26",
-          "imageUrl": null
-        },
-        {
-          "id": "https://webcurios.co.uk/?p=1823",
-          "author": "admin",
-          "description": "Reading Time:  33 minutes   Do you have ANY idea how hard it was to get up at 6am this morning and sit down and write this fcuker rather than returning to the comfortable hollowed seat of my rocking chair to continue to live out a make-believe loving relationship (occasionally impacted by horrific outbreaks of senseless violence and drugrunning)…\nContinue reading →",
-          "link": "https://webcurios.co.uk/webcurios-20-11-26/",
-          "publishedOn": "2026-11-20T06:23:23.000Z",
-          "wordCount": 10034,
-          "title": "Webcurios 20/11/26",
           "imageUrl": null
         }
       ]
@@ -2304,16 +2274,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://pluralistic.net/?p=13542",
-          "author": "Cory Doctorow",
-          "description": "Today's links Lisa Hanawalt's \"I Can't Stop Thinking About Horses and Sex\": A memoir of heartbreak, horses, horniness and IBS. Hey look at this: Delights to delectate. Object permanence: They Fight Crime; Cantenna wifi TV for Mali; Kakistocracy; Inflation or price-gouging; The long game. Upcoming appearances: Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Lisa Hanawalt's \"I Can't Stop Thinking About Horses and Sex\" (permalink) The title of animator Lisa Hanawalt's new graphic memoir I Can't Stop Thinking About Horses and Sex is a perfect encapsulation of the book's contents: a frank, self-aware, funny, horny…",
-          "link": "https://pluralistic.net/2026/11/20/intrusive-horse-thoughts/",
-          "publishedOn": "2026-11-20T10:44:20.000Z",
-          "wordCount": 3031,
-          "title": "Pluralistic: Lisa Hanawalt's \"I Can't Stop Thinking About Horses and Sex\" (20 Nov 2026)",
-          "imageUrl": null
         }
       ]
     },
@@ -2875,6 +2835,16 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "author": null,
+          "description": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>\n<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\">Maciej Cegłowski</a>, Notes From Atop the AI Summit</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/maciej-ceglowski\">maciej-ceglowski</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "publishedOn": "2026-12-19T21:53:24.000Z",
+          "wordCount": 817,
+          "title": "Quoting Maciej Cegłowski",
+          "imageUrl": null
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
           "author": null,
