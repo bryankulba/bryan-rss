@@ -2,10 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-19T09:51:30.033Z</updated>
+    <updated>2026-12-19T16:30:05.876Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[New fashion for new threats]]></title>
+        <id>https://interconnected.org/home/2026/12/19/fangshai-yi</id>
+        <link href="https://interconnected.org/home/2026/12/19/fangshai-yi"/>
+        <updated>2026-12-19T12:12:00.000Z</updated>
+        <summary type="html"><![CDATA[At a party last night, I sat next to a person launching a new fashion brand.
+It made me think: what would I launch, if it were me?
+I’ve been waiting for sun protection clothing to make its way to the West.
+You know gorpcore? Outdoor gear but made for the street: fleeces and lightweight rainwear as  everyday fashion; ruggedised athleisure. Always in blacks and greens.
+Sun protection clothing is like that but for the sun.
+Gleaming, white-silver jackets, SPF 50+, popular in East Asia.
+I saw clothes like this China: hoodies with a hard brim and built-in gloves to protect the backs of your hands; tight cuffs and baggy under the arms for ventilation. Incredibly lightweight, almost floating, it looks like that foil you see on satellites.
+Here’s an example sun-protection jacket by Beneunder, SPF 1…]]></summary>
+        <author>
+            <name>Interconnected</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shimmering: 19dec26]]></title>
+        <id>https://warrenellis.ltd/?p=19539</id>
+        <link href="https://warrenellis.ltd/status/shimmering-19dec26/"/>
+        <updated>2026-12-19T11:50:39.000Z</updated>
+        <summary type="html"><![CDATA[My physical copy of THE SPIRIT OF UNIVERSAL LOVE – ONE by Tuluum Shimmering has arrived. (Tuluum Shimmering previously) TODAY: Robert Eggers’ A CHRISTMAS CAROL…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dragoncatcher: Distractions]]></title>
+        <id>https://www.robinsloan.com/lab/distractions/</id>
+        <link href="https://www.robinsloan.com/lab/distractions/"/>
+        <updated>2026-12-19T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>The new prompt hacking. <a href="https://www.robinsloan.com/lab/distractions/">Read here.</a></p>]]></summary>
+        <author>
+            <name>Robin Sloan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[There Is a Light That Never Goes Out]]></title>
+        <id>https://kneelingbus.substack.com/p/there-is-a-light-that-never-goes</id>
+        <link href="https://kneelingbus.substack.com/p/there-is-a-light-that-never-goes"/>
+        <updated>2026-12-18T23:27:10.000Z</updated>
+        <summary type="html"><![CDATA[Similarities between cars and guns in a self-driving future]]></summary>
+        <author>
+            <name>Drew Austin</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[I like how David Bauer did his The Best of 2026 post,...]]></title>
         <id>https://kottke.org/26/12/0050196-his-the-best-of-2026-post</id>
@@ -105,6 +152,16 @@ Two new plugins for Datasette Advent today:</p>
         <summary type="html"><![CDATA[A Wes Anderson color palette generator. Not quite sure these are particularly Andersonesque, but they do look nice. See also Wes Anderson Palettes.]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027 predictions]]></title>
+        <id>https://www.8ball.report/p/2027-predictions</id>
+        <link href="https://www.8ball.report/p/2027-predictions"/>
+        <updated>2026-12-18T17:53:15.000Z</updated>
+        <summary type="html"><![CDATA[no year’s resolutions]]></summary>
+        <author>
+            <name>Sean Monahan</name>
         </author>
     </entry>
     <entry>
@@ -6093,112 +6150,6 @@ Given everything we know about what smoking…]]></summary>
 Continue reading →]]></summary>
         <author>
             <name>admin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[llm-gemini 0.38.1]]></title>
-        <id>https://simonwillison.net/2026/Nov/20/llm-gemini/</id>
-        <link href="https://simonwillison.net/2026/Nov/20/llm-gemini/"/>
-        <updated>2026-11-20T03:01:57.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/llm-gemini/releases/tag/0.38.1">llm-gemini 0.38.1</a></p>
-        <p>Gemini 4 Carbon only supports <code>low</code>, <code>medium</code> and <code>high</code> reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra <code>xhigh</code> level.</p>
-<p>I missed that when I added those models to the <code>llm-gemini</code> plugin, which is now fixed in this dot release.</p>
-<p>The <code>xhigh</code> setting for Hydrogen makes a <em>significant</em> difference. I updated my <a href="https://static.simonwillison.net/static/2026/gemini-4-carbon-neon-hydrogen-with-xhigh.html">Gemini 4 comparison grid</a> - note how Hydrogen at high used 5,311 output tokens and cost 3.99 cents, but the same model at xhigh used 31,477 output tokens, cost 23.61 cents, and produced a pelican that's competitive with Gemini 4 Neon:</p>
-<p><img alt="Screenshot of a comparison table of illustrations of a pelican riding a bicycle, generated by three models at two thinking levels. Column headers: Thinking, gemini-4-carbon, gemini-4-neon, gemini-4-hydrogen. Row XHIGH: gemini-4-carbon cell is empty and reads &quot;Unsupported&quot;. gemini-4-neon shows a detailed white pelican with a large orange beak riding a red cruiser bicycle along a beachside road, a fish in the wicker basket on the handlebars, with sea, a sailboat, clouds and sun behind, captioned &quot;40 input tokens, 26,546 output = 39.83 cents · 3m 47s&quot;. gemini-4-hydrogen shows a similar pelican on a teal bicycle on a sandy beach with a blue fish in the basket, captioned &quot;40 input tokens, 31,477 output = 23.61 cents · 2m 36s&quot;. Row HIGH: gemini-4-carbon shows a pelican wearing a sailor hat riding a red cruiser bicycle with a fish in the basket beside the sea, captioned &quot;40 input tokens, 20,305 output = 20.31 cents · 4m 11s&quot;. gemini-4-neon shows a pelican on a simpler red bicycle on a dark asphalt road with yellow dashed lines and the sea behind, captioned &quot;40 input tokens, 9,691 output = 14.55 cents · 1m 11s&quot;. gemini-4-hydrogen shows a plainer, flatter pelican on a red bicycle over a green strip of ground with no basket or sea, captioned &quot;40 input tokens, 5,311 output = 3.99 cents · 19s&quot;." src="https://static.simonwillison.net/static/2026/gemini-4-xhigh-pelicans.webp" /></p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/gemini">gemini</a>, <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/llm-reasoning">llm-reasoning</a>, <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle">pelican-riding-a-bicycle</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/google">google</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Token fraud is here and it’s BAD (YouTube)]]></title>
-        <id>https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/</id>
-        <link href="https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"/>
-        <updated>2026-11-20T02:49:57.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=ZDpP7JXPlhc">Token fraud is here and it’s BAD (YouTube)</a></strong></p>
-Claire Vo runs <a href="https://www.chatprd.ai">ChatPRD</a>, an AI platform that helps product managers "turn an idea into a spec". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time.</p>
-<p>In this YouTube video (see also the <a href="https://x.com/clairevo/status/2119985786045227197">accompanying Twitter post</a>) Claire describes the <em>flood</em> of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial enterprises on top of the ChatPRD agent.</p>
-<blockquote>
-<p>I am funding a international Roblox and Fortnite map studio. They run a loop of free trials and promo codes and then tunnel to my agent and use it to build Roblox and Fortnite maps.</p>
-</blockquote>
-<p>Apparently one of the common prompts Claire saw running through her agent involved SVGs of pelicans riding bicycles! Presumably the token scammers are using that to help sniff the underlying models - different model families have a definite signature, and I've used it like this in the past to try and guess the identity of stealth preview models on platforms like OpenRouter.</p>
-<p>Claire is winding down her free trials entirely, which sadly looks like the right decision in the face of this abuse.
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle">pelican-riding-a-bicycle</a>, <a href="https://simonwillison.net/tags/ai-misuse">ai-misuse</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Spent a Year Talking to Anthropic Employees. “I have...]]></title>
-        <id>https://kottke.org/26/11/0050038-i-spent-a-year-talking-to</id>
-        <link href="https://kottke.org/26/11/0050038-i-spent-a-year-talking-to"/>
-        <updated>2026-11-20T01:26:14.000Z</updated>
-        <summary type="html"><![CDATA[I Spent a Year Talking to Anthropic Employees. “I have found them surprisingly earnest in their dedication to making AI go well. But their concerns are also idiosyncratic and insular, often far removed from the concerns that most people hold about AI.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Read an extract from  Viva Negativa! The New Blockaders: The Noise Of Art And Nothing]]></title>
-        <id>https://www.thewire.co.uk/in-writing/book-extracts/read-an-extract-from-viva-negativa-the-new-blockaders-the-noise-of-art-and-nothing</id>
-        <link href="https://www.thewire.co.uk/in-writing/book-extracts/read-an-extract-from-viva-negativa-the-new-blockaders-the-noise-of-art-and-nothing"/>
-        <updated>2026-11-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[It’s common in biography for the sense of the person to become overwhelmed by their actions: the politician fades beneath crises and legislation; the general into a catalogue of battlefield decisions; the musician into the cycle of writing, recording and performing. Once set in motion, most lives worth writing of become dominated by a body of work with the human being whittled away to a delivery mechanism for its creation: “…A man takes a job and that job becomes what he is…You do a thing and that’s what you are…You get a job, you become the job,” as a character in Taxi Driver explains to Travis Bickle.
-
-
-    Attending two of TNB’s shows in 2012, Steve Cammack of Dieter Müh was confronted by “…Folk in Berlin and London insisting I was Richard Rupenus”. Daisuke Suzuki explains: “If someone …]]></summary>
-        <author>
-            <name>The Wire: Home</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Co-opted Transitions]]></title>
-        <id>https://disjunctionsmag.com/articles/co-opting-transitions</id>
-        <link href="https://disjunctionsmag.com/articles/co-opting-transitions"/>
-        <updated>2026-11-20T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Locking in our energy systems]]></summary>
-        <author>
-            <name>Disjunctions Magazine</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stock Photos of Muscular Men in Odd Places]]></title>
-        <id>https://kottke.org/26/11/stock-photos-of-muscular-men-in-odd-places</id>
-        <link href="https://kottke.org/26/11/stock-photos-of-muscular-men-in-odd-places"/>
-        <updated>2026-11-19T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Muscle Plus is a free stock photo site that features Japanese bodybuilders in unusual places and situations. From Tokyo Weekender:
-There are men declaring their love in the middle of a tea plantation, men frolicking among sunflowers and men who have been abandoned in cardboard boxes, sometimes in the woods, sometimes by the roadside. The last scenario has proved popular enough to warrant an entire category, sute macho, or “abandoned buff guy,” borrowing its premise from the stray kittens left in cardboard boxes by Japanese roadsides.
-
-	
-
-
-
-
-Some of the names are great too. These two are called “The person summoned from another world wasn’t a hero, but a muscular, disposable guy” and “A muscular man who can’t fall asleep in an unfamiliar bed”:
-
-
-
- 
-
-        
-         
-Tags: Japan · photography]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A visual exploration of 50,000 boat names, including...]]></title>
-        <id>https://kottke.org/26/11/0050033-a-visual-exploration-of-5</id>
-        <link href="https://kottke.org/26/11/0050033-a-visual-exploration-of-5"/>
-        <updated>2026-11-19T22:05:00.000Z</updated>
-        <summary type="html"><![CDATA[A visual exploration of 50,000 boat names, including Nauti-Boy, Port Folio, Afternoon Delight, Red October, Bilboat Baggins, Sea Slut II, Spirited Away, and Kessel Run.]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>
