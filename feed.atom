@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-18T23:20:10.850Z</updated>
+    <updated>2026-12-19T03:49:02.631Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
@@ -67,6 +67,34 @@ Two new plugins for Datasette Advent today:</p>
         <summary type="html"><![CDATA[Today’s work music, which I hadn’t heard in a while: IBM 1401, A User’s Manual by Jóhann Jóhannsson. Available on Spotify, Apple Music, Tidal, and elsewhere.]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-import-from-url 0.1a1]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"/>
+        <updated>2026-12-18T19:58:31.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1">datasette-import-from-url 0.1a1</a></p>
+        <p>The other of the two new plugins demonstrated in <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">today's advent video</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-open-data-search 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"/>
+        <updated>2026-12-18T19:54:46.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0">datasette-open-data-search 0.1a0</a></p>
+        <p>One of the two new plugins demonstrated in <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">today's advent video</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -143,6 +171,29 @@ I put a copy up on YouTube for easier embedding, etc. I know a few readers play 
 Tags: climate crisis · infoviz · NASA · video]]></summary>
         <author>
             <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-unsafe-root-for-all 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"/>
+        <updated>2026-12-18T15:33:37.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0">datasette-unsafe-root-for-all 0.1a0</a></p>
+        <p>A really simple Datasette plugin - here's the full implementation:</p>
+<pre><span class="pl-k">from</span> <span class="pl-s1">datasette</span> <span class="pl-k">import</span> <span class="pl-s1">hookimpl</span>
+
+<span class="pl-en">@<span class="pl-en">hookimpl</span></span>
+<span class="pl-k">def</span> <span class="pl-en">actor_from_request</span>():
+    <span class="pl-k">return</span> {<span class="pl-s">"id"</span>: <span class="pl-s">"root"</span>}</pre>
+
+<p>I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:</p>
+<pre><code>uvx --with datasette-unsafe-root-for-all datasette
+</code></pre>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/uv">uv</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
@@ -6243,70 +6294,6 @@ SELECT * FROM movie WHERE genre = 'Drama';
         <summary type="html"><![CDATA[Weird Little Apps is a website collecting, well, all of the neat little apps that people have been building lately.]]></summary>
         <author>
             <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Energy Tax of Living in a New Place]]></title>
-        <id>https://kottke.org/26/11/the-energy-tax-of-living-in-a-new-place</id>
-        <link href="https://kottke.org/26/11/the-energy-tax-of-living-in-a-new-place"/>
-        <updated>2026-11-19T15:26:00.000Z</updated>
-        <summary type="html"><![CDATA[Laura Serbest writing on Instagram:
-Before moving abroad, I was really independent. I loved socialising, visiting new places, trying new things. But over the past few years I’ve become so much more anxious and reserved, and I only just realised why.
-When you live somewhere familiar, life is second nature. You know the language, the systems, the culture, and the social expectations. You have routines, support and things are predictable.
-But when you live abroad, the energy required to participate in life increases. Socialising, going to appointments, buying a coffee, answering the phone. Everything requires so much more planning, energy and courage.
-When you’re already mentally exhausted, you have less energy for the things you want and should do. You avoid situations that feel difficult. Y…]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The science of glassblowing. “The constant stimuli of the...]]></title>
-        <id>https://kottke.org/26/11/0050013-the-science-of-glassblowi</id>
-        <link href="https://kottke.org/26/11/0050013-the-science-of-glassblowi"/>
-        <updated>2026-11-19T14:38:00.000Z</updated>
-        <summary type="html"><![CDATA[The science of glassblowing. “The constant stimuli of the glass studio may not seem anything like a sterile science lab, and yet glass artists need to accrue knowledge of physics and chemistry to achieve any kind of control with this dynamic material.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pluralistic: How to forfeit one of copyright's best labor policies (19 Nov 2026)]]></title>
-        <id>https://pluralistic.net/?p=13536</id>
-        <link href="https://pluralistic.net/2026/11/19/loan-out-companies/"/>
-        <updated>2026-11-19T14:10:14.000Z</updated>
-        <summary type="html"><![CDATA[Today's links How to forfeit one of copyright's best labor policies: Author beware, termination of transfer and loan-out companies don't mix! Hey look at this: Delights to delectate. Object permanence: History of interlibrary loan; Mike Pence v Hamilton; Snoopers' Charter is law; Teamsters transformed. Upcoming appearances: Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. How to forfeit one of copyright's best labor policies (permalink) There's a seeming paradox to copyright. For 50 years (starting with the 1976 Copyright Act) legislatures have monotonically expanded copyright, so that today, copyright lasts l…]]></summary>
-        <author>
-            <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[19nov26]]></title>
-        <id>https://warrenellis.ltd/?p=19384</id>
-        <link href="https://warrenellis.ltd/status/19nov26/"/>
-        <updated>2026-11-19T12:26:08.000Z</updated>
-        <summary type="html"><![CDATA[I’m a little bit off today, as the song goes, so I’m walking down to the Jazz Centre to see a gig shortly. I was…]]></summary>
-        <author>
-            <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The greatest gift guide of 2026 was inside you the whole time]]></title>
-        <id>https://www.blackbirdspyplane.com/p/the-greatest-gift-guide-of-2026-was</id>
-        <link href="https://www.blackbirdspyplane.com/p/the-greatest-gift-guide-of-2026-was"/>
-        <updated>2026-11-19T12:03:48.000Z</updated>
-        <summary type="html"><![CDATA[Small makers, vintage troves, independent shops & more in the G.I.F.T.S. Finale]]></summary>
-        <author>
-            <name>Blackbird Spyplane</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The G.I.F.T.S. List 2026 | Rare Gems]]></title>
-        <id>https://www.blackbirdspyplane.com/p/the-gifts-list-2026-rare-gems</id>
-        <link href="https://www.blackbirdspyplane.com/p/the-gifts-list-2026-rare-gems"/>
-        <updated>2026-11-19T11:50:36.000Z</updated>
-        <summary type="html"><![CDATA[Small makers, vintage troves & more in the Spyplane G.I.F.T.S. Week Finale]]></summary>
-        <author>
-            <name>Blackbird Spyplane</name>
         </author>
     </entry>
     <entry>

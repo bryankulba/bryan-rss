@@ -150,6 +150,48 @@ Tags: open-data, youtube, datasette, datasette-lite</p>
         </div>
       </div>
     </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-18T19:58:31.000Z">2026-12-18</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/" target="_blank" rel="noopener noreferrer">datasette-import-from-url 0.1a1</a>
+          </h2>
+          <p class="feed-item__desc">Release: datasette-import-from-url 0.1a1
+The other of the two new plugins demonstrated in today's advent video.
+Tags: datasette</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-18T19:54:46.000Z">2026-12-18</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/" target="_blank" rel="noopener noreferrer">datasette-open-data-search 0.1a0</a>
+          </h2>
+          <p class="feed-item__desc">Release: datasette-open-data-search 0.1a0
+One of the two new plugins demonstrated in today's advent video.
+Tags: datasette</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
     <article class="feed-item" data-article-id="https://kottke.org/26/12/0050192-a-wes-anderson-color-pale">
       <div class="feed-item__meta">
         <time class="feed-item__date" datetime="2026-12-18T19:20:00.000Z">2026-12-18</time>
@@ -278,6 +320,35 @@ Tags: climate crisis · infoviz · NASA · video</p>
         </div>
         <div class="feed-item__image-wrap">
           <img class="feed-item__image" src="https://i.ytimg.com/vi/6PTeVPZ_tc4/maxresdefault.jpg" alt="" loading="lazy">
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-18T15:33:37.000Z">2026-12-18</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" target="_blank" rel="noopener noreferrer">datasette-unsafe-root-for-all 0.1a0</a>
+          </h2>
+          <p class="feed-item__desc">Release: datasette-unsafe-root-for-all 0.1a0
+A really simple Datasette plugin - here's the full implementation:
+from datasette import hookimpl
+
+@hookimpl
+def actor_from_request():
+    return {"id": "root"}
+I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:
+uvx --with datasette-unsafe-root-for-all datasette
+
+Tags: datasette, uv</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
         </div>
       </div>
     </article>
@@ -10662,134 +10733,6 @@ Tags: mysql, postgresql, replication, scaling, wikipedia, ai-security-research</
         </div>
         <div class="feed-item__image-wrap">
           <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50017-16a57857.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/the-energy-tax-of-living-in-a-new-place">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-19T15:26:00.000Z">2026-11-19</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/the-energy-tax-of-living-in-a-new-place" target="_blank" rel="noopener noreferrer">The Energy Tax of Living in a New Place</a>
-          </h2>
-          <p class="feed-item__desc">Laura Serbest writing on Instagram:
-Before moving abroad, I was really independent. I loved socialising, visiting new places, trying new things. But over the past few years I’ve become so much more anxious and reserved, and I only just realised why.
-When you live somewhere familiar, life is second nature. You know the language, the systems, the culture, and the social expectations. You have routines, support and things are predictable.
-But when you live abroad, the energy required to participate in life increases. Socialising, going to appointments, buying a coffee, answering the phone. Everything requires so much more planning, energy and courage.
-When you’re already mentally exhausted, you have less energy for the things you want and should do. You avoid situations that feel difficult. Y…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/the-energy-tax-of-living-in-a-new-place" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/the-energy-tax-of-living-in-a-new-place">Mark read</button>
-            <span class="feed-item__reading-time">15 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://kottke.org/26/11/0050013-the-science-of-glassblowi">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-19T14:38:00.000Z">2026-11-19</time>
-        <span class="feed-item__source">kottke.org</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://kottke.org/26/11/0050013-the-science-of-glassblowi" target="_blank" rel="noopener noreferrer">The science of glassblowing. “The constant stimuli of the...</a>
-          </h2>
-          <p class="feed-item__desc">The science of glassblowing. “The constant stimuli of the glass studio may not seem anything like a sterile science lab, and yet glass artists need to accrue knowledge of physics and chemistry to achieve any kind of control with this dynamic material.”</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://kottke.org/26/11/0050013-the-science-of-glassblowi" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://kottke.org/26/11/0050013-the-science-of-glassblowi">Mark read</button>
-            <span class="feed-item__reading-time">3 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://kottke.org/images/unfurls/thumb-50013-c3b548b8.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://pluralistic.net/?p&#x3D;13536">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-19T14:10:14.000Z">2026-11-19</time>
-        <span class="feed-item__source">Pluralistic: Daily links from Cory Doctorow</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://pluralistic.net/2026/11/19/loan-out-companies/" target="_blank" rel="noopener noreferrer">Pluralistic: How to forfeit one of copyright&#x27;s best labor policies (19 Nov 2026)</a>
-          </h2>
-          <p class="feed-item__desc">Today's links How to forfeit one of copyright's best labor policies: Author beware, termination of transfer and loan-out companies don't mix! Hey look at this: Delights to delectate. Object permanence: History of interlibrary loan; Mike Pence v Hamilton; Snoopers' Charter is law; Teamsters transformed. Upcoming appearances: Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. How to forfeit one of copyright's best labor policies (permalink) There's a seeming paradox to copyright. For 50 years (starting with the 1976 Copyright Act) legislatures have monotonically expanded copyright, so that today, copyright lasts l…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://pluralistic.net/?p&#x3D;13536" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://pluralistic.net/?p&#x3D;13536">Mark read</button>
-            <span class="feed-item__reading-time">16 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://warrenellis.ltd/?p&#x3D;19384">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-19T12:26:08.000Z">2026-11-19</time>
-        <span class="feed-item__source">WARREN ELLIS LTD</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://warrenellis.ltd/status/19nov26/" target="_blank" rel="noopener noreferrer">19nov26</a>
-          </h2>
-          <p class="feed-item__desc">I’m a little bit off today, as the song goes, so I’m walking down to the Jazz Centre to see a gig shortly. I was…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://warrenellis.ltd/?p&#x3D;19384" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://warrenellis.ltd/?p&#x3D;19384">Mark read</button>
-            <span class="feed-item__reading-time">6 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://warrenellis.ltd/wp-content/uploads/2026/11/63444.jpg" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.blackbirdspyplane.com/p/the-greatest-gift-guide-of-2026-was">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-19T12:03:48.000Z">2026-11-19</time>
-        <span class="feed-item__source">Blackbird Spyplane | Unbeatable Recon | Style•Culture•Travel</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.blackbirdspyplane.com/p/the-greatest-gift-guide-of-2026-was" target="_blank" rel="noopener noreferrer">The greatest gift guide of 2026 was inside you the whole time</a>
-          </h2>
-          <p class="feed-item__desc">Small makers, vintage troves, independent shops & more in the G.I.F.T.S. Finale</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.blackbirdspyplane.com/p/the-greatest-gift-guide-of-2026-was" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.blackbirdspyplane.com/p/the-greatest-gift-guide-of-2026-was">Mark read</button>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://substackcdn.com/image/fetch/$s_!lTbe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57500add-53a3-4219-9d29-c488e6e33294_1432x960.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.blackbirdspyplane.com/p/the-gifts-list-2026-rare-gems">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-11-19T11:50:36.000Z">2026-11-19</time>
-        <span class="feed-item__source">Blackbird Spyplane | Unbeatable Recon | Style•Culture•Travel</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.blackbirdspyplane.com/p/the-gifts-list-2026-rare-gems" target="_blank" rel="noopener noreferrer">The G.I.F.T.S. List 2026 | Rare Gems</a>
-          </h2>
-          <p class="feed-item__desc">Small makers, vintage troves & more in the Spyplane G.I.F.T.S. Week Finale</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.blackbirdspyplane.com/p/the-gifts-list-2026-rare-gems" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.blackbirdspyplane.com/p/the-gifts-list-2026-rare-gems">Mark read</button>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://substackcdn.com/image/fetch/$s_!lTbe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57500add-53a3-4219-9d29-c488e6e33294_1432x960.png" alt="" loading="lazy">
         </div>
       </div>
     </article>
