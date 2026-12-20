@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-20T16:48:07.434Z</updated>
+    <updated>2026-12-20T23:02:35.727Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The <datasette-lite> Web Component (Datasette Advent Day 20)]]></title>
+        <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
+        <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"/>
+        <updated>2026-12-20T22:50:17.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=-UymVrp2UnA">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p>
+<a href="https://lite.datasette.io/">Datasette Lite</a> runs Datasette entirely in your web browser using Pyodide and WebAssembly - see <a href="https://datasette.io/videos/day-4-datasette-lite">this previous video</a> for more on how that works.</p>
+<p>Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a <a href="https://www.npmjs.com/package/datasette-lite">datasette-lite npm package</a> which turns Datasette Lite into a reusable Web Component - something you can install with <code>npm</code> or load directly from a CDN.</p>
+<p>The new <a href="https://lite.datasette.io/npm/">Datasette Lite Web Component configuration tool</a> provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from <a href="https://unpkg.com">UNPKG</a> and display your own data.</p>
+<p><lite-youtube videoid="-UymVrp2UnA" js-api="js-api"
+  title="The datasette-lite Web Component (Datasette Advent Day 20)"
+  playlabel="Play: The datasette-lite Web Component (Datasette Advent Day 20)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/web-components">web-components</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adobe Must Die]]></title>
+        <id>https://waxy.org/?p=51447</id>
+        <link href="https://www.youtube.com/watch?v=5Xhs11FMI0w"/>
+        <updated>2026-12-20T17:01:25.000Z</updated>
+        <summary type="html"><![CDATA[two years in the making, hbomberguy’s 4.5 hour video on Adobe’s predatory business practices
+#]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Puzzmoland]]></title>
+        <id>https://waxy.org/?p=51445</id>
+        <link href="https://www.puzzmo.com/land"/>
+        <updated>2026-12-20T16:57:51.000Z</updated>
+        <summary type="html"><![CDATA[Puzzmo expands on the success of (Not) Solitaire with a new achievement-heavy social FreeCell
+#]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[That Feeling In Your Chest: 20dec26]]></title>
         <id>https://warrenellis.ltd/?p=19543</id>

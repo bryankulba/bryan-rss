@@ -1929,6 +1929,26 @@
       "siteUrl": "https://waxy.org/",
       "articles": [
         {
+          "id": "https://waxy.org/?p=51447",
+          "author": "Andy Baio",
+          "description": "two years in the making, hbomberguy’s 4.5 hour video on Adobe’s predatory business practices\n#",
+          "link": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+          "publishedOn": "2026-12-20T17:01:25.000Z",
+          "wordCount": null,
+          "title": "Adobe Must Die",
+          "imageUrl": null
+        },
+        {
+          "id": "https://waxy.org/?p=51445",
+          "author": "Andy Baio",
+          "description": "Puzzmo expands on the success of (Not) Solitaire with a new achievement-heavy social FreeCell\n#",
+          "link": "https://www.puzzmo.com/land",
+          "publishedOn": "2026-12-20T16:57:51.000Z",
+          "wordCount": 2362,
+          "title": "Puzzmoland",
+          "imageUrl": "https://cdn.puzzmo.com/uploads/WELCOMETOPUZZMOLAND5.png"
+        },
+        {
           "id": "https://waxy.org/?p=51437",
           "author": "Andy Baio",
           "description": "lip reading is iffy, but it can solidly reconstruct handwriting and unshred documents\n#",
@@ -2765,6 +2785,16 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=-UymVrp2UnA\">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p>\n<a href=\"https://lite.datasette.io/\">Datasette Lite</a> runs Datasette entirely in your web browser using Pyodide and WebAssembly - see <a href=\"https://datasette.io/videos/day-4-datasette-lite\">this previous video</a> for more on how that works.</p>\n<p>Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a <a href=\"https://www.npmjs.com/package/datasette-lite\">datasette-lite npm package</a> which turns Datasette Lite into a reusable Web Component - something you can install with <code>npm</code> or load directly from a CDN.</p>\n<p>The new <a href=\"https://lite.datasette.io/npm/\">Datasette Lite Web Component configuration tool</a> provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from <a href=\"https://unpkg.com\">UNPKG</a> and display your own data.</p>\n<p><lite-youtube videoid=\"-UymVrp2UnA\" js-api=\"js-api\"\n  title=\"The datasette-lite Web Component (Datasette Advent Day 20)\"\n  playlabel=\"Play: The datasette-lite Web Component (Datasette Advent Day 20)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/web-components\">web-components</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "publishedOn": "2026-12-20T22:50:17.000Z",
+          "wordCount": 942,
+          "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "imageUrl": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg"
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
           "author": null,
