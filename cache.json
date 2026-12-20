@@ -44,16 +44,6 @@
           "wordCount": 2958,
           "title": "The end of extraction ⊗ Capturing the future",
           "imageUrl": "https://storage.ghost.io/c/9c/33/9c3313b3-19b7-419f-83c1-c17878d2302d/content/images/2026/11/Haeckel_Lichenes-crop.jpg"
-        },
-        {
-          "id": "6aff5b09d34fef00014fd16e",
-          "author": "Patrick Tanguay",
-          "description": "For more than a decade, various thinkers I respect have treated technology as a material with a grain. Recent pieces bring the idea to AI: Nick Foster on distortion, Eric Rodenbeck on model output as ink, Simone Rebaudengo on testing intelligence like wood, and Robin Sloan on software you ask for.",
-          "link": "https://sentiers.media/dispatch-ai-as-material/",
-          "publishedOn": "2026-11-20T11:00:00.000Z",
-          "wordCount": 2915,
-          "title": "Dispatch — AI as material",
-          "imageUrl": "https://storage.ghost.io/c/9c/33/9c3313b3-19b7-419f-83c1-c17878d2302d/content/images/2026/11/Cybernetic_study_of_feedback_loops_--ar_32_--v_7_c0bcbeb5-3fd4-4f71-b813-a23051ff6918_1-w.jpg"
         }
       ]
     },
@@ -371,6 +361,16 @@
       "feedUrl": "https://feeds.kottke.org/main",
       "siteUrl": "https://kottke.org/",
       "articles": [
+        {
+          "id": "https://kottke.org/26/12/this-is-a-hell-of-a-magazine-cover",
+          "author": null,
+          "description": "Chef’s kiss, no notes, 10/10, whatever you want to say. Great design work by Italian visual artist CAINO.\n\n \n\n        \n         \nTags: Caino · design · Donald Trump · Jeffrey Epstein · magazines · remix",
+          "link": "https://kottke.org/26/12/this-is-a-hell-of-a-magazine-cover",
+          "publishedOn": "2026-12-19T23:07:00.000Z",
+          "wordCount": 550,
+          "title": "This Is a Hell of a Magazine Cover",
+          "imageUrl": "http://kottke.org/images/posts/01/editor-1797721478-9d1b7d3b.jpg"
+        },
         {
           "id": "https://kottke.org/26/12/0050196-his-the-best-of-2026-post",
           "author": null,
@@ -1980,26 +1980,6 @@
           "wordCount": 708,
           "title": "The Buddhist A.I. Sect That Wants to Take Over Silicon...",
           "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-3dba24f8.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/the-rose-by-jay-defeo",
-          "author": null,
-          "description": "Jay DeFao’s The Rose is one of my favorite pieces at The Whitney (or anywhere really). The story of how this art world behemoth somehow survived to become of the jewels of American art is wild.\nFirst exhibited in 1969, The Rose was taken to the San Francisco Art Institute, where it was covered with plaster for support and protection, and finally stored behind the wall of a conference room. Legend grew about the painting, but it remained sealed until 1995, when Whitney curator Lisa Phillips had it excavated and restored by a team of conservators, who created a backing strong enough to support the heavy paint.\n\n\t\nAnother more entertaining look at the painting’s (sculpture’s?) journey.\n\n\n \n\n        \n         \nTags: art · Jay DeFeo · video",
-          "link": "https://kottke.org/26/11/the-rose-by-jay-defeo",
-          "publishedOn": "2026-11-20T14:48:00.000Z",
-          "wordCount": 804,
-          "title": "The Rose by Jay DeFeo",
-          "imageUrl": "https://i.ytimg.com/vi/BkHi-XqVS8U/maxresdefault.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/0050034-coo",
-          "author": null,
-          "description": "COO is Grand Theft Auto but with pigeons.",
-          "link": "https://kottke.org/26/11/0050034-coo",
-          "publishedOn": "2026-11-20T13:55:00.000Z",
-          "wordCount": 624,
-          "title": "COO is Grand Theft Auto but with pigeons.",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-new-1795071472-f6a5ab0d.jpg"
         }
       ]
     },
@@ -2835,6 +2815,16 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nA behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href=\"https://simonwillison.net/2021/Jul/28/baked-data/\">The Baked Data architectural pattern</a> and the <a href=\"https://github.com/simonw/datasette.io\">simonw/datasette.io</a> repository on GitHub.</p>\n<p><lite-youtube videoid=\"g3VUzwIihqU\" js-api=\"js-api\"\n  title=\"How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n  playlabel=\"Play: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/baked-data\">baked-data</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "publishedOn": "2026-12-19T23:56:01.000Z",
+          "wordCount": 894,
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "imageUrl": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg"
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
           "author": null,
@@ -4061,16 +4051,6 @@
           "wordCount": 3564,
           "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
           "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Social.jpg"
-        },
-        {
-          "id": "https://www.quantamagazine.org/?p=169214",
-          "author": "Ben Brubaker",
-          "description": "When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame.            \nThe post Network Researchers Nail Down Theory of ‘Perfect Resilience’ first appeared on Quanta Magazine",
-          "link": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-          "publishedOn": "2026-11-20T14:50:41.000Z",
-          "wordCount": 3003,
-          "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
-          "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/11/net-resilience-cr.DVDP-Social.jpg"
         }
       ]
     },
