@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-20T09:54:28.272Z</updated>
+    <updated>2026-12-20T16:48:07.434Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[That Feeling In Your Chest: 20dec26]]></title>
+        <id>https://warrenellis.ltd/?p=19543</id>
+        <link href="https://warrenellis.ltd/status/that-feeling-in-your-chest-20dec26/"/>
+        <updated>2026-12-20T11:46:06.000Z</updated>
+        <summary type="html"><![CDATA[There is still nothing like a live music experience. That feeling in your chest. It fills you up. The last Orbital Operations of 2026 is…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What happened to Silicon Valley? ⊗ War thinking produces war-shaped futures]]></title>
+        <id>6b270fc20774950001b73e5b</id>
+        <link href="https://sentiers.media/what-happened-to-silicon-valley-war-thinking-produces-war-shaped-futures-no-430/"/>
+        <updated>2026-12-20T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[No.430 — Futures of Journalism ⊗ AI is destroying the job market, in the dumbest way possible ⊗ Himalayan homes stay toasty without heaters ⊗ 192 places to read, watch, listen, and learn for free]]></summary>
+        <author>
+            <name>Patrick Tanguay</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)]]></title>
         <id>https://simonwillison.net/2026/Dec/19/datasette-io/</id>
