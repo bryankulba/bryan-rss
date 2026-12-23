@@ -362,6 +362,36 @@
       "siteUrl": "https://kottke.org/",
       "articles": [
         {
+          "id": "https://kottke.org/26/12/0050207-techno-firma",
+          "author": null,
+          "description": "Techno Firma is an interactive immersive sculpture that reimagines Godfrey Reggio’s 1982 film Koyaanisqatsi; it was created by an AI model trained on Reggio’s work. “We must use the fire of the medium of technology in order to question it.”",
+          "link": "https://kottke.org/26/12/0050207-techno-firma",
+          "publishedOn": "2026-12-22T21:20:00.000Z",
+          "wordCount": 742,
+          "title": "Techno Firma is an interactive immersive sculpture that...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-new-1797958301-21ac8bf6.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/vince-guaraldi-the-man-behind-the-music-of-peanuts",
+          "author": null,
+          "description": "YouTuber Matt Draper made a nice 10-minute video profile of Vince Guaraldi, the jazz man who gave musical life to the Peanuts gang in the 60s, most notably for A Charlie Brown Christmas (IMO, some of the best holiday music ever).\nJazz is meant to embrace improvisation, and Guaraldi reportedly allowed for plenty of it when scoring the Charlie Brown specials, simply asking director Bill Melendez how long each piece of music should be and then largely improvising what was needed. But Guaraldi also knew how to keep listeners hooked. Creating something catchy and iconic without treading over the dialogue and emotions of characters is a tricky balance, especially for improvisational jazz scoring. With his signature piano front and center in most of his work on the specials and the film, Guaraldi’s Peanuts scores are most often backed by simple drums and bass, leading to very sparse yet memorable songs that are grounded in the Latin jazz approach.\nBut there’s something incredibly special about the way Guaraldi’s music blends with the dialogue of Charlie and his friends, reflecting Schulz’s spirit of seeing childhood through a more mature, world-weary lens. Most fans of the Peanuts specials know that young children, and not professional adult actors, were used to voice each of the characters, with many of them having to be fed each line of dialogue as they spoke in the recording studio. The result is a very sweet, almost staccato rhythm to the way many of the characters speak their lines.\n\n\t\n(via open culture)\n\n \n\n        \n         \nTags: Matt Draper · music · peanuts · TV · video · Vince Guaraldi",
+          "link": "https://kottke.org/26/12/vince-guaraldi-the-man-behind-the-music-of-peanuts",
+          "publishedOn": "2026-12-22T20:10:00.000Z",
+          "wordCount": 1018,
+          "title": "Vince Guaraldi, The Man Behind the Music of Peanuts",
+          "imageUrl": "https://i.ytimg.com/vi/i9mnL6QGebs/maxresdefault.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/0050209-not-a-chick-flick---a-ski",
+          "author": null,
+          "description": "Not a Chick Flick - A Ski Movie With The Next Generation of Freeride Women in Jackson Hole. My kids have skied w/ these young women & girls for many years…great to see them in this film! (PS. Freeride is set to debut at the Olympics in 2030 — you may see some of these women there!)",
+          "link": "https://kottke.org/26/12/0050209-not-a-chick-flick---a-ski",
+          "publishedOn": "2026-12-22T18:55:00.000Z",
+          "wordCount": 784,
+          "title": "Not a Chick Flick - A Ski Movie With The Next Generation...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50209-4afdc4d2.jpg"
+        },
+        {
           "id": "https://kottke.org/26/12/dj-shadow-performs-entroducing-with-the-bbc-symphony-orchestra",
           "author": null,
           "description": "This is just so so so great: for one of his stops on his 30th anniversary tour for Entroducing…, DJ Shadow performed the album live with the BBC Symphony Orchestra. They posted a clip of the show, a performance of Organ Donor — oh man, I would have loved to have seen this in person. Here are two more clips posted by audience members…I’m sure they’ll get yanked down soonish.\n\n\nThe rest of us will get to listen/watch as some point soon:\nHear the full Endtroducing at 30 album performance with Huw Stephens on BBC Radio 6 Music on Christmas Eve at 4pm, or listen back on BBC Sounds: https://www.bbc.co.uk/programmes/m0035k6n\nAnd watch the full performance on BBC iPlayer in the New Year.\n\n\t\nFiring up the VPN now…\n\n \n\n        \n         \nTags: BBC · DJ Shadow · music · remix · video",
@@ -2029,6 +2059,16 @@
       "siteUrl": "https://waxy.org/",
       "articles": [
         {
+          "id": "https://waxy.org/?p=51455",
+          "author": "Andy Baio",
+          "description": "explore 10^252 rooms stuffed full of furniture\nMetaFilter #",
+          "link": "https://kentaosborn.com/hotel-of-babel/",
+          "publishedOn": "2026-12-22T21:13:54.000Z",
+          "wordCount": 2795,
+          "title": "The Hotel of Babel",
+          "imageUrl": null
+        },
+        {
           "id": "https://waxy.org/?p=51453",
           "author": "Andy Baio",
           "description": "he quit Friday after his “part-time” rural carrier job turned into grueling 60-70 hour workweeks\n#",
@@ -2930,6 +2970,36 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>",
+          "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "publishedOn": "2026-12-22T23:57:20.000Z",
+          "wordCount": 783,
+          "title": "datasette-export-database 0.3a3",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p>\n        <blockquote>\n<ul>\n<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "publishedOn": "2026-12-22T23:53:09.000Z",
+          "wordCount": 765,
+          "title": "llm-anthropic 0.32",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+          "author": null,
+          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p>\n<p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+          "publishedOn": "2026-12-22T23:49:26.000Z",
+          "wordCount": 810,
+          "title": "asgi-gzip 0.4",
+          "imageUrl": null
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
           "author": null,

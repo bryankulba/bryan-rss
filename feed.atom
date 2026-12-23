@@ -2,10 +2,111 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-22T18:44:50.787Z</updated>
+    <updated>2026-12-23T00:08:49.027Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[datasette-export-database 0.3a3]]></title>
+        <id>https://simonwillison.net/2026/Dec/22/datasette-export-database/</id>
+        <link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/"/>
+        <updated>2026-12-22T23:57:20.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-export-database/releases/tag/0.3a3">datasette-export-database 0.3a3</a></p>
+        <blockquote>
+<ul>
+<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href="https://github.com/datasette/datasette-export-database/issues/8">#8</a></li>
+</ul>
+</blockquote>
+<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[llm-anthropic 0.32]]></title>
+        <id>https://simonwillison.net/2026/Dec/22/llm-anthropic/</id>
+        <link href="https://simonwillison.net/2026/Dec/22/llm-anthropic/"/>
+        <updated>2026-12-22T23:53:09.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/llm-anthropic/releases/tag/0.32">llm-anthropic 0.32</a></p>
+        <blockquote>
+<ul>
+<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href="https://github.com/simonw/llm-anthropic/issue/110">#110</a></li>
+</ul>
+</blockquote>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/claude">claude</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[asgi-gzip 0.4]]></title>
+        <id>https://simonwillison.net/2026/Dec/22/asgi-gzip/</id>
+        <link href="https://simonwillison.net/2026/Dec/22/asgi-gzip/"/>
+        <updated>2026-12-22T23:49:26.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/asgi-gzip/releases/tag/0.4">asgi-gzip 0.4</a></p>
+        <p>My <a href="https://github.com/simonw/asgi-gzip">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href="https://simonwillison.net/2022/Apr/28/issue-on-changes/">a scraping technique</a> to alert me to changes in that library.</p>
+<p>This release catches up to <a href="https://github.com/simonw/asgi-gzip/issues/9">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/starlette">starlette</a>, <a href="https://simonwillison.net/tags/gzip">gzip</a>, <a href="https://simonwillison.net/tags/asgi">asgi</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Techno Firma is an interactive immersive sculpture that...]]></title>
+        <id>https://kottke.org/26/12/0050207-techno-firma</id>
+        <link href="https://kottke.org/26/12/0050207-techno-firma"/>
+        <updated>2026-12-22T21:20:00.000Z</updated>
+        <summary type="html"><![CDATA[Techno Firma is an interactive immersive sculpture that reimagines Godfrey Reggio’s 1982 film Koyaanisqatsi; it was created by an AI model trained on Reggio’s work. “We must use the fire of the medium of technology in order to question it.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Hotel of Babel]]></title>
+        <id>https://waxy.org/?p=51455</id>
+        <link href="https://kentaosborn.com/hotel-of-babel/"/>
+        <updated>2026-12-22T21:13:54.000Z</updated>
+        <summary type="html"><![CDATA[explore 10^252 rooms stuffed full of furniture
+MetaFilter #]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vince Guaraldi, The Man Behind the Music of Peanuts]]></title>
+        <id>https://kottke.org/26/12/vince-guaraldi-the-man-behind-the-music-of-peanuts</id>
+        <link href="https://kottke.org/26/12/vince-guaraldi-the-man-behind-the-music-of-peanuts"/>
+        <updated>2026-12-22T20:10:00.000Z</updated>
+        <summary type="html"><![CDATA[YouTuber Matt Draper made a nice 10-minute video profile of Vince Guaraldi, the jazz man who gave musical life to the Peanuts gang in the 60s, most notably for A Charlie Brown Christmas (IMO, some of the best holiday music ever).
+Jazz is meant to embrace improvisation, and Guaraldi reportedly allowed for plenty of it when scoring the Charlie Brown specials, simply asking director Bill Melendez how long each piece of music should be and then largely improvising what was needed. But Guaraldi also knew how to keep listeners hooked. Creating something catchy and iconic without treading over the dialogue and emotions of characters is a tricky balance, especially for improvisational jazz scoring. With his signature piano front and center in most of his work on the specials and the film, Guaraldi’s Peanuts scores are most often backed by simple drums and bass, leading to very sparse yet memorable songs that are grounded in the Latin jazz approach.
+But there’s something incredibly special about the way Guaraldi’s music blends with the dialogue of Charlie and his friends, reflecting Schulz’s spirit of seeing childhood through a more mature, world-weary lens. Most fans of the Peanuts specials know that young children, and not professional adult actors, were used to voice each of the characters, with many of them having to be fed each line of dialogue as they spoke in the recording studio. The result is a very sweet, almost staccato rhythm to the way many of the characters speak their lines.
+
+	
+(via open culture)
+
+ 
+
+        
+         
+Tags: Matt Draper · music · peanuts · TV · video · Vince Guaraldi]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Not a Chick Flick - A Ski Movie With The Next Generation...]]></title>
+        <id>https://kottke.org/26/12/0050209-not-a-chick-flick---a-ski</id>
+        <link href="https://kottke.org/26/12/0050209-not-a-chick-flick---a-ski"/>
+        <updated>2026-12-22T18:55:00.000Z</updated>
+        <summary type="html"><![CDATA[Not a Chick Flick - A Ski Movie With The Next Generation of Freeride Women in Jackson Hole. My kids have skied w/ these young women & girls for many years…great to see them in this film! (PS. Freeride is set to debut at the Olympics in 2030 — you may see some of these women there!)]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[DJ Shadow Performs Entroducing… With the BBC Symphony Orchestra]]></title>
         <id>https://kottke.org/26/12/dj-shadow-performs-entroducing-with-the-bbc-symphony-orchestra</id>
