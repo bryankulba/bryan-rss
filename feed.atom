@@ -2,10 +2,72 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-23T11:09:21.592Z</updated>
+    <updated>2026-12-23T18:38:50.439Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[As an em-dash (and parenthetical and footnoting and...]]></title>
+        <id>https://kottke.org/26/12/0050217-this-tracks</id>
+        <link href="https://kottke.org/26/12/0050217-this-tracks"/>
+        <updated>2026-12-23T18:36:00.000Z</updated>
+        <summary type="html"><![CDATA[As an em-dash (and parenthetical and footnoting and ellipsis) person, this tracks: “non-em dash people write to be read, while em dash people write to be heard (i.e., to be read the way they speak)”.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[All’ve It by Matt Moberg]]></title>
+        <id>https://kottke.org/26/12/allve-it-by-matt-moberg</id>
+        <link href="https://kottke.org/26/12/allve-it-by-matt-moberg"/>
+        <updated>2026-12-23T17:18:00.000Z</updated>
+        <summary type="html"><![CDATA[Earlier this year, artist Matt Moberg published a poem called All’ve It (mirror). Here’s how it starts:
+I think every human being
+eventually has a moment
+where they are standing outside in sweatpants
+that have lost the will to be pants,
+holding a trash bag, a divorce, a parking ticket,
+or some other receipt from the universe
+that says, “surprise, this too is part of it.”
+And then the sky bruises purple.
+And the air touches your face
+like it knows your whole story.
+And suddenly you realize:
+all the real is actually unreal.
+
+	
+Moberg is selling an illustrated version of the book on his website as well. (thx, krystal)
+
+ 
+
+        
+         
+Tags: Matt Moberg · poetry]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[26 Lists That Explain 2026, featuring contributions from...]]></title>
+        <id>https://kottke.org/26/12/0050214-26-lists-that-explain-202</id>
+        <link href="https://kottke.org/26/12/0050214-26-lists-that-explain-202"/>
+        <updated>2026-12-23T16:22:28.000Z</updated>
+        <summary type="html"><![CDATA[26 Lists That Explain 2026, featuring contributions from Tressie McMillan Cottom, Astra Taylor, Osita Nwanevu, Anand Giridharadas, and M. Gessen.]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Year Mathematics Changed Forever]]></title>
+        <id>https://www.quantamagazine.org/?p=170255</id>
+        <link href="https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"/>
+        <updated>2026-12-23T15:18:59.000Z</updated>
+        <summary type="html"><![CDATA[This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.             
+The post The Year Mathematics Changed Forever first appeared on Quanta Magazine]]></summary>
+        <author>
+            <name>Emily Buder</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Quoting Boris Cherny]]></title>
         <id>https://simonwillison.net/2026/Dec/23/boris-cherny/</id>
@@ -6106,106 +6168,6 @@ Here's an interesting case-study in using GPT-6.2 Astra for historical research,
         <summary type="html"><![CDATA[You can now find the introductory essay of my Iain M Banks re-read project at the Ancillary Review of Books.]]></summary>
         <author>
             <name>PGR</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-charts 0.2a1]]></title>
-        <id>https://simonwillison.net/2026/Nov/24/datasette-charts-2/</id>
-        <link href="https://simonwillison.net/2026/Nov/24/datasette-charts-2/"/>
-        <updated>2026-11-24T06:07:19.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-charts/releases/tag/0.2a1">datasette-charts 0.2a1</a></p>
-        <blockquote>
-<p>Minor UI improvements:</p>
-<ul>
-<li>Collapsing the <strong>suggested charts</strong> section now leaves the chart visible.</li>
-<li>Following a link to a chart opens it with the suggestions collapsed for that visit.</li>
-<li>On table pages the panel now sits below the "4,235 rows where country = CHN" line.</li>
-<li>The "Data" table under each chart has been replaced by <strong>Copy TSV</strong> and <strong>Copy CSV</strong> buttons.</li>
-<li>Removed the "Chart this data" item from the table, view and query action menus.</li>
-<li>More space between lines in chart tooltips.</li>
-</ul>
-</blockquote>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/visualization">visualization</a>, <a href="https://simonwillison.net/tags/datasette-charts">datasette-charts</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-charts 0.2a0]]></title>
-        <id>https://simonwillison.net/2026/Nov/24/datasette-charts/</id>
-        <link href="https://simonwillison.net/2026/Nov/24/datasette-charts/"/>
-        <updated>2026-11-24T04:24:29.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-charts/releases/tag/0.2a0">datasette-charts 0.2a0</a></p>
-        <p>I introduced this new charting plugin for Datasette <a href="https://simonwillison.net/2026/Nov/23/datasette-charts/">yesterday</a>. Today it's gained integration with <a href="https://agent.datasette.io/">Datasette Agent</a>, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools.</p>
-<p>Here's a demo video, recorded on <a href="https://agent.datasette.io/">agent.datasette.io</a>  where you can sign in with GitHub to try the plugin yourself:</p>
-<figure>
-  <video controls playsinline preload="none"
-         width="1440" height="1080"
-         style="max-width: 100%; height: auto"
-         poster="https://static.simonwillison.net/static/cors-allow/2026/datasette-charts-agent-demo.webp"
-         aria-label="Demo of the Datasette charts agent (silent screen recording)"
-         aria-describedby="charts-demo-desc">
-    <source src="https://static.simonwillison.net/static/cors-allow/2026/datasette-charts-agent-demo.mp4" type="video/mp4">
-    <a href="https://static.simonwillison.net/static/cors-allow/2026/datasette-charts-agent-demo.mp4">Download the video (MP4)</a>
-  </video>
-  <figcaption id="charts-demo-desc" style="margin-top: 1em">
-    I prompt Datasette Agent to "Use #stats to show sqlite-utils downloads over time as a chart" - where typing "#stats" opens a table search box. It shows me a chart inline in the chat, and when I click "Open in the chart builder" it opens the chart in a panel along with the table page. I use the table page to switch to a chart of "datasette", then when I ask the agent "what does the chart show?" it notices that I changed the content in the panel and describes the new Datasette chart to me.
-  </figcaption>
-</figure>
-
-<p>Here's <a href="https://gist.github.com/simonw/12646fcc72dddae3d4ac04b496c20af2">a Markdown export</a> of the chat from the video.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/visualization">visualization</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-agent 0.7a1]]></title>
-        <id>https://simonwillison.net/2026/Nov/24/datasette-agent/</id>
-        <link href="https://simonwillison.net/2026/Nov/24/datasette-agent/"/>
-        <updated>2026-11-24T03:45:57.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-agent/releases/tag/0.7a1">datasette-agent 0.7a1</a></p>
-        <p>I small improvement to <a href="https://agent.datasette.io/">Datasette Agent</a>: chat sessions can open an iframe side panel, and that panel can then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state.</p>
-<p>I built this in order to fix some bugs with the much more exciting <a href="https://simonwillison.net/2026/Nov/24/datasette-charts/">datasette-charts 0.2a0 release</a>.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GLM-5.4: Toward Generalized Coding with Our First Loop Transformer]]></title>
-        <id>https://simonwillison.net/2026/Nov/23/glm-54/</id>
-        <link href="https://simonwillison.net/2026/Nov/23/glm-54/"/>
-        <updated>2026-11-23T23:40:49.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://z.ai/blog/glm-5.4">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a></strong></p>
-GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this:</p>
-<blockquote>
-<p>In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count.</p>
-</blockquote>
-<p>This is the second mention of looped transformers I've seen in the past week - the first was <a href="https://thinkingmachines.ai/news/inkling-2-mini/">Inkling 2 Mini</a> from Thinking Machines Lab on November 20th, who said:</p>
-<blockquote>
-<p>Inkling 2 Mini is a looped transformer, running the middle layers of the model three times for every token. This allows the model to apply more reasoning and reach the right answer with fewer tokens, especially on tasks such as agentic coding that depend on reasoning quality.</p>
-</blockquote>
-<p>GLM 5.4 is not (yet?) available as open weights. I tried it out using the Z.ai API, for which I had to sign up for their <a href="https://docs.z.ai/devpack/overview">Coding Plan subscription</a> because 5.4 cannot currently be accessed through the regular API.</p>
-<p>It turns out both coding plan and regular API share the same OpenAI-compatible Responses API (at <code>https://api.z.ai/api/v1</code>), and the API key for the coding plan worked with that and gave me access to the new model.</p>
-<p>I built a <a href="https://github.com/simonw/llm-glm">llm-glm plugin</a>, then realized that <a href="https://github.com/irthomasthomas/llm-zai">llm-zai</a> by Tommy Hughes already exists! I've shipped mine purely because <code>llm-zai</code> doesn't yet support the new model, but I'll likely retire mine once that plugin catches up.</p>
-<p>Here are <a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Fae838c5a6837ca0a602c180c07ac0887">pelicans for GLM-5.4</a> on low, high, and max. This is the max one:</p>
-<p><img alt="It's not great to be honest - the pelican is recognizable, but the bicycle frame has a funny front bar connection post and doesn't look like it would steer." src="https://static.simonwillison.net/static/2026/glm-5.4-max.webp" /></p>
-<p>I realized I never ran pelicans for GLM-5.3, so <a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F8826d1366dcc98783c7cbc593f6a6e77">here those are</a> for the same effort levels. They look similar in quality to 5.4.</p>
-<p>It's interesting how <a href="https://simonwillison.net/2026/Apr/7/glm-51/">GLM 5.1</a> and <a href="https://simonwillison.net/2026/Jun/17/glm-52/#excellent-pelican-disappointing-opossum">GLM 5.2</a> produced radically different pelicans from other models. The pelicans for 5.3 and 5.4 are much more comparable to those I get from OpenAI or Anthropic models - the previous generations had their own distinctive look.</p>
-<p>I made a <a href="https://static.simonwillison.net/static/2026/glm-pelican-comparison.html">comparison grid</a> showing the four generations of GLM pelicans all in one place. The style transition between 5.2 and 5.3 is pretty stark.</p>
-<p><img alt="The 5.4 and 5.3 pelicans look similar at all three levels. The 5.2 one is on a cyberpunk bicycle. The 5.1 is much more colorful and animated." src="https://static.simonwillison.net/static/2026/glm-family-4.webp" />
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle">pelican-riding-a-bicycle</a>, <a href="https://simonwillison.net/tags/llm-release">llm-release</a>, <a href="https://simonwillison.net/tags/ai-in-china">ai-in-china</a>, <a href="https://simonwillison.net/tags/glm">glm</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
