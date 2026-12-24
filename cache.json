@@ -257,16 +257,6 @@
           "wordCount": 4929,
           "title": "Dragoncatcher: Public service announcement (November 2026)",
           "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
-        },
-        {
-          "id": "https://www.robinsloan.com/lab/intellectual-telescopes/",
-          "author": null,
-          "description": "<p>More analogies. <a href=\"https://www.robinsloan.com/lab/intellectual-telescopes/\">Read here.</a></p>",
-          "link": "https://www.robinsloan.com/lab/intellectual-telescopes/",
-          "publishedOn": "2026-11-25T07:00:00.000Z",
-          "wordCount": 5132,
-          "title": "Dragoncatcher: Intellectual telescopes",
-          "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
         }
       ]
     },
@@ -381,6 +371,16 @@
       "feedUrl": "https://feeds.kottke.org/main",
       "siteUrl": "https://kottke.org/",
       "articles": [
+        {
+          "id": "https://kottke.org/26/12/0050212-writing-about-food-and-hu",
+          "author": null,
+          "description": "Ed Simon, writing about writing about food and hunger: “‘A filled stomach expels refined thoughts,’ wrote Saint Gregory in the fourth-century, but he never had a Chicago hot dog.”",
+          "link": "https://kottke.org/26/12/0050212-writing-about-food-and-hu",
+          "publishedOn": "2026-12-24T18:58:00.000Z",
+          "wordCount": 852,
+          "title": "Ed Simon, writing about writing about food and hunger:...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50212-0dfd5996.jpg"
+        },
         {
           "id": "https://kottke.org/26/12/0050216-a-trio-of-nyt-reporters-i",
           "author": null,
@@ -2919,6 +2919,16 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>\n<p><lite-youtube videoid=\"Vv4sgzu250g\" js-api=\"js-api\"\n  title=\"Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n  playlabel=\"Play: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "publishedOn": "2026-12-24T22:58:15.000Z",
+          "wordCount": 894,
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "imageUrl": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg"
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
           "author": null,

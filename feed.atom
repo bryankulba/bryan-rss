@@ -2,10 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-24T18:17:02.014Z</updated>
+    <updated>2026-12-24T23:54:14.638Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)]]></title>
+        <id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id>
+        <link href="https://simonwillison.net/2026/Dec/24/dbshare-town/"/>
+        <updated>2026-12-24T22:58:15.000Z</updated>
+        <summary type="html"><![CDATA[<p><strong><a href="https://datasette.io/videos/day-24-dbshare-town">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>
+<a href="https://dbshare.town/">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href="https://atproto.com/">AT Protocol</a> that backs Bluesky.</p>
+<p>In today's <a href="https://simonwillison.net/series/advent-2026/">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>
+<p><lite-youtube videoid="Vv4sgzu250g" js-api="js-api"
+  title="Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)"
+  playlabel="Play: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/alex-garcia">alex-garcia</a>, <a href="https://simonwillison.net/tags/bluesky">bluesky</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ed Simon, writing about writing about food and hunger:...]]></title>
+        <id>https://kottke.org/26/12/0050212-writing-about-food-and-hu</id>
+        <link href="https://kottke.org/26/12/0050212-writing-about-food-and-hu"/>
+        <updated>2026-12-24T18:58:00.000Z</updated>
+        <summary type="html"><![CDATA[Ed Simon, writing about writing about food and hunger: “‘A filled stomach expels refined thoughts,’ wrote Saint Gregory in the fourth-century, but he never had a Chicago hot dog.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[A trio of NYT reporters investigated “de-extinction”...]]></title>
         <id>https://kottke.org/26/12/0050216-a-trio-of-nyt-reporters-i</id>
@@ -6092,16 +6121,6 @@ The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter firs
         <summary type="html"><![CDATA[Today's links New York vs auto-enshittification: A blueprint for states to fix Congress's mistake. Hey look at this: Delights to delectate. Object permanence: Homebrew DRM; HTML v regexp; Tesla-financial complex; Spain v Wall St landlords; "Cooking in Maximum Security." Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal, Sheffield. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. New York vs auto-enshittification (permalink) As of February 27, 2027, it will be illegal for companies in New York to charge car-owners a subscription fee or an upcharge for any software feature that runs on hardware already installed in their car. It's a bold – if imperfect – dise…]]></summary>
         <author>
             <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dragoncatcher: Intellectual telescopes]]></title>
-        <id>https://www.robinsloan.com/lab/intellectual-telescopes/</id>
-        <link href="https://www.robinsloan.com/lab/intellectual-telescopes/"/>
-        <updated>2026-11-25T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>More analogies. <a href="https://www.robinsloan.com/lab/intellectual-telescopes/">Read here.</a></p>]]></summary>
-        <author>
-            <name>Robin Sloan</name>
         </author>
     </entry>
     <entry>
