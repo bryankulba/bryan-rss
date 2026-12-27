@@ -372,6 +372,16 @@
       "siteUrl": "https://kottke.org/",
       "articles": [
         {
+          "id": "https://kottke.org/26/12/0050221-dont-use-your-phone-speak",
+          "author": null,
+          "description": "Don’t Use Your Phone Speakers in Public. “We’re living through a new peak of public discourtesy, in which mercilessly unmuted speakerphones barrage our ears with calls, videos, games and music.”",
+          "link": "https://kottke.org/26/12/0050221-dont-use-your-phone-speak",
+          "publishedOn": "2026-12-27T15:44:00.000Z",
+          "wordCount": 996,
+          "title": "Don’t Use Your Phone Speakers in Public. “We’re living...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-50221-0e01016e.jpg"
+        },
+        {
           "id": "https://kottke.org/26/12/0050212-writing-about-food-and-hu",
           "author": null,
           "description": "Ed Simon, writing about writing about food and hunger: “‘A filled stomach expels refined thoughts,’ wrote Saint Gregory in the fourth-century, but he never had a Chicago hot dog.”",
@@ -1970,26 +1980,6 @@
           "wordCount": 937,
           "title": "Amazing Interview With Pedro Pascal",
           "imageUrl": "https://i.ytimg.com/vi/2udmcgt7sKQ/maxresdefault.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/watch-transformers-the-movie-1986-for-free-this-weekend",
-          "author": null,
-          "description": "Just for this weekend, you can watch the 1986 animated classic Transformers: The Movie for free on YouTube, starting tonight at 8pm ET. The showing also includes a 2026 short film based on the movie called Optimus Prime: Awakening.\nTransformers: The Movie was stacked with voice talent: Eric Idle, Judd Nelson, Leonard Nimoy, Casey Kasem, Robert Stack, and even Orson Welles, in his final film role. The movie didn’t do very well at the box office, but over time it’s become a bit of a cult classic. (via tim carmody)\n\n \n\n        \n         \nTags: movies · transformers · video",
-          "link": "https://kottke.org/26/11/watch-transformers-the-movie-1986-for-free-this-weekend",
-          "publishedOn": "2026-11-27T18:00:00.000Z",
-          "wordCount": 745,
-          "title": "Watch Transformers: The Movie (1986) for Free This Weekend",
-          "imageUrl": "https://i.ytimg.com/vi/-XToMWLJEIg/maxresdefault.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/0050070-behind-the-scenes-teaser-",
-          "author": null,
-          "description": "Bit of a combo behind-the-scenes / teaser trailer for The Lord of the Rings: The Hunt for Gollum. From the comments: “I’m inclined to believe that Andy Serkis is just another of Smeagol’s personalities.”",
-          "link": "https://kottke.org/26/11/0050070-behind-the-scenes-teaser-",
-          "publishedOn": "2026-11-27T16:16:00.000Z",
-          "wordCount": 785,
-          "title": "Bit of a combo behind-the-scenes / teaser trailer for The...",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-50070-74af8bcf.jpg"
         }
       ]
     },
@@ -2488,6 +2478,22 @@
       "siteUrl": "https://www.blackbirdspyplane.com",
       "articles": [
         {
+          "id": "https://www.blackbirdspyplane.com/p/new-you-meets-old-you",
+          "author": "Blackbird Spyplane",
+          "description": "Garment phobias overcome, chumpiness avoided, and more",
+          "link": "https://www.blackbirdspyplane.com/p/new-you-meets-old-you",
+          "publishedOn": "2026-12-27T13:31:49.000Z",
+          "wordCount": null,
+          "title": "“New you” meets “old you”",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!oBIN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c0758ba-6f36-4b5f-a524-a8f1d7b64d04_1381x1424.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!oBIN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c0758ba-6f36-4b5f-a524-a8f1d7b64d04_1381x1424.png"
+        },
+        {
           "id": "https://www.blackbirdspyplane.com/p/what-if-your-clothes-never-touched",
           "author": "Blackbird Spyplane",
           "description": "Richard Brody the beloved intellectual swag lord on ideal fits, clearance-rack sauce, involuntary style, and more",
@@ -2793,6 +2799,36 @@
       "feedUrl": "https://simonwillison.net/atom/everything/",
       "siteUrl": "http://simonwillison.net/",
       "articles": [
+        {
+          "id": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site\">Lobste.rs</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/git\">git</a>, <a href=\"https://simonwillison.net/tags/open-source\">open-source</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "publishedOn": "2026-12-27T12:25:25.000Z",
+          "wordCount": 813,
+          "title": "Publishing Git repos with a static site generator",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "author": null,
+          "description": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>\n<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p>\n<blockquote>\n<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]</p>\n<p>The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.</p>\n<p>Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.</p>\n<p>And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.</p>\n</blockquote>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/armin-ronacher\">armin-ronacher</a>, <a href=\"https://simonwillison.net/tags/open-source\">open-source</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "publishedOn": "2026-12-27T11:54:04.000Z",
+          "wordCount": 1041,
+          "title": "Endings and Beginnings",
+          "imageUrl": null
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "author": null,
+          "description": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>\n<p>Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/technical-debt\">technical-debt</a>, <a href=\"https://simonwillison.net/tags/hacker-news\">hacker-news</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+          "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "publishedOn": "2026-12-27T10:05:56.000Z",
+          "wordCount": 886,
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "imageUrl": null
+        },
         {
           "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
           "author": null,
@@ -3722,26 +3758,6 @@
           "wordCount": 811,
           "title": "datasette-charts-pie 0.1a0",
           "imageUrl": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/sunburst.png"
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-          "author": null,
-          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p>\n        <p>After some extensive prototyping, I added three new chart types to Datasette Charts:</p>\n<ul>\n<li><a href=\"https://charts.datasette.io/gallery/#calendar_heatmap\">Calendar heatmaps</a>, where density of dates over a year is represented as a heatmap calendar.</li>\n<li><a href=\"https://charts.datasette.io/gallery/#box_plot\">Box plots</a>, capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values.</li>\n<li><a href=\"https://charts.datasette.io/gallery/#active_count\">Active over time</a>, which detects <code>start</code>/<code>end</code> date pairs and uses them to determine how many records were active during different time periods.</li>\n</ul>\n<p>Here's <a href=\"https://lite.datasette.io/?install=datasette-charts#/content/releases%23chart=%7B%22v%22%3A1%2C%22type%22%3A%22calendar_heatmap%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22published_at%22%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22years%22%3A%223%22%7D%7D\">a calendar heat map demo</a> in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem.</p>\n<p><img alt=\"Calendar heatmap chart titled &quot;Rows per day of published_at&quot;. A legend labeled &quot;Rows&quot; shows a color scale from pale blue to dark navy, marked 0, 5 and 10. Month labels run across the top: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec. Three year-long grids are stacked, labeled 2026, 2025 and 2024, each with one column per week and seven rows for days of the week, labeled Mon, Wed, Fri. Gray squares are days with no rows; blue squares get darker as the count rises. 2026 has activity scattered fairly evenly through the year, ending in late November. 2025 is busy from January to May, almost empty from June to mid-October, then has the single darkest square in the chart in late October followed by a dense cluster in November. 2024 is busiest of all from January to May, with sparser activity through the rest of the year.\" src=\"https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/visualization\">visualization</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-          "publishedOn": "2026-11-28T02:50:55.000Z",
-          "wordCount": 847,
-          "title": "datasette-charts 0.5a0",
-          "imageUrl": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp"
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-          "author": null,
-          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p>\n        <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.</p>\n<p>I've also added a website for the plugin, at <a href=\"https://charts.datasette.io/\">charts.datasette.io</a>. The new website includes a <a href=\"https://charts.datasette.io/docs/plugins/\">tutorial for plugin authors</a>, and <a href=\"https://charts.datasette.io/gallery/\">a gallery</a> showing all of the core charts and annotations, each one linking to an interactive demo on <a href=\"https://lite.datasette.io/\">Datasette Lite</a>.</p>\n<p><img alt=\"Screenshot of a documentation page section showing a two-by-two grid of cards, each with a chart screenshot, a heading, a description, a link and a collapsed disclosure. Heading: &quot;Annotations&quot;. Intro text: &quot;Notes drawn on a chart: lines, shaded ranges, callouts and text. They are part of the chart's spec, so they are kept in the link to the chart. Documentation for annotations.&quot; where &quot;Documentation for annotations&quot; is a link. Card 1: an area line chart titled &quot;Rows per quarter of published_at&quot;, y-axis labelled &quot;↑ Rows&quot; with ticks 0, 20, 40, 60, 80, 100, 120, 140, 160 and x-axis ticks 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, with a vertical dashed line just before 2023 labelled &quot;Datasette 1.0a0&quot;; the line peaks near 150 in mid 2020 and near 138 in early 2023. Caption &quot;SCREENSHOT&quot;. Heading &quot;A line at an x value&quot;. Text &quot;A dashed line across the chart at a date, here the day of a release.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;. Card 2: a stacked bar chart titled &quot;Rows per year of upload_time by packagetype&quot;, legend &quot;bdist_wheel&quot; (blue) and &quot;sdist&quot; (orange), y-axis labelled &quot;↑ Rows&quot; with ticks 0, 100, 200, 300, 400, 500, 600 and x-axis ticks 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, with a solid red horizontal line at 500 labelled &quot;500 uploads a year&quot;; the bars for 2020, 2021 and 2023 rise above the line. Caption &quot;SCREENSHOT&quot;. Heading &quot;A line at a y value&quot;. Text &quot;A reference line at a value, drawn solid and in red.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;. Card 3: a blue histogram titled &quot;Distribution of latitude&quot;, y-axis labelled &quot;↑ Rows&quot; with ticks 0, 1,000, 2,000, 3,000, 4,000, 5,000, 6,000, 7,000, 8,000 and x-axis labelled &quot;latitude →&quot; with ticks −80, −60, −40, −20, 0, 20, 40, 60, with a grey shaded band from roughly −23 to 23 labelled &quot;The tropics&quot;; the tallest bar is just above 7,000 at around 40. Caption &quot;SCREENSHOT&quot;. Heading &quot;A shaded range&quot;. Text &quot;A band between two x values, on a histogram.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;. Card 4: a scatter plot of blue dots titled &quot;generation_gwh_2017 against capacity_mw&quot;, y-axis labelled &quot;↑ generation_gwh_2017&quot; with ticks 0, 5,000, 10,000, 15,000, 20,000, 25,000, 30,000, 35,000, 40,000 and x-axis labelled &quot;capacity_mw →&quot; with ticks 0, 1,000, 2,000, 3,000, 4,000, 5,000, showing an upward trend, with one black dot at the far right near 5,400 capacity and 31,000 generation joined by a short line to the label &quot;Gravelines, France&quot;. Caption &quot;SCREENSHOT&quot;. Heading &quot;A callout on a point&quot;. Text &quot;A dot on one data point with a line to its label. On a scatter plot the callout gives both x and y.&quot; Link &quot;Try this demo yourself&quot;. Disclosure &quot;▶ Chart spec&quot;.\" src=\"https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-charts\">datasette-charts</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-          "publishedOn": "2026-11-27T23:57:17.000Z",
-          "wordCount": 869,
-          "title": "datasette-charts 0.4a0",
-          "imageUrl": null
         }
       ]
     },
@@ -3758,16 +3774,6 @@
           "publishedOn": "2026-12-21T11:50:47.000Z",
           "wordCount": 5203,
           "title": "Where Have All the (Good) Pull Requests Gone?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.bunniestudios.com/blog/?p=7636",
-          "author": "bunnie",
-          "description": "Formlabs has recently launched the Form Studio 1. I’ve had fun tearing down every new generation of their printers. I am pleased to continue that tradition, and to share the joy of learning by taking apart someone else’s product. Financial interest disclosure: Formlabs provided me with the printer for this teardown, with no contingencies on […]",
-          "link": "https://www.bunniestudios.com/blog/2026/formlabs-form-studio-1-teardown/",
-          "publishedOn": "2026-11-27T05:37:00.000Z",
-          "wordCount": 5188,
-          "title": "Formlabs Form Studio 1 Teardown",
           "imageUrl": null
         }
       ]
