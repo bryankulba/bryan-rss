@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-27T23:28:40.100Z</updated>
+    <updated>2026-12-28T04:43:26.367Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[“When you picture Anthropic, you should picture a company...]]></title>
+        <id>https://kottke.org/26/12/0050224-trying-to-wrangle-a-10x-l</id>
+        <link href="https://kottke.org/26/12/0050224-trying-to-wrangle-a-10x-l"/>
+        <updated>2026-12-28T00:18:00.000Z</updated>
+        <summary type="html"><![CDATA[“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Boris Cherny: “There are three distinct eras of software...]]></title>
+        <id>https://kottke.org/26/12/0050223-boris-cherny</id>
+        <link href="https://kottke.org/26/12/0050223-boris-cherny"/>
+        <updated>2026-12-27T23:26:00.000Z</updated>
+        <summary type="html"><![CDATA[Boris Cherny: “There are three distinct eras of software programming: 1. Machine code and assembly (1948–1957), 2. High level languages (1957–2024), 3. Prompting AI (2024–present).”]]></summary>
+        <author>
+            <name>kottke.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Make Groups]]></title>
         <id>https://waxy.org/?p=51465</id>
@@ -5739,16 +5759,6 @@ Tags: interviews · Lulu Garcia-Navarro · Pedro Pascal]]></summary>
         <p>Tags: <a href="https://simonwillison.net/tags/design">design</a>, <a href="https://simonwillison.net/tags/svg">svg</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/openai">openai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/gemini">gemini</a>, <a href="https://simonwillison.net/tags/text-to-image">text-to-image</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pluralistic: Stop hitting yourself (28 Nov 2026)]]></title>
-        <id>https://pluralistic.net/?p=13574</id>
-        <link href="https://pluralistic.net/2026/11/28/power-player/"/>
-        <updated>2026-11-28T13:15:44.000Z</updated>
-        <summary type="html"><![CDATA[Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at this: Delights to delectate. Object permanence: "Ghost Map"; Political material banned from Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts of interest; Cops target reporters at Standing Rock; Normie diffusion and technophilia. Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. Stop hitting yourself (permalink) Galbraith famously called conservatism "the search for a superior moral justification for selfishness"; he could just as easily have called it, "the search for a p…]]></summary>
-        <author>
-            <name>Cory Doctorow</name>
         </author>
     </entry>
     <entry>
