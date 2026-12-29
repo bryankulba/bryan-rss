@@ -336,6 +336,26 @@
       "siteUrl": "https://kottke.org/",
       "articles": [
         {
+          "id": "https://kottke.org/26/12/0050228-our-50-most-popular-recip",
+          "author": null,
+          "description": "NYT Cooking: Our 50 Most Popular Recipes of 2026, including creamy Tuscan chicken, spinach egg bites, and creamy cottage cheese basil pasta.",
+          "link": "https://kottke.org/26/12/0050228-our-50-most-popular-recip",
+          "publishedOn": "2026-12-29T18:30:00.000Z",
+          "wordCount": 802,
+          "title": "NYT Cooking: Our 50 Most Popular Recipes of 2026,...",
+          "imageUrl": "https://kottke.org/images/unfurls/thumb-preview-326fd7b2.jpg"
+        },
+        {
+          "id": "https://kottke.org/26/12/slow-week",
+          "author": null,
+          "description": "Hey folks, just a short note to let you know that the site is going to be pretty light this week. I’m spending some time with my family over the holidays. I’ll be back full force the first week of January.\nIn the meantime, did you do anything fun/interesting/weird for the holidays? Read/watch/listen to anything good?\n\n \n\n        \n         \nTags: kottke.org",
+          "link": "https://kottke.org/26/12/slow-week",
+          "publishedOn": "2026-12-29T14:30:00.000Z",
+          "wordCount": 1534,
+          "title": "Slow Week",
+          "imageUrl": ""
+        },
+        {
           "id": "https://kottke.org/26/12/0050230-shellvetica",
           "author": null,
           "description": "“Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.”",
@@ -1994,16 +2014,6 @@
           "wordCount": 1214,
           "title": "I loved seeing the actors who played the four young boys...",
           "imageUrl": "https://kottke.org/images/unfurls/thumb-new-1795910536-5aa699da.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/11/amazing-interview-with-pedro-pascal",
-          "author": null,
-          "description": "Lulu Garcia-Navarro interviewed actor Pedro Pascal for The Interview podcast. As Garcia-Navarro notes, Pascal is very generous and open throughout the conversation. From the transcript:\nI do feel kind of helpless against that sometimes. I also feel very, very grateful. I have such an incredibly rich life. All four of my siblings, we are close, we are thriving. But there’s still perplexity for me over how I navigate the very early conditions that have authored how I live inside my body. Maybe there’s way more therapy than I realize in playing parts. So in a safe environment, you can work out the grief of your own daughter dying in your arms or getting a chance to play a character who is just as nomadic as you are.\n\n\t\nAnd a closing note from Garcia-Navarro in the comments:\nThere are some things that happened before and after the interview that I think show the kind of person Pedro Pascal is which I’d like to share. \n1. He went to the NYT museum (small space with artifacts) while he was waiting for the interview to start. He’s curious and engaged. He wants to understand the world around him. \n2. We started the interview in Spanish and he was so game to see where I was going. Lots of famous people are understandably very guarded. He wasn’t. \n3. We got into some heavy stuff (because of some personal connections in my life to his). After the interview he went to collect himself in the bathroom and when he came out he asked our producer if I was okay.\nInterviews are snapshots of people. My aim is always to try and get beneath the persona to the person. I think we did that in this conversation.\n\n\t\nIt’s really worth a listen/read if you have the opportunity.\n\n \n\n        \n         \nTags: interviews · Lulu Garcia-Navarro · Pedro Pascal",
-          "link": "https://kottke.org/26/11/amazing-interview-with-pedro-pascal",
-          "publishedOn": "2026-11-29T19:25:00.000Z",
-          "wordCount": 937,
-          "title": "Amazing Interview With Pedro Pascal",
-          "imageUrl": "https://i.ytimg.com/vi/2udmcgt7sKQ/maxresdefault.jpg"
         }
       ]
     },
@@ -2511,6 +2521,22 @@
       "feedUrl": "https://www.blackbirdspyplane.com/feed",
       "siteUrl": "https://www.blackbirdspyplane.com",
       "articles": [
+        {
+          "id": "https://www.blackbirdspyplane.com/p/the-year-in-style",
+          "author": "Blackbird Spyplane",
+          "description": "Swag excellence… and sauceless folly",
+          "link": "https://www.blackbirdspyplane.com/p/the-year-in-style",
+          "publishedOn": "2026-12-29T12:02:27.000Z",
+          "wordCount": null,
+          "title": "The year in style",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!iEmw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0f0e96b-7f6b-4489-9f20-3f69f5919ba8_1980x2944.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!iEmw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0f0e96b-7f6b-4489-9f20-3f69f5919ba8_1980x2944.png"
+        },
         {
           "id": "https://www.blackbirdspyplane.com/p/new-you-meets-old-you",
           "author": "Blackbird Spyplane",
@@ -3752,26 +3778,6 @@
           "wordCount": 811,
           "title": "Week Progress",
           "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "author": null,
-          "description": "<p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p>\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>\n<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>\n<blockquote>\n<p>There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>\n<p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.</p>\n</blockquote>\n<p>We covered a whole lot of ground in the episode. Here's <a href=\"https://www.youtube.com/watch?v=izuAcwXLDso\">the YouTube version</a>:</p>\n<p><lite-youtube videoid=\"izuAcwXLDso\" js-api=\"js-api\"\n  title=\"Coding is solved: Now what do we do?\"\n  playlabel=\"Play: Coding is solved: Now what do we do?\"\n> </lite-youtube></p>\n\n<p>Here's a Claude-assisted index of other interesting topics we covered:</p>\n<ul>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=437s\">7:17</a> AI mania</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=660s\">11:00</a> The game that got fun overnight</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=873s\">14:33</a> Maybe robots don't need world models</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1035s\">17:15</a> Finding the beep in the box</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1358s\">22:38</a> Advice for building a game: Three.js, mobile-friendly, and Robot Love</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1694s\">28:14</a> The default moat is gone</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2058s\">34:18</a> Deep Blue: it doesn't get easier, you just get faster</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2230s\">37:10</a> The job is management now</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2426s\">40:26</a> Has any career been upended this quickly?</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2539s\">42:19</a> Mathematicians are having it worse</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2673s\">44:33</a> OpenAI accidentally hacking Hugging Face</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2965s\">49:25</a> The million fridges problem</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3179s\">52:59</a> The Challenger disaster that didn't happen: prompt injection</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3478s\">57:58</a> Predictions for 2027: speed</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3669s\">1:01:09</a> Recursive self-improvement is already happening</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3889s\">1:04:49</a> Agents don't have agency</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3992s\">1:06:32</a> Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe)</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=4099s\">1:08:19</a> Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=4208s\">1:10:08</a> Prediction check: kākāpō will have an outstanding breeding season (spectacular)</li>\n</ul>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/prompt-injection\">prompt-injection</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/deep-blue\">deep-blue</a>, <a href=\"https://simonwillison.net/tags/november-2025-inflection\">november-2025-inflection</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-          "publishedOn": "2026-11-29T23:58:09.000Z",
-          "wordCount": 1193,
-          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-          "imageUrl": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
-        },
-        {
-          "id": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-          "author": null,
-          "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p>\n        <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqlite-utils</a>, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a>, <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a></p>",
-          "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-          "publishedOn": "2026-11-29T22:28:22.000Z",
-          "wordCount": 794,
-          "title": "sqlite-utils 4.2.2",
-          "imageUrl": null
         }
       ]
     },
@@ -3780,6 +3786,26 @@
       "feedUrl": "https://www.bunniestudios.com/blog/?feed=rss2",
       "siteUrl": "https://www.bunniestudios.com/blog",
       "articles": [
+        {
+          "id": "https://www.bunniestudios.com/blog/?p=7669",
+          "author": "bunnie",
+          "description": "The Ware for December 2026 is shown below. I left the “IBM” references in because removing those would necessitate cropping out the distinctive blue cams that are also uniquely IBM. So – there’s a free starting hint for everyone. I found this ware interesting in part because it dates from this strange era where CPUs […]",
+          "link": "https://www.bunniestudios.com/blog/2026/name-that-ware-december-2026/",
+          "publishedOn": "2026-12-29T19:00:00.000Z",
+          "wordCount": 1247,
+          "title": "Name that Ware, December 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.bunniestudios.com/blog/?p=7674",
+          "author": "bunnie",
+          "description": "The Ware from November 2026 is a DFI MF-3000 (REV D). RN was extremely close, to the point where I had to do a bit of research to figure out if the “PB” prefix was materially different compared to the MF-3000. Unfortunately, I couldn’t find a photo of a board with the part number PBMF-3000 […]",
+          "link": "https://www.bunniestudios.com/blog/2026/winner-name-that-ware-november-2026/",
+          "publishedOn": "2026-12-29T18:48:20.000Z",
+          "wordCount": 1120,
+          "title": "Winner, Name that Ware November 2026",
+          "imageUrl": null
+        },
         {
           "id": "https://www.bunniestudios.com/blog/?p=7656",
           "author": "bunnie",
