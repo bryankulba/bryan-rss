@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-30T11:32:14.892Z</updated>
+    <updated>2026-12-30T19:00:47.036Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Quoting Helen Toner]]></title>
+        <id>https://simonwillison.net/2026/Dec/30/helen-toner/</id>
+        <link href="https://simonwillison.net/2026/Dec/30/helen-toner/"/>
+        <updated>2026-12-30T12:44:22.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote cite="https://twitter.com/hlntnr/status/2138042531569188966"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote>
+<p class="cite">&mdash; <a href="https://twitter.com/hlntnr/status/2138042531569188966">Helen Toner</a>, responding to Google's frustratingly vague announcement <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/ai-ethics">ai-ethics</a>, <a href="https://simonwillison.net/tags/gemini">gemini</a>, <a href="https://simonwillison.net/tags/google">google</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The year in culture]]></title>
+        <id>https://www.blackbirdspyplane.com/p/the-year-in-culture</id>
+        <link href="https://www.blackbirdspyplane.com/p/the-year-in-culture"/>
+        <updated>2026-12-30T12:02:26.000Z</updated>
+        <summary type="html"><![CDATA[New masterpieces, old slappers ... and some stinkers]]></summary>
+        <author>
+            <name>Blackbird Spyplane</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Jarvis]]></title>
         <id>https://simonwillison.net/2026/Dec/30/jarvis/</id>
@@ -32,6 +55,22 @@
     <p>Tags: <a href="https://simonwillison.net/tags/ai-assisted-programming">ai-assisted-programming</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></summary>
         <author>
             <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[RIDGELINE] A Colossus Complete]]></title>
+        <id>https://craigmod.com/ridgeline/240/</id>
+        <link href="https://craigmod.com/ridgeline/240/"/>
+        <updated>2026-12-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ridgeline subscribers —
+I’m Craig Mod and it’s the end of the year and I’m sneaking in a sneaky little Ridgeline before the calendar clicks over.
+
+	The Paragon family
+  
+
+What a thing! Wow. Wow. Thank you to everyone who signed up and sent in nice messages / notes / responses to SHŌWA㍼COLOSSUS — my Kyūshū jazz kissa tour. This pop-up was, by far, the most intense project I’ve ever done — in terms of writing intensity and also in terms of ground covered.]]></summary>
+        <author>
+            <name>Craig Mod</name>
         </author>
     </entry>
     <entry>
@@ -5746,22 +5785,6 @@ Huge new feature for AT Protocol, the open protocol standard and network used by
         <summary type="html"><![CDATA[My brain finally switched on yesterday. Unhelpfully, it did that at 10pm, and I finished filling the back quarter of a notebook at around 1230am.…]]></summary>
         <author>
             <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette 1.0a45]]></title>
-        <id>https://simonwillison.net/2026/Dec/1/datasette/</id>
-        <link href="https://simonwillison.net/2026/Dec/1/datasette/"/>
-        <updated>2026-12-01T00:04:32.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/1.0a45">datasette 1.0a45</a></p>
-        <p>This alpha introduces a major new feature: <strong>many-to-many relationship</strong> display and editing across both tables and row pages.</p>
-<p>The <a href="https://docs.datasette.io/en/latest/many_to_many.html">documentation</a> has details and screenshots, or you can watch a demo video <a href="https://github.com/simonw/datasette/pull/3133">in the PR for the new feature</a>. Here's what it looks like on a table:</p>
-<p><img alt="A movies table in Datasette. A column headed &quot;people via movie_actors&quot; shows each movie's actors as pills split in two, such as &quot;Sigourney Weaver | Ripley&quot;, and a column headed &quot;genres via movie_genres&quot; shows plain pills such as &quot;Science fiction&quot;." src="https://docs.datasette.io/en/latest/_images/many-to-many-table.webp" /></p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
         </author>
     </entry>
     <entry>
