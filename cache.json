@@ -113,6 +113,16 @@
       "siteUrl": "https://www.robinsloan.com/",
       "articles": [
         {
+          "id": "https://www.robinsloan.com/lab/better-suite/",
+          "author": null,
+          "description": "<p>Professional tools. <a href=\"https://www.robinsloan.com/lab/better-suite/\">Read here.</a></p>",
+          "link": "https://www.robinsloan.com/lab/better-suite/",
+          "publishedOn": "2026-12-31T11:00:00.000Z",
+          "wordCount": 5014,
+          "title": "Dragoncatcher: A better suite",
+          "imageUrl": "https://www.robinsloan.com/img/moonbound-top-crop-v2.jpg"
+        },
+        {
           "id": "https://www.robinsloan.com/lab/evals-are-impossible/",
           "author": null,
           "description": "<p>Adversarial understanding. <a href=\"https://www.robinsloan.com/lab/evals-are-impossible/\">Read here.</a></p>",
@@ -1861,26 +1871,6 @@
           "wordCount": 1755,
           "title": "The Many Worlds theory maybe not so far-fetched....",
           "imageUrl": "https://kottke.org/images/unfurls/thumb-50058-6c36e154.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/12/0050087-the-best-thing-to-do-with",
-          "author": null,
-          "description": "The Best Thing to Do With a Relative Who Has Alzheimer’s. “This joint undertaking gave us a new way to connect. It allowed me to provide help without hovering. It gave him agency in the caretaking.”",
-          "link": "https://kottke.org/26/12/0050087-the-best-thing-to-do-with",
-          "publishedOn": "2026-12-02T00:42:00.000Z",
-          "wordCount": 731,
-          "title": "The Best Thing to Do With a Relative Who Has Alzheimer’s....",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-50087-796f469a.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/12/0050078-pantones-color-of-the-yea",
-          "author": null,
-          "description": "Pantone’s color of the year for 2027 is called “Aqua Splash”. It’s a turquoise-y color reminiscent of Tiffany Blue. “It lacks generational oomph. It says nothing about anxiety, or gender, or even beauty. It’s just nice.”",
-          "link": "https://kottke.org/26/12/0050078-pantones-color-of-the-yea",
-          "publishedOn": "2026-12-01T23:55:00.000Z",
-          "wordCount": 922,
-          "title": "Pantone’s color of the year for 2027 is called “Aqua...",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-50078-70a8d008.jpg"
         }
       ]
     },
@@ -2558,6 +2548,16 @@
       "feedUrl": "https://craigmod.com/index.xml",
       "siteUrl": "https://craigmod.com/",
       "articles": [
+        {
+          "id": "https://craigmod.com/roden/121/",
+          "author": "Craig Mod",
+          "description": "Roden Readers —\nHello! It is ending. The year. We’re online. We’re always online. Online is where we live. (Except for when we’re offline.) It’s cloudy outside here in Tokyo — which is rare. It’s never cloudy on the 31st or 1st, and in fact it may even rain tomorrow. Which is … I can’t remember the last time it rained on the 1st. I usually try to do a big walk across the city / down a peninsula on the 1st and drink bad coffee at Denny’s. Maybe this year I’ll have to nudge it to the 2nd.",
+          "link": "https://craigmod.com/roden/121/",
+          "publishedOn": "2026-12-31T00:00:00.000Z",
+          "wordCount": 2797,
+          "title": "[RODEN] Goodbye 2026, Building Audiences in 2027",
+          "imageUrl": null
+        },
         {
           "id": "https://craigmod.com/ridgeline/240/",
           "author": "Craig Mod",
@@ -3601,16 +3601,6 @@
           "wordCount": 939,
           "title": "datasette 1.0a47",
           "imageUrl": "https://static.simonwillison.net/static/2026/column-drag-drop.webp"
-        },
-        {
-          "id": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-          "author": null,
-          "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>\nMy open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p>\n<p><lite-youtube videoid=\"_M0VqicJWqA\" js-api=\"js-api\"\n  title=\"Large CSV imports in Datasette (Datasette Advent Day 1)\"\n  playlabel=\"Play: Large CSV imports in Datasette (Datasette Advent Day 1)\"\n> </lite-youtube></p>\n\n<p>Today's covers a feature that I just landed in <a href=\"https://docs.datasette.io/en/latest/changelog.html#a46-2026-12-01\">Datasette 1.0a46</a> a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.</p>\n<p>In the video I import 26,000 rows of <a href=\"https://www.inaturalist.org/home\">iNaturalist</a> observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/csv\">csv</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/inaturalist\">inaturalist</a></p>",
-          "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-          "publishedOn": "2026-12-01T23:59:01.000Z",
-          "wordCount": 919,
-          "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-          "imageUrl": null
         }
       ]
     },
@@ -3935,16 +3925,6 @@
           "wordCount": 6414,
           "title": "Speech That Speaks Through “Me”",
           "imageUrl": "https://disjunctionsmag.com/_astro/annunciation-st-anne.D8q9KBrJ.jpg"
-        },
-        {
-          "id": "https://disjunctionsmag.com/articles/capitalising-on-catastrophe",
-          "author": null,
-          "description": "The infrastructure and ideology of technofascism",
-          "link": "https://disjunctionsmag.com/articles/capitalising-on-catastrophe",
-          "publishedOn": "2026-12-02T00:00:00.000Z",
-          "wordCount": 5395,
-          "title": "Capitalising on Catastrophe",
-          "imageUrl": "https://disjunctionsmag.com/_astro/village-carnival.vY_-UGAC.jpg"
         }
       ]
     }

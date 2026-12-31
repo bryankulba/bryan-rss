@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2026-12-31T11:55:06.179Z</updated>
+    <updated>2026-12-31T19:29:43.464Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Dragoncatcher: A better suite]]></title>
+        <id>https://www.robinsloan.com/lab/better-suite/</id>
+        <link href="https://www.robinsloan.com/lab/better-suite/"/>
+        <updated>2026-12-31T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>Professional tools. <a href="https://www.robinsloan.com/lab/better-suite/">Read here.</a></p>]]></summary>
+        <author>
+            <name>Robin Sloan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[RODEN] Goodbye 2026, Building Audiences in 2027]]></title>
+        <id>https://craigmod.com/roden/121/</id>
+        <link href="https://craigmod.com/roden/121/"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Roden Readers —
+Hello! It is ending. The year. We’re online. We’re always online. Online is where we live. (Except for when we’re offline.) It’s cloudy outside here in Tokyo — which is rare. It’s never cloudy on the 31st or 1st, and in fact it may even rain tomorrow. Which is … I can’t remember the last time it rained on the 1st. I usually try to do a big walk across the city / down a peninsula on the 1st and drink bad coffee at Denny’s. Maybe this year I’ll have to nudge it to the 2nd.]]></summary>
+        <author>
+            <name>Craig Mod</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Quoting Helen Toner]]></title>
         <id>https://simonwillison.net/2026/Dec/30/helen-toner/</id>
@@ -5574,57 +5595,6 @@ The post With a Counterexample, Mathematicians Show That It’s an Unfair World 
         <summary type="html"><![CDATA[Today's links Every book I reviewed in 2026: A shorter list than usual, to my lasting regret. Hey look at this: Delights to delectate. Object permanence: Time Cube; Steve Albini v RIAA; V&A drops reproduction fees; Egyptian port workers refuse to handle tear-gas; Little Printer; Bandwidth hogs aren't; "Moving House"; Twitter buys company that hacked the Arab Spring; Virtual toilets; Waverley Type-Writer; Edgar Bronfman, pirate; Fox, pirates; MPAA, pirates; Dutch anti-pirates, pirates; MPAA, fraudsters; Sprint pre-loaded malware; Huge Croation anti-corruption data-set; Chase exec admits fraud; Kids synthesize $2 version of Shkreli's $750 antimalarial; Trump loves torture; Fintech is a scam; Ireland's Facebook regulator can't criticize Facebook. Upcoming appearances: Oxford, Santa Barbara, M…]]></summary>
         <author>
             <name>Cory Doctorow</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Best Thing to Do With a Relative Who Has Alzheimer’s....]]></title>
-        <id>https://kottke.org/26/12/0050087-the-best-thing-to-do-with</id>
-        <link href="https://kottke.org/26/12/0050087-the-best-thing-to-do-with"/>
-        <updated>2026-12-02T00:42:00.000Z</updated>
-        <summary type="html"><![CDATA[The Best Thing to Do With a Relative Who Has Alzheimer’s. “This joint undertaking gave us a new way to connect. It allowed me to provide help without hovering. It gave him agency in the caretaking.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Capitalising on Catastrophe]]></title>
-        <id>https://disjunctionsmag.com/articles/capitalising-on-catastrophe</id>
-        <link href="https://disjunctionsmag.com/articles/capitalising-on-catastrophe"/>
-        <updated>2026-12-02T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The infrastructure and ideology of technofascism]]></summary>
-        <author>
-            <name>Disjunctions Magazine</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Large CSV imports in Datasette (Datasette Advent Day 1)]]></title>
-        <id>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</id>
-        <link href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"/>
-        <updated>2026-12-01T23:59:01.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=_M0VqicJWqA">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>
-My open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p>
-<p><lite-youtube videoid="_M0VqicJWqA" js-api="js-api"
-  title="Large CSV imports in Datasette (Datasette Advent Day 1)"
-  playlabel="Play: Large CSV imports in Datasette (Datasette Advent Day 1)"
-> </lite-youtube></p>
-
-<p>Today's covers a feature that I just landed in <a href="https://docs.datasette.io/en/latest/changelog.html#a46-2026-12-01">Datasette 1.0a46</a> a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.</p>
-<p>In the video I import 26,000 rows of <a href="https://www.inaturalist.org/home">iNaturalist</a> observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/csv">csv</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/inaturalist">inaturalist</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pantone’s color of the year for 2027 is called “Aqua...]]></title>
-        <id>https://kottke.org/26/12/0050078-pantones-color-of-the-yea</id>
-        <link href="https://kottke.org/26/12/0050078-pantones-color-of-the-yea"/>
-        <updated>2026-12-01T23:55:00.000Z</updated>
-        <summary type="html"><![CDATA[Pantone’s color of the year for 2027 is called “Aqua Splash”. It’s a turquoise-y color reminiscent of Tiffany Blue. “It lacks generational oomph. It says nothing about anxiety, or gender, or even beauty. It’s just nice.”]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>
