@@ -322,7 +322,24 @@
       "title": "Squishy Computer",
       "feedUrl": "https://subconscious.substack.com/feed",
       "siteUrl": "https://newsletter.squishy.computer",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://newsletter.squishy.computer/p/the-year-of-agi",
+          "author": "Gordon Brander",
+          "description": "Taking stock of what has already happened",
+          "link": "https://newsletter.squishy.computer/p/the-year-of-agi",
+          "publishedOn": "2026-12-29T13:41:41.000Z",
+          "wordCount": null,
+          "title": "The year of AGI",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!21tX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8068549-6dba-419b-81ef-15c85889dbc7_3088x4808.jpeg",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!21tX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8068549-6dba-419b-81ef-15c85889dbc7_3088x4808.jpeg"
+        }
+      ]
     },
     {
       "title": "We Are the Mutants",
@@ -2361,16 +2378,6 @@
           "wordCount": 1866,
           "title": "2dec26",
           "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/12/Screenshot-2026-11-30-at-14.12.03.png"
-        },
-        {
-          "id": "https://warrenellis.ltd/?p=19430",
-          "author": "Warren Ellis",
-          "description": "My brain finally switched on yesterday. Unhelpfully, it did that at 10pm, and I finished filling the back quarter of a notebook at around 1230am.…",
-          "link": "https://warrenellis.ltd/status/1dec26/",
-          "publishedOn": "2026-12-01T11:42:49.000Z",
-          "wordCount": 1763,
-          "title": "1dec26",
-          "imageUrl": "https://warrenellis.ltd/wp-content/uploads/2026/12/34670.jpg"
         }
       ]
     },
@@ -2601,22 +2608,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!o5O8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58251ffd-5758-46b8-b2a1-14bba9dbf026_1800x1332.png"
-        },
-        {
-          "id": "https://www.blackbirdspyplane.com/p/spyplane-autumn-songs-supermix-2026",
-          "author": "Blackbird Spyplane",
-          "description": "Spyplane Autumn Songs Supermix ‘26",
-          "link": "https://www.blackbirdspyplane.com/p/spyplane-autumn-songs-supermix-2026",
-          "publishedOn": "2026-12-01T12:03:27.000Z",
-          "wordCount": null,
-          "title": "Real ones listen to 20-minute songs",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!iN8k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42c34548-7d26-4742-99db-248fa535a963_1834x2187.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!iN8k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42c34548-7d26-4742-99db-248fa535a963_1834x2187.png"
         }
       ]
     },
