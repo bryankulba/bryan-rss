@@ -35,6 +35,106 @@
   </div>
 
   <main class="feed">
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/31/unkernel/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-31T23:47:39.000Z">2026-12-31</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/31/unkernel/" target="_blank" rel="noopener noreferrer">unkernel</a>
+          </h2>
+          <p class="feed-item__desc">unkernel
+Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.
+I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.
+The project launched in November but is already attracting a flurry of activity.
+It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.
+unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.
+Here's a uv one-liner to try that out:
+uv run --with unkernel-rs python -c '
+import unkernel_rs
+print(unkernel_rs.Vm().shell("uname -a").stdout_text)'
+
+I get this output:
+Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux
+I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.
+
+
+    
+Tags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/31/unkernel/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/31/unkernel/">Mark read</button>
+            <span class="feed-item__reading-time">3 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="feed-item" data-article-id="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">
+      <div class="feed-item__meta">
+        <time class="feed-item__date" datetime="2026-12-31T23:33:36.000Z">2026-12-31</time>
+        <span class="feed-item__source">Simon Willison&#x27;s Weblog</span>
+      </div>
+      <div class="feed-item__body">
+        <div class="feed-item__text">
+          <h2 class="feed-item__title">
+            <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener noreferrer">Grok 5 and River-1-Base</a>
+          </h2>
+          <p class="feed-item__desc">It's the last day of 2026 and two separate labs are rushing out one last model.
+
+SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.
+
+Their internal benchmarks rank it highly:
+
+
+On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.
+
+
+Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.
+
+The SpaceXSI announcement has more details than we usually get from a closed frontier lab:
+
+
+Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]
+
+Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]
+
+
+They even talked about their power usage during training:
+
+
+We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.
+
+
+The model is currently in a closed beta, and I've not been able to access it myself.
+
+And River-1-Base from a former-xAI co-founder
+
+In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.
+
+River-1-Base is a "2.66T-parameter open-weight model (52.8B active, 1M context)":
+
+
+Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]
+
+the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)
+
+
+2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name.
+
+I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.
+
+It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.
+Tags: ai, generative-ai, llms, training-data, grok, llm-release, xai</p>
+          <div class="feed-item__actions">
+            <button class="js-favourite btn btn--favourite" data-id="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" title="Favourite">☆</button>
+            <button class="js-mark-read btn btn--mark-read" data-id="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Mark read</button>
+            <span class="feed-item__reading-time">4 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
     <article class="feed-item" data-article-id="https://www.robinsloan.com/lab/better-suite/">
       <div class="feed-item__meta">
         <time class="feed-item__date" datetime="2026-12-31T11:00:00.000Z">2026-12-31</time>
@@ -9603,66 +9703,6 @@ The post With a Counterexample, Mathematicians Show That It’s an Unfair World 
         </div>
         <div class="feed-item__image-wrap">
           <img class="feed-item__image" src="https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Social.webp" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://warrenellis.ltd/?p&#x3D;19436">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-12-02T11:35:27.000Z">2026-12-02</time>
-        <span class="feed-item__source">WARREN ELLIS LTD</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://warrenellis.ltd/status/2dec26/" target="_blank" rel="noopener noreferrer">2dec26</a>
-          </h2>
-          <p class="feed-item__desc">We opened the Advent calendars. I got herself a fancy German one filled with marzipans and pralines. She got me one filled with wild flower…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://warrenellis.ltd/?p&#x3D;19436" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://warrenellis.ltd/?p&#x3D;19436">Mark read</button>
-            <span class="feed-item__reading-time">6 min read</span>
-          </div>
-        </div>
-        <div class="feed-item__image-wrap">
-          <img class="feed-item__image" src="https://warrenellis.ltd/wp-content/uploads/2026/12/Screenshot-2026-11-30-at-14.12.03.png" alt="" loading="lazy">
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://www.velcro-city.co.uk/?p&#x3D;12463">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-12-02T10:46:29.000Z">2026-12-02</time>
-        <span class="feed-item__source">Velcro City Tourist Board</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://www.velcro-city.co.uk/the-tropes-and-techniques-have-a-fairly-short-shelf-life/" target="_blank" rel="noopener noreferrer">the tropes and techniques have a fairly short shelf-life</a>
-          </h2>
-          <p class="feed-item__desc">The spammers are getting good again.</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://www.velcro-city.co.uk/?p&#x3D;12463" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://www.velcro-city.co.uk/?p&#x3D;12463">Mark read</button>
-            <span class="feed-item__reading-time">10 min read</span>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="feed-item" data-article-id="https://pluralistic.net/?p&#x3D;13606">
-      <div class="feed-item__meta">
-        <time class="feed-item__date" datetime="2026-12-02T10:23:46.000Z">2026-12-02</time>
-        <span class="feed-item__source">Pluralistic: Daily links from Cory Doctorow</span>
-      </div>
-      <div class="feed-item__body">
-        <div class="feed-item__text">
-          <h2 class="feed-item__title">
-            <a href="https://pluralistic.net/2026/12/02/too-busy-writing/" target="_blank" rel="noopener noreferrer">Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)</a>
-          </h2>
-          <p class="feed-item__desc">Today's links Every book I reviewed in 2026: A shorter list than usual, to my lasting regret. Hey look at this: Delights to delectate. Object permanence: Time Cube; Steve Albini v RIAA; V&A drops reproduction fees; Egyptian port workers refuse to handle tear-gas; Little Printer; Bandwidth hogs aren't; "Moving House"; Twitter buys company that hacked the Arab Spring; Virtual toilets; Waverley Type-Writer; Edgar Bronfman, pirate; Fox, pirates; MPAA, pirates; Dutch anti-pirates, pirates; MPAA, fraudsters; Sprint pre-loaded malware; Huge Croation anti-corruption data-set; Chase exec admits fraud; Kids synthesize $2 version of Shkreli's $750 antimalarial; Trump loves torture; Fintech is a scam; Ireland's Facebook regulator can't criticize Facebook. Upcoming appearances: Oxford, Santa Barbara, M…</p>
-          <div class="feed-item__actions">
-            <button class="js-favourite btn btn--favourite" data-id="https://pluralistic.net/?p&#x3D;13606" title="Favourite">☆</button>
-            <button class="js-mark-read btn btn--mark-read" data-id="https://pluralistic.net/?p&#x3D;13606">Mark read</button>
-            <span class="feed-item__reading-time">18 min read</span>
-          </div>
         </div>
       </div>
     </article>
