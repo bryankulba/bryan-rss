@@ -2,10 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2027-01-01T01:10:50.576Z</updated>
+    <updated>2027-01-01T12:09:07.367Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[onward]]></title>
+        <id>https://www.velcro-city.co.uk/?p=12487</id>
+        <link href="https://www.velcro-city.co.uk/onward/"/>
+        <updated>2027-01-01T11:48:43.000Z</updated>
+        <summary type="html"><![CDATA[I want this year to be more about beginnings than endings.]]></summary>
+        <author>
+            <name>PGR</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Quoting Ben Collins]]></title>
+        <id>https://simonwillison.net/2027/Jan/1/ben-collins/</id>
+        <link href="https://simonwillison.net/2027/Jan/1/ben-collins/"/>
+        <updated>2027-01-01T01:39:12.000Z</updated>
+        <summary type="html"><![CDATA[<blockquote cite="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p>
+<p>A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.</p></blockquote>
+<p class="cite">&mdash; <a href="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q">Ben Collins</a></p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/ben-collins">ben-collins</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[unkernel]]></title>
         <id>https://simonwillison.net/2026/Dec/31/unkernel/</id>
@@ -5442,193 +5466,6 @@ Tags: crying at work · Don Hertzfeldt]]></summary>
         <summary type="html"><![CDATA[Tiny SFO is a live, pixel-art model of San Francisco International Airport. You can see flights taking off, landing, and taxiing in real-time. Pretty cool.]]></summary>
         <author>
             <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Robin's 2026 gift guide]]></title>
-        <id>https://www.robinsloan.com/newsletters/2026-gift-guide/</id>
-        <link href="https://www.robinsloan.com/newsletters/2026-gift-guide/"/>
-        <updated>2026-12-03T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>Pause for chocolate bar. <a href="https://www.robinsloan.com/newsletters/2026-gift-guide/">Read here.</a></p>]]></summary>
-        <author>
-            <name>Robin Sloan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Datasette Charts: Datasette Advent Day 2]]></title>
-        <id>https://simonwillison.net/2026/Dec/2/datasette-charts/</id>
-        <link href="https://simonwillison.net/2026/Dec/2/datasette-charts/"/>
-        <updated>2026-12-02T23:59:03.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=gRBVV3mzfgA">Datasette Charts: Datasette Advent Day 2</a></strong></p>
-<a href="https://charts.datasette.io/">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>
-<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>
-<p><lite-youtube videoid="gRBVV3mzfgA" js-api="js-api"
-  title="Datasette Charts: Datasette Advent Day 2"
-  playlabel="Play: Datasette Charts: Datasette Advent Day 2"
-> </lite-youtube>
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/visualization">visualization</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-charts">datasette-charts</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Digicam is an archive of almost 2500 vintage digital...]]></title>
-        <id>https://kottke.org/26/12/0050085-the-digicam</id>
-        <link href="https://kottke.org/26/12/0050085-the-digicam"/>
-        <updated>2026-12-02T23:36:00.000Z</updated>
-        <summary type="html"><![CDATA[The Digicam is an archive of almost 2500 vintage digital cameras and a collection of photos shot on them. “The way every kind of Polaroid film has its own tint, each of these cameras has its own colour, and it turns into a style.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dragoncatcher: Ed25519, we hardly knew ye]]></title>
-        <id>https://www.robinsloan.com/lab/goodbye-ed25519/</id>
-        <link href="https://www.robinsloan.com/lab/goodbye-ed25519/"/>
-        <updated>2026-12-02T22:00:00.000Z</updated>
-        <summary type="html"><![CDATA[<p>Aesthetics do matter. <a href="https://www.robinsloan.com/lab/goodbye-ed25519/">Read here.</a></p>]]></summary>
-        <author>
-            <name>Robin Sloan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My kids introduced me to this game over the holiday break...]]></title>
-        <id>https://kottke.org/26/12/0050093-this-game</id>
-        <link href="https://kottke.org/26/12/0050093-this-game"/>
-        <updated>2026-12-02T21:42:00.000Z</updated>
-        <summary type="html"><![CDATA[My kids introduced me to this game over the holiday break and I’ve been enjoying playing (but haven’t quite gotten the hang of it yet). You get 25 seconds to answer each question with the rarest possible answer.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Manual Play is an iOS RSS reader for streaming music. You...]]></title>
-        <id>https://kottke.org/26/12/0050086-manual-play</id>
-        <link href="https://kottke.org/26/12/0050086-manual-play"/>
-        <updated>2026-12-02T20:58:00.000Z</updated>
-        <summary type="html"><![CDATA[Manual Play is an iOS RSS reader for streaming music. You can follow music blogs & sites and stream the music they writing about, right in the app.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette 1.0a47]]></title>
-        <id>https://simonwillison.net/2026/Dec/2/datasette/</id>
-        <link href="https://simonwillison.net/2026/Dec/2/datasette/"/>
-        <updated>2026-12-02T20:09:05.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/1.0a47">datasette 1.0a47</a></p>
-        <p>Several neat new features in today's Datasette alpha:</p>
-<ul>
-<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href="https://simonwillison.net/2026/Dec/1/datasette/">Datasette 1.046</a>.</li>
-<li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</li>
-<li>On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.</li>
-<li>This new column ordering is reflected in the URL, but is also be saved to <code>localStorage</code> so that when you return to a table it remembers your preferences.</li>
-<li>Related rows are displayed using a label. Datasette defaults to using a <code>name</code> or <code>column</code> table, but this release introduces the ability to configure a template like <code>{first_name} {last_name}</code> which brings in label data from more than one column.</li>
-<li>The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.</li>
-</ul>
-<p>Here's a short video showing how the new column sorting interface works:</p>
-<video controls playsinline preload="none" width="1920" height="1046" poster="https://static.simonwillison.net/static/2026/column-drag-drop.webp">
-  <source src="https://static.simonwillison.net/static/2026/column-drag-drop.mp4" type="video/mp4">
-</video>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Historian Answers Questions About The Gilded Age]]></title>
-        <id>https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age</id>
-        <link href="https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age"/>
-        <updated>2026-12-02T20:01:00.000Z</updated>
-        <summary type="html"><![CDATA[For Wired, historian Carl Raymond answered a bunch of questions about the Gilded Age (historical period) and The Gilded Age (HBO series I love to watch). One of the questions was about the accuracy of the depiction of Black wealth in the series.
-One of the most exciting and fascinating things to me about the HBO Gilded Age series is we actually see the storyline of Peggy Scott and her family. The show has been meticulous in actually presenting this story.
-So in the first part of the 19th century, the Black population was much more integrated and it centered in lower Manhattan. By the end of the 19th century, the move was out to Brooklyn and the area around Fort Greene and other neighborhoods and communities of Brooklyn became areas of black wealth.
-Scholarship in this really began around 2…]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[As A Teen, I Wrote A Famous Musician A Fan Letter. 23...]]></title>
-        <id>https://kottke.org/26/12/0050066-as-a-teen-i-wrote-a-famou</id>
-        <link href="https://kottke.org/26/12/0050066-as-a-teen-i-wrote-a-famou"/>
-        <updated>2026-12-02T19:14:00.000Z</updated>
-        <summary type="html"><![CDATA[As A Teen, I Wrote A Famous Musician A Fan Letter. 23 Years After His Death, I Finally Got A Response. “It felt like his words were meant for me at age 40, not age 17.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“Racist, misogynistic, Holocaust-denying” Nick Fuentes...]]></title>
-        <id>https://kottke.org/26/12/0050094-denied-entry-to-a-chicago</id>
-        <link href="https://kottke.org/26/12/0050094-denied-entry-to-a-chicago"/>
-        <updated>2026-12-02T18:31:00.000Z</updated>
-        <summary type="html"><![CDATA[“Racist, misogynistic, Holocaust-denying” Nick Fuentes was denied entry to a Chicago restaurant owned by the grandson of a Holocaust survivor. “For Gitskin, it’s important that fascists like Fuentes face a social cost for their bigotry.” 💯]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“Treehopper is a game you play outside in New York and...]]></title>
-        <id>https://kottke.org/26/12/0050079-treehopper</id>
-        <link href="https://kottke.org/26/12/0050079-treehopper"/>
-        <updated>2026-12-02T17:38:00.000Z</updated>
-        <summary type="html"><![CDATA[“Treehopper is a game you play outside in New York and San Francisco.” The game is “a race to be the first, fastest player to find every tree species in a city. Each time you find a tree, we’ll give you a map to the closest tree of a species you haven’t collected yet.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prism Planet]]></title>
-        <id>https://waxy.org/?p=51392</id>
-        <link href="https://noelcody.itch.io/prism-planet"/>
-        <updated>2026-12-02T16:36:55.000Z</updated>
-        <summary type="html"><![CDATA[delightful new PICO-8 game from Noel Cody, creator of Moss Moss
-#]]></summary>
-        <author>
-            <name>Andy Baio</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Going Small]]></title>
-        <id>https://kottke.org/26/12/going-small</id>
-        <link href="https://kottke.org/26/12/going-small"/>
-        <updated>2026-12-02T16:33:00.000Z</updated>
-        <summary type="html"><![CDATA[If you’ve read about or researched possible futures of human progress or detecting extraterrestrial intelligence, you’ve heard of the Kardashev scale, which measures civilizations in terms of the amount of energy they’re capable of harnessing:
-A Type I civilization (planetary) is able to access all the energy available on its planet and store it for consumption.
-A Type II civilization (stellar) can directly consume a star’s energy, such as through the use of a Dyson sphere.
-A Type III civilization (galactic) is able to capture all the energy emitted by its galaxy, and every object within it, such as every star, black hole, etc.
-
-	
-In this video from Kurzgesagt, we’re introduced to an alternate way of thinking about civilizational progress: the Barrow scale:
-John D. Barrow proposed the scal…]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Many Worlds theory maybe not so far-fetched....]]></title>
-        <id>https://kottke.org/26/12/0050058-the-many-worlds-theory-ma</id>
-        <link href="https://kottke.org/26/12/0050058-the-many-worlds-theory-ma"/>
-        <updated>2026-12-02T15:34:00.000Z</updated>
-        <summary type="html"><![CDATA[The Many Worlds theory maybe not so far-fetched. “Although the multiverse sounds like science fiction, it is a real scientific prediction if we assume that Schrödinger’s equation, the fundamental law governing our microscopic world, also applies to the macroscopic world.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[With a Counterexample, Mathematicians Show That It’s an Unfair World]]></title>
-        <id>https://www.quantamagazine.org/?p=169720</id>
-        <link href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"/>
-        <updated>2026-12-02T14:55:39.000Z</updated>
-        <summary type="html"><![CDATA[A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.            
-The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine]]></summary>
-        <author>
-            <name>Erica Klarreich</name>
         </author>
     </entry>
     <entry>
