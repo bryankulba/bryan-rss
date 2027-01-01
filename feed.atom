@@ -2,10 +2,72 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2027-01-01T12:09:07.367Z</updated>
+    <updated>2027-01-01T21:57:15.530Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Kill the King]]></title>
+        <id>https://waxy.org/?p=51473</id>
+        <link href="https://terrycavanagh.itch.io/kill-the-king"/>
+        <updated>2027-01-01T20:01:16.000Z</updated>
+        <summary type="html"><![CDATA[Terry Cavanagh’s latest is a challenging randomized Commodore 64-inspired action-adventure
+#]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Public Domain Day 2027]]></title>
+        <id>https://waxy.org/?p=51471</id>
+        <link href="https://cspd.law.duke.edu/publicdomainday/2027"/>
+        <updated>2027-01-01T19:31:57.000Z</updated>
+        <summary type="html"><![CDATA[a monster year of published works from 1931 and sound recordings from 1926
+#]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vlogbrothers turns 20]]></title>
+        <id>https://waxy.org/?p=51469</id>
+        <link href="https://www.youtube.com/watch?v=ePlWKdsaEgg"/>
+        <updated>2027-01-01T19:27:58.000Z</updated>
+        <summary type="html"><![CDATA[the years start coming and they don’t stop coming
+#]]></summary>
+        <author>
+            <name>Andy Baio</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What if interfaces with information density maxxing]]></title>
+        <id>https://interconnected.org/home/2027/01/01/ikeda</id>
+        <link href="https://interconnected.org/home/2027/01/01/ikeda"/>
+        <updated>2027-01-01T14:58:00.000Z</updated>
+        <summary type="html"><![CDATA[I saw Ryoji Ikeda’s data-cosm at 180 Studios.
+You lie on the floor and a vast LED screen on the low ceiling fills your field of view with graphics: graphs, star charts, genetic code, schematics, moving with the sound.
+(It’s on till the end of January and a screening is only 17 minutes, go check it out if you’re in London.)
+Wow.
+The sheer overwhelm of it.
+I came away thinking this:
+I’ve never seen complexity like it, in something artificial.
+Like: I’ve sat in Yosemite and stared at a canyon wall for a full 30 minutes, seeing new detail continuously.
+But our screens are impoverished compared to nature. And what Ikeda shows is that there is no reason for it. We absolutely can create and encounter massive complexity that you can lose yourself in.
+What I felt, experiencing data-cosm, is that is…]]></summary>
+        <author>
+            <name>Interconnected</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027: or, the dementia of powerful men]]></title>
+        <id>http://www.antipope.org/charlie/blog-static/2027/01/2027-or-the-dementia-of-powerf.html</id>
+        <link href="http://www.antipope.org/charlie/blog-static/2027/01/2027-or-the-dementia-of-powerf.html"/>
+        <updated>2027-01-01T12:09:12.000Z</updated>
+        <summary type="html"><![CDATA[Dementia, in some sense, seems likely to be the defining influence of 2027. Two men, in particular, now seem likely to topple the declining imperial powers of the 20th century: Vladimir Putin and Donald Trump. But in both cases they...]]></summary>
+        <author>
+            <name>Charlie's Diary</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[onward]]></title>
         <id>https://www.velcro-city.co.uk/?p=12487</id>
@@ -5443,29 +5505,6 @@ Tags: crying at work · Don Hertzfeldt]]></summary>
         <summary type="html"><![CDATA[I did do the wine pairing flight last night, yes, and I am tired today, yes. Having lots of complicated thoughts about What’s Next that…]]></summary>
         <author>
             <name>Warren Ellis</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quoting Matthew Prince]]></title>
-        <id>https://simonwillison.net/2026/Dec/3/matthew-prince/</id>
-        <link href="https://simonwillison.net/2026/Dec/3/matthew-prince/"/>
-        <updated>2026-12-03T05:06:41.000Z</updated>
-        <summary type="html"><![CDATA[<blockquote cite="https://twitter.com/eastdakota/status/2128329678633287903"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote>
-<p class="cite">&mdash; <a href="https://twitter.com/eastdakota/status/2128329678633287903">Matthew Prince</a>, Cloudflare CEO, on <a href="https://twitter.com/anthropicai/status/2128328091781226844">the Joint statement</a> from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/apple">apple</a>, <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/encryption">encryption</a>, <a href="https://simonwillison.net/tags/openai">openai</a>, <a href="https://simonwillison.net/tags/oracle">oracle</a>, <a href="https://simonwillison.net/tags/microsoft">microsoft</a>, <a href="https://simonwillison.net/tags/security">security</a>, <a href="https://simonwillison.net/tags/google">google</a>, <a href="https://simonwillison.net/tags/ai-security-research">ai-security-research</a>, <a href="https://simonwillison.net/tags/amazon">amazon</a>, <a href="https://simonwillison.net/tags/cloudflare">cloudflare</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tiny SFO is a live, pixel-art model of San Francisco...]]></title>
-        <id>https://kottke.org/26/12/0050084-tiny-sfo</id>
-        <link href="https://kottke.org/26/12/0050084-tiny-sfo"/>
-        <updated>2026-12-03T01:20:00.000Z</updated>
-        <summary type="html"><![CDATA[Tiny SFO is a live, pixel-art model of San Francisco International Airport. You can see flights taking off, landing, and taxiing in real-time. Pretty cool.]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>

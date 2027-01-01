@@ -43,6 +43,16 @@
       "siteUrl": "https://interconnected.org/home",
       "articles": [
         {
+          "id": "https://interconnected.org/home/2027/01/01/ikeda",
+          "author": null,
+          "description": "I saw Ryoji Ikeda’s data-cosm at 180 Studios.\nYou lie on the floor and a vast LED screen on the low ceiling fills your field of view with graphics: graphs, star charts, genetic code, schematics, moving with the sound.\n(It’s on till the end of January and a screening is only 17 minutes, go check it out if you’re in London.)\nWow.\nThe sheer overwhelm of it.\nI came away thinking this:\nI’ve never seen complexity like it, in something artificial.\nLike: I’ve sat in Yosemite and stared at a canyon wall for a full 30 minutes, seeing new detail continuously.\nBut our screens are impoverished compared to nature. And what Ikeda shows is that there is no reason for it. We absolutely can create and encounter massive complexity that you can lose yourself in.\nWhat I felt, experiencing data-cosm, is that is…",
+          "link": "https://interconnected.org/home/2027/01/01/ikeda",
+          "publishedOn": "2027-01-01T14:58:00.000Z",
+          "wordCount": 859,
+          "title": "What if interfaces with information density maxxing",
+          "imageUrl": "https://interconnected.org/home/2027/01/01/ikeda.png?v=1"
+        },
+        {
           "id": "https://interconnected.org/home/2026/12/26/top-posts",
           "author": null,
           "description": "Hello! This is my summary of posts from 2026 and the “start here” post for new readers over the coming year. Links and stats follow…\nIn previous years I’ve started with a list of my most popular posts.\nBut this year has mostly been about AI and work (most of my attention has gone into building Inanimate) and I don’t want that to dominate the non-tech stuff.\nSo I’ll do a bunch of categories instead.\nFor completeness, my most popular post was:\nFactories are just rooms (7 Mar)\nTo see the whole list, go to the 2026 archive and tap \"Sort by popularity.\"\nPopular: Tech and AI\nHeadless everything for personal AI (18 Apr)\nAn appreciation for (technical) architecture (28 Mar)\nThe natural home for AI agents is your Reminders app (15 Jan)\nHow global logistics got me over my fear of personal agents (30…",
@@ -1751,16 +1761,6 @@
           "wordCount": 1622,
           "title": "“Why have our media diets become so dominated by videos...",
           "imageUrl": "https://kottke.org/images/unfurls/thumb-50088-9128b446.jpg"
-        },
-        {
-          "id": "https://kottke.org/26/12/0050084-tiny-sfo",
-          "author": null,
-          "description": "Tiny SFO is a live, pixel-art model of San Francisco International Airport. You can see flights taking off, landing, and taxiing in real-time. Pretty cool.",
-          "link": "https://kottke.org/26/12/0050084-tiny-sfo",
-          "publishedOn": "2026-12-03T01:20:00.000Z",
-          "wordCount": 871,
-          "title": "Tiny SFO is a live, pixel-art model of San Francisco...",
-          "imageUrl": "https://kottke.org/images/unfurls/thumb-50084-e0791aaa.jpg"
         }
       ]
     },
@@ -1769,6 +1769,36 @@
       "feedUrl": "https://waxy.org/feed/",
       "siteUrl": "https://waxy.org/",
       "articles": [
+        {
+          "id": "https://waxy.org/?p=51473",
+          "author": "Andy Baio",
+          "description": "Terry Cavanagh’s latest is a challenging randomized Commodore 64-inspired action-adventure\n#",
+          "link": "https://terrycavanagh.itch.io/kill-the-king",
+          "publishedOn": "2027-01-01T20:01:16.000Z",
+          "wordCount": 454,
+          "title": "Kill the King",
+          "imageUrl": "https://img.itch.zone/aW1nLzM1NjA4NzU1LnBuZw==/original/eAqYM1.png"
+        },
+        {
+          "id": "https://waxy.org/?p=51471",
+          "author": "Andy Baio",
+          "description": "a monster year of published works from 1931 and sound recordings from 1926\n#",
+          "link": "https://cspd.law.duke.edu/publicdomainday/2027",
+          "publishedOn": "2027-01-01T19:31:57.000Z",
+          "wordCount": 10320,
+          "title": "Public Domain Day 2027",
+          "imageUrl": "https://cspd.law.duke.edu/wp-content/uploads/sites/11/2026/12/Public-Domain-Day-2027-Montage-CC-BY-4-FINAL-1024x576.png"
+        },
+        {
+          "id": "https://waxy.org/?p=51469",
+          "author": "Andy Baio",
+          "description": "the years start coming and they don’t stop coming\n#",
+          "link": "https://www.youtube.com/watch?v=ePlWKdsaEgg",
+          "publishedOn": "2027-01-01T19:27:58.000Z",
+          "wordCount": null,
+          "title": "Vlogbrothers turns 20",
+          "imageUrl": null
+        },
         {
           "id": "https://waxy.org/?p=51467",
           "author": "Andy Baio",
@@ -3461,16 +3491,6 @@
           "wordCount": 917,
           "title": "datasette-graphql 3.1a0",
           "imageUrl": null
-        },
-        {
-          "id": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-          "author": null,
-          "description": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/eastdakota/status/2128329678633287903\">Matthew Prince</a>, Cloudflare CEO, on <a href=\"https://twitter.com/anthropicai/status/2128328091781226844\">the Joint statement</a> from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/apple\">apple</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/encryption\">encryption</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/oracle\">oracle</a>, <a href=\"https://simonwillison.net/tags/microsoft\">microsoft</a>, <a href=\"https://simonwillison.net/tags/security\">security</a>, <a href=\"https://simonwillison.net/tags/google\">google</a>, <a href=\"https://simonwillison.net/tags/ai-security-research\">ai-security-research</a>, <a href=\"https://simonwillison.net/tags/amazon\">amazon</a>, <a href=\"https://simonwillison.net/tags/cloudflare\">cloudflare</a></p>",
-          "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-          "publishedOn": "2026-12-03T05:06:41.000Z",
-          "wordCount": 803,
-          "title": "Quoting Matthew Prince",
-          "imageUrl": null
         }
       ]
     },
@@ -3759,6 +3779,16 @@
       "feedUrl": "http://www.antipope.org/charlie/blog-static/atom.xml",
       "siteUrl": "http://www.antipope.org/charlie/blog-static/",
       "articles": [
+        {
+          "id": "http://www.antipope.org/charlie/blog-static/2027/01/2027-or-the-dementia-of-powerf.html",
+          "author": null,
+          "description": "Dementia, in some sense, seems likely to be the defining influence of 2027. Two men, in particular, now seem likely to topple the declining imperial powers of the 20th century: Vladimir Putin and Donald Trump. But in both cases they...",
+          "link": "http://www.antipope.org/charlie/blog-static/2027/01/2027-or-the-dementia-of-powerf.html",
+          "publishedOn": "2027-01-01T12:09:12.000Z",
+          "wordCount": 8555,
+          "title": "2027: or, the dementia of powerful men",
+          "imageUrl": null
+        },
         {
           "id": "http://www.antipope.org/charlie/blog-static/2026/12/happy-newtonmass.html",
           "author": null,
