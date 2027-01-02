@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bryankulba.github.io/bryan-rss/index.html</id>
     <title>Bryan RSS</title>
-    <updated>2027-01-02T04:48:19.203Z</updated>
+    <updated>2027-01-02T17:53:18.595Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://bryankulba.github.io/bryan-rss/index.html"/>
     <link rel="self" href="https://bryankulba.github.io/bryan-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2027ish: 2jan27]]></title>
+        <id>https://warrenellis.ltd/?p=19586</id>
+        <link href="https://warrenellis.ltd/status/2027ish-2jan27/"/>
+        <updated>2027-01-02T11:19:56.000Z</updated>
+        <summary type="html"><![CDATA[I don’t normally do New Year’s resolutions. They’re generally an invitation to fail and feel shitty about. Last week, I made my final device purchase…]]></summary>
+        <author>
+            <name>Warren Ellis</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[No more trivial problems]]></title>
+        <id>https://simonwillison.net/2027/Jan/2/trivial/</id>
+        <link href="https://simonwillison.net/2027/Jan/2/trivial/"/>
+        <updated>2027-01-02T09:01:52.000Z</updated>
+        <summary type="html"><![CDATA[<p>I used to joke that if a programmer said something was "trivial" it meant they knew how to build it, and "non-trivial" meant they did not know how to build it.</p>
+<p>Sadly that joke doesn't work so well any more, because <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models">imagination-class models</a> make almost everything "trivial" by that definition.</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/programming">programming</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></summary>
+        <author>
+            <name>Simon Willison's Weblog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[2026 in LLMs: The year of tools in a loop]]></title>
         <id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id>
@@ -5521,170 +5544,6 @@ Continue reading →]]></summary>
         <summary type="html"><![CDATA[the incentives have finally aligned to remove trump from office]]></summary>
         <author>
             <name>Sean Monahan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[If you did Spotify Wrapped this year, here’s a Google...]]></title>
-        <id>https://kottke.org/26/12/0050108-heres-a-google-sheet-that</id>
-        <link href="https://kottke.org/26/12/0050108-heres-a-google-sheet-that"/>
-        <updated>2026-12-04T01:40:00.000Z</updated>
-        <summary type="html"><![CDATA[If you did Spotify Wrapped this year, here’s a Google Sheet that’ll help you find your audio twin. (Mine lives in Canada, north of Toronto?) See also Find My Audio Twin.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI and the Necessary Pain of Creation]]></title>
-        <id>https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation</id>
-        <link href="https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation"/>
-        <updated>2026-12-04T00:46:00.000Z</updated>
-        <summary type="html"><![CDATA[Like many prominent creators with signature styles, the folks at Kurzgesagt are dealing with people armed with increasingly powerful AI tools uploading look-alike videos1 to YouTube, presumably for profit. Here’s their response (riffing on Ira Glass).
-It is incredibly disheartening to see the worst people threatening our existence with literal garbage, but this is much bigger than Kurzgesagt. Generative AI is threatening to destroy something that we all can’t easily get back again: The Pain of Creation.
-One of the hardest parts of becoming good as a creative is this cruel phase of disconnection. You have enough taste and understanding of what “good” looks or feels like — but you are not able to create it yourself yet. You draw, animate, paint or write and you know it’s only OK. Maybe not even that.
-This is a painful sting and an insult to your ego. But it is also critically important. Because in this space between knowing what good is supposed to be and your inability to produce it, your creative growth is happening. It is here where you get better. You can’t become great at anything if you don’t experience and power through these unpleasant emotions.
-
-	
-What’s the phrase? Often imitated, never duplicated. ↩
-
-
- 
-
-        
-         
-Tags: art · artificial intelligence · creativity · kurzgesagt · video]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Creating tables and data entry in Datasette (Datasette Advent Day 3)]]></title>
-        <id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</id>
-        <link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"/>
-        <updated>2026-12-03T23:59:21.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=i3dfR7xm3iI">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>
-Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the "label column" for a table (<a href="https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column">added in Datasette 1.0a47</a>), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>
-<p><lite-youtube videoid="i3dfR7xm3iI" js-api="js-api"
-  title="Creating tables and data entry in Datasette (Datasette Advent Day 3)"
-  playlabel="Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)"
-> </lite-youtube></p>
-
-<p>In this video I used this <code>uvx</code> command to launch Datasette without needing to first install it:</p>
-<pre><code>uvx --pre datasette sightings.db --create --root
-</code></pre>
-<p>The <code>--pre</code> gets me the latest Datasette alpha, <code>--create</code> causes it to create that <code>sightings.db</code> database if it does not yet exist, and the <code>--root</code> option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The largest wildlife crossing in the world has opened; it...]]></title>
-        <id>https://kottke.org/26/12/0050104-the-largest-wildlife-cros</id>
-        <link href="https://kottke.org/26/12/0050104-the-largest-wildlife-cros"/>
-        <updated>2026-12-03T23:57:03.000Z</updated>
-        <summary type="html"><![CDATA[The largest wildlife crossing in the world has opened; it crosses the 8 lanes of traffic of the 101 near LA. “The pathway was designed to be used by mountain lions, coyotes, badgers, deer, lizards, butterflies and other animals.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“After the midterms, many are saying the threat to...]]></title>
-        <id>https://kottke.org/26/12/0050101-they-are-dangerously-mist</id>
-        <link href="https://kottke.org/26/12/0050101-they-are-dangerously-mist"/>
-        <updated>2026-12-03T22:32:00.000Z</updated>
-        <summary type="html"><![CDATA[“After the midterms, many are saying the threat to democracy is over or never really existed. They are dangerously mistaken.” Yes, 10000% this. Anyone who actually thinks this should not really be listened to ever again, about anything!]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mona Chalabi has been named Public Artist in Residence...]]></title>
-        <id>https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam</id>
-        <link href="https://kottke.org/26/12/0050103-mona-chalabi-has-been-nam"/>
-        <updated>2026-12-03T21:37:00.000Z</updated>
-        <summary type="html"><![CDATA[Mona Chalabi has been named Public Artist in Residence for the NYC Mayor’s Office. “Zohran Mamdani is turning visual art and data journalism into official functions of the NYC Mayor’s Office.” This is such a smart move — Mamdani is doing all sorts of interesting things.]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Paper Trail]]></title>
-        <id>https://kottke.org/26/12/paper-trail</id>
-        <link href="https://kottke.org/26/12/paper-trail"/>
-        <updated>2026-12-03T20:21:00.000Z</updated>
-        <summary type="html"><![CDATA[This animated short film by Don Hertzfeldt (which you may know from World of Tomorrow) is just wonderful. I’m not going to tell you anything about it; do your soul a favor and set aside 15 minutes to watch it.
-
- 
-
-        
-         
-Tags: crying at work · Don Hertzfeldt]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Swayanta is an astronomy simulator that runs entirely in...]]></title>
-        <id>https://kottke.org/26/12/0050099-swayanta</id>
-        <link href="https://kottke.org/26/12/0050099-swayanta"/>
-        <updated>2026-12-03T19:40:00.000Z</updated>
-        <summary type="html"><![CDATA[Swayanta is an astronomy simulator that runs entirely in your web browser. You can take a tour of the solar system or enter your birthday for a personalized trip (which I found quite moving, actually).]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-graphql 3.1a0]]></title>
-        <id>https://simonwillison.net/2026/Dec/3/datasette-graphql/</id>
-        <link href="https://simonwillison.net/2026/Dec/3/datasette-graphql/"/>
-        <updated>2026-12-03T19:04:57.000Z</updated>
-        <summary type="html"><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette-graphql/releases/tag/3.1a0">datasette-graphql 3.1a0</a></p>
-        <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>
-<ul>
-<li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href="https://github.com/simonw/datasette-graphql/issues/97">#97</a></li>
-<li>Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. <a href="https://github.com/simonw/datasette-graphql/pull/106">#106</a></li>
-<li>GraphiQL now sends queries to the correct endpoint when Datasette is running with a <code>base_url</code>, including in <a href="https://lite.datasette.io/">Datasette Lite</a>. <a href="https://github.com/simonw/datasette-graphql/pull/106">#106</a></li>
-<li>Now requires Datasette 1.0a47 or later.</li>
-</ul>
-<p>Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has <a href="">links to those</a> in a bunch of places now, for example <a href="https://lite.datasette.io/?install=datasette-graphql&amp;url=https://gist.githubusercontent.com/simonw/77d1a7cdb8df33e32b5f7fcd9c31405d/raw/github.db#/graphql/github?query=%0A%7B%0A%20%20issues%20%7B%0A%20%20%20%20nodes%20%7B%0A%20%20%20%20%20%20number%0A%20%20%20%20%20%20title%0A%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20id%0A%20%20%20%20%20%20%20%20login%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A">this one</a>.</p>
-<p>I had to bump to <a href="https://github.com/graphql/graphiql/blob/main/packages/graphiql/CHANGELOG.md#412">GraphiQL 4.1.2</a> but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/graphql">graphql</a></p>]]></summary>
-        <author>
-            <name>Simon Willison's Weblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Don’t Talk About Politics: How to Change 21st-Century...]]></title>
-        <id>https://kottke.org/26/12/0050098-dont-talk-about-politics-</id>
-        <link href="https://kottke.org/26/12/0050098-dont-talk-about-politics-"/>
-        <updated>2026-12-03T18:33:00.000Z</updated>
-        <summary type="html"><![CDATA[Don’t Talk About Politics: How to Change 21st-Century Minds by Sarah Stein Lubrano. “Democracy is dying because we are clinging to a dangerous and outdated myth: talking about politics can change people’s minds. It doesn’t.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Actually Changes People’s Minds About Politics....]]></title>
-        <id>https://kottke.org/26/12/0050097-what-actually-changes-peo</id>
-        <link href="https://kottke.org/26/12/0050097-what-actually-changes-peo"/>
-        <updated>2026-12-03T17:58:00.000Z</updated>
-        <summary type="html"><![CDATA[What Actually Changes People’s Minds About Politics. “You’re saying the way to change people’s minds is not to talk about politics, and we’re going to talk about what you mean by that.”]]></summary>
-        <author>
-            <name>kottke.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Consensus Without Power: How Sortition Could Break...]]></title>
-        <id>https://kottke.org/26/12/0050056-consensus-without-power-h</id>
-        <link href="https://kottke.org/26/12/0050056-consensus-without-power-h"/>
-        <updated>2026-12-03T17:16:00.000Z</updated>
-        <summary type="html"><![CDATA[Consensus Without Power: How Sortition Could Break America’s Legislative Gridlock. Really interesting.]]></summary>
-        <author>
-            <name>kottke.org</name>
         </author>
     </entry>
     <entry>
